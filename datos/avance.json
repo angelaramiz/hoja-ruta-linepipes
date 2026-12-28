@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T05:08:53-06:00",
+  "actualizado": "2026-12-28T06:40:20-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -149,6 +149,52 @@
       "fecha": "2026-12-28T05:08:53-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F1-C1",
+        "H3-F1-C2",
+        "H3-F1-C3"
+      ],
+      "nota": "Entregada por dev_mine: v0.9.0 H3-F1 (commit 0bddd53). Netherita sustituye a Diamante con MissingMappingsEvent, 15 filtros, 64 ítems/s en 1x y resistencia 2.5/1200. Verificada en vivo por mine en runClient.",
+      "evidencia": {
+        "commit": "0bddd5368b34a80b939f17a58c2197d96bd5cf77b7ab452a3132faa6bb6334f8",
+        "pruebas": "test_h3f1 7/7; check_models 4,629 OK; gradle build OK; 0 errores en runClient."
+      },
+      "fecha": "2026-12-28T06:40:20-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F2-C1",
+        "H3-F2-C2"
+      ],
+      "nota": "Entregada por dev_mine: v0.9.0 H3-F2 (commit d590df4). Hierro reparte 1 ítem por turno (Round-Robin), salta salidas llenas o desconectadas y guarda el turno en NBT RoundRobinTurn. Verificada en vivo por mine en runClient.",
+      "evidencia": {
+        "commit": "d590df4cda879b3906448ac688e4ccf6d31cd746b6ee6eade022e0302638992d",
+        "pruebas": "test_h3f2 5/5; reparto 8/8/8 verificado en vivo en runClient."
+      },
+      "fecha": "2026-12-28T06:40:20-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H3-F3": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H3-F3-C1",
+        "H3-F3-C2"
+      ],
+      "nota": "Entregada por dev_mine: v0.9.0 H3-F3 (commit 41bc5cf). Cobre con 4 etapas de oxidación encerables con panal, Oro con impulso de velocidad x2 y Netherita indestructible por TNT con 64/128/256/512 ítems/s, compatible con Bigger Stacks. Verificada en vivo por mine en runClient.",
+      "evidencia": {
+        "commit": "41bc5cf02bd3f23fc1c4fececa16c45db33bceacafaa05b4d90b2cf88d39786d",
+        "pruebas": "test_h3f3 7/7; 20 suites 204/204; check_models 4,629 OK; gradle build OK."
+      },
+      "fecha": "2026-12-28T06:40:20-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
   },
   "bitacora": [
@@ -211,6 +257,24 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H2-F5",
       "texto": "H2-F5: criterio cumplido H2-F5-C1; criterio cumplido H2-F5-C2; criterio cumplido H2-F5-C3; criterio cumplido H2-F5-C4; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T06:40:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F1",
+      "texto": "H3-F1: criterio cumplido H3-F1-C1; criterio cumplido H3-F1-C2; criterio cumplido H3-F1-C3; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T06:40:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F2",
+      "texto": "H3-F2: criterio cumplido H3-F2-C1; criterio cumplido H3-F2-C2; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T06:40:20-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H3-F3",
+      "texto": "H3-F3: criterio cumplido H3-F3-C1; criterio cumplido H3-F3-C2; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
     }
   ]
 }

@@ -330,6 +330,80 @@
         "H3-F3-C1",
         "H3-F3"
       ]
+    },
+    {
+      "fecha": "2026-12-28T06:40:15-06:00",
+      "quien": "Angel",
+      "motivo": "Angel pidió que el buffer de las tuberías de ítem crezca con cada tier x, reteniendo 4 ítems en el tier más bajo",
+      "accion": "editar",
+      "id": "H4-F1-C3",
+      "resumen": "Se modificó el criterio H4-F1-C3 (si H4-F1 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "La tubería guarda ítems en un buffer interno tipo tolva, sin GUI.",
+          "despues": "La tubería guarda ítems en un buffer interno tipo tolva, sin GUI. Regla de Angel (2026-12-28): el buffer interno de cada bloque/cola de tubería retiene 4 ítems en el tier más bajo (1x) y crece con cada grosor (2x, 4x, 8x)."
+        }
+      ],
+      "afecta": [
+        "H4-F1-C3",
+        "H4-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-28T06:40:15-06:00",
+      "quien": "Angel",
+      "motivo": "Regla de Angel (2026-12-28): buffer de 4 ítems en 1x que crece con cada grosor",
+      "accion": "editar",
+      "id": "H4-F1",
+      "resumen": "Se modificó la fase H4-F1 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "logro",
+          "antes": "Subir de tier hace la tubería más gruesa, con más material y más capacidad, y le da un buffer interno tipo tolva sin GUI.",
+          "despues": "Subir de tier hace la tubería más gruesa, con más material y más capacidad, y le da un buffer interno tipo tolva sin GUI que retiene 4 ítems por bloque/cola en el tier más bajo (1x) y crece con cada grosor (2x, 4x, 8x)."
+        }
+      ],
+      "afecta": [
+        "H4-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-28T06:40:15-06:00",
+      "quien": "Angel",
+      "motivo": "Angel pidió instalar el mod de Jade para comprobar el HUD del buffer interno",
+      "accion": "editar",
+      "id": "H4-F2-C1",
+      "resumen": "Se modificó el criterio H4-F2-C1 (si H4-F2 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "Con Jade instalado, mirar una tubería muestra su buffer interno y su estado.",
+          "despues": "Con Jade instalado, mirar una tubería muestra su buffer interno y su estado. La integración con Jade se verificará en el QA con el mod real de Jade (Forge 1.20.1) instalado en runClient, con capturas del HUD."
+        }
+      ],
+      "afecta": [
+        "H4-F2-C1",
+        "H4-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-28T06:40:15-06:00",
+      "quien": "Angel",
+      "motivo": "Angel pidió instalar el mod de Jade para comprobar",
+      "accion": "editar",
+      "id": "H4-F2",
+      "resumen": "Se modificó la fase H4-F2 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "logro",
+          "antes": "Con Jade instalado se puede ver el buffer interno y el estado de la tubería al mirarla.",
+          "despues": "Con Jade instalado se puede ver el buffer interno y el estado de la tubería al mirarla. La verificación se hace con el mod real de Jade (Forge 1.20.1) instalado en runClient."
+        }
+      ],
+      "afecta": [
+        "H4-F2"
+      ]
     }
   ]
 }

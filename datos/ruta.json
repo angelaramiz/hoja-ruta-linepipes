@@ -400,7 +400,7 @@
           "id": "H4-F1",
           "orden": 1,
           "nombre": "Grosores exponenciales con buffer interno",
-          "logro": "Subir de tier hace la tubería más gruesa, con más material y más capacidad, y le da un buffer interno tipo tolva sin GUI.",
+          "logro": "Subir de tier hace la tubería más gruesa, con más material y más capacidad, y le da un buffer interno tipo tolva sin GUI que retiene 4 ítems por bloque/cola en el tier más bajo (1x) y crece con cada grosor (2x, 4x, 8x).",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
@@ -417,7 +417,7 @@
             {
               "id": "H4-F1-C3",
               "orden": 3,
-              "texto": "La tubería guarda ítems en un buffer interno tipo tolva, sin GUI."
+              "texto": "La tubería guarda ítems en un buffer interno tipo tolva, sin GUI. Regla de Angel (2026-12-28): el buffer interno de cada bloque/cola de tubería retiene 4 ítems en el tier más bajo (1x) y crece con cada grosor (2x, 4x, 8x)."
             }
           ],
           "origen": "Roadmap de grosores pedido por Angel, estilo GregTech"
@@ -426,14 +426,14 @@
           "id": "H4-F2",
           "orden": 2,
           "nombre": "Integración opcional con Jade",
-          "logro": "Con Jade instalado se puede ver el buffer interno y el estado de la tubería al mirarla.",
+          "logro": "Con Jade instalado se puede ver el buffer interno y el estado de la tubería al mirarla. La verificación se hace con el mod real de Jade (Forge 1.20.1) instalado en runClient.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
             {
               "id": "H4-F2-C1",
               "orden": 1,
-              "texto": "Con Jade instalado, mirar una tubería muestra su buffer interno y su estado."
+              "texto": "Con Jade instalado, mirar una tubería muestra su buffer interno y su estado. La integración con Jade se verificará en el QA con el mod real de Jade (Forge 1.20.1) instalado en runClient, con capturas del HUD."
             },
             {
               "id": "H4-F2-C2",
