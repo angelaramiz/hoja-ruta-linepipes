@@ -1,0 +1,254 @@
+{
+  "validaciones": [
+    {
+      "version_firma": 2,
+      "fase": "H1-F1",
+      "resultado": "validada",
+      "motivo": "Aprobada: 107/107 pruebas de servidor Forge, 456 checks de modelos y funcionamiento correcto en el cliente gráfico.",
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "5df8877fdddd312e1417c84d73617b6f8104fd36253c9f4666ac897955b9e0c5",
+      "definicion_sha256": "a504f9a46deb88f247415c3a53ec35074c045f7d6499a817ce8219970c2affc0",
+      "capturas": [
+        {
+          "archivo": "capturas/H1-F1-1.png",
+          "descripcion": "runClient de v0.5.1: cruce de tuberías con flechas de dirección y puertos hacia cofres de colores.",
+          "fecha": "2026-12-28T03:38:58-06:00",
+          "commit": "cca565d",
+          "sha256": "51e38af3581728fefa1f519994d0d462467a44d392b505acb14ae2ca50cd4d87",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H1-F1-2.png",
+          "descripcion": "runClient de v0.5.1: GUI del puerto de conexión en español de México.",
+          "fecha": "2026-12-28T03:38:58-06:00",
+          "commit": "cca565d",
+          "sha256": "a11b4b3974236fe682234bec9aca908f0cb6286f17debb0cfa52544bc43fa840",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Revisión de la base de v0.3.0 a v0.5.1: compilación, pruebas de servidor Forge, checks de modelos y cliente gráfico con tuberías, llave, puerto y GUI en es_mx.",
+        "resultado": "Aprobada: 107/107 pruebas de servidor Forge, 456 checks de modelos y funcionamiento correcto en el cliente gráfico.",
+        "commit": "cca565d",
+        "fecha": "2026-12-28T03:38:58-06:00"
+      },
+      "firma": "SAMeHbCcrBpEtp8mtBNNPW9Nna3c9GygPalqfsOq2OJeVbcfu+fGniKxzTqtlTLGHwlMSBSSaIReVnJ8w7X3DQ=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H1-F2",
+      "resultado": "validada",
+      "motivo": "Aprobada: 120/120 pruebas de servidor Forge, 504 checks de modelos y GUI única sin solapamientos en la verificación visual.",
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "fc82766d817314012c5e824633b9761767062c92ed23ac2d530a4d6647b5db11",
+      "definicion_sha256": "73e2cbfe1102b3ff6c83ebf0022aebc8275a0f279c2082e4e15187f194604a98",
+      "capturas": [
+        {
+          "archivo": "capturas/H1-F2-1.png",
+          "descripcion": "runClient de v0.6.0: GUI del puerto en modo Inserción, con una sola columna y Prioridad y Orden.",
+          "fecha": "2026-12-28T03:38:58-06:00",
+          "commit": "eecec0e",
+          "sha256": "ce420f07b49ec81d8a5d1d28adffcf8c90eea9c929adf38411b8bf92b891ce49",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H1-F2-2.png",
+          "descripcion": "runClient de v0.6.0: puertos dibujados en las caras del bloque.",
+          "fecha": "2026-12-28T03:38:58-06:00",
+          "commit": "eecec0e",
+          "sha256": "1c7513b0c2757cb92471b46e6b871f1e655f7d628dc6f4b983bcf9ec14489d29",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Cambio de modo con la llave pipe_wrench, GUI de Extracción e Inserción en en_us y es_mx, y render del puerto en las 6 caras, en runClient.",
+        "resultado": "Aprobada: 120/120 pruebas de servidor Forge, 504 checks de modelos y GUI única sin solapamientos en la verificación visual.",
+        "commit": "eecec0e",
+        "fecha": "2026-12-28T03:38:58-06:00"
+      },
+      "firma": "A6Kn36caz7ZFHekSs66IpV1Wn6GVhp4nr7Lie+NKi8f3bwNzpUwbVysA5WYqN5Ia3hujAiBlmAj6TIzPHGQ2CA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H1-F3",
+      "resultado": "validada",
+      "motivo": "Aprobada: commit f28b5ca con 136/136 pruebas de servidor Forge y verificación visual en vivo de los 4 tiers y sus GUI.",
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "09f7ee2b2dd23ca45f706d36b6a6e48f068d738680725d09530c0b3a8b5096d8",
+      "definicion_sha256": "6af1989df3b7dbdf73515b21b52e16474104fcd58b8cf6c5885de9882361d3ba",
+      "capturas": [
+        {
+          "archivo": "capturas/H1-F3-1.png",
+          "descripcion": "runClient de v0.7.0: líneas de los 4 tiers (Diamante, Oro, Hierro y Cobre) con sus puertos entre cofres.",
+          "fecha": "2026-12-28T03:38:58-06:00",
+          "commit": "f28b5ca",
+          "sha256": "a0ee0fd23ad6b2e9cdfda7b98ef0e8f87975a94765812af5a047658c54b27649",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H1-F3-2.png",
+          "descripcion": "runClient de v0.7.1: GUI del puerto de Diamante en modo Inserción, con 15 espacios de filtro.",
+          "fecha": "2026-12-28T03:38:58-06:00",
+          "commit": "f28b5ca",
+          "sha256": "9b6b2c2e9624b74f0f8f0b8eb20033d5d8a5e43e014daec84a6fb0dca39a6a86",
+          "ancho": 720,
+          "alto": 1080
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Los 4 tiers de tuberías y puertos, sus velocidades 2/8/32/64 ítems/s, sus filtros 3/6/9/15 y el tope al tier menor cuando se cruzan tiers.",
+        "resultado": "Aprobada: commit f28b5ca con 136/136 pruebas de servidor Forge y verificación visual en vivo de los 4 tiers y sus GUI.",
+        "commit": "f28b5ca",
+        "fecha": "2026-12-28T03:38:58-06:00"
+      },
+      "firma": "lM7B6gJKaILYiP39jzPCSBZ2vblSRl9aIfBiUgJfX/WN0l1hWSj/wpgyWAiJhOIAYumkHuE4wRfO+8EFJmHzDw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H1-F4",
+      "resultado": "validada",
+      "motivo": "Aprobada: commit 9ff437e con 1,686 checks de modelos y los 8 íconos correctos en la verificación visual en vivo.",
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "9c249b40a649df46914ec9fbdd68dd3b8c24a0fde4a022b5fb2a2b808677331a",
+      "definicion_sha256": "6dad0a51b43072c47d5e1bb593a8297f983573e6077046e11f7d57c5790d47ef",
+      "capturas": [
+        {
+          "archivo": "capturas/H1-F4-1.png",
+          "descripcion": "runClient de v0.7.2: inventario creativo de LinePipes con los íconos 16×16 de las 4 tuberías, los 4 puertos y la llave.",
+          "fecha": "2026-12-28T03:38:58-06:00",
+          "commit": "9ff437e",
+          "sha256": "36a10de82bc8ceb0591a3b5a95e6ca8bfc1f883aee368fccabb3f3cabb6bac14",
+          "ancho": 855,
+          "alto": 894
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Íconos de las 4 tuberías y los 4 puertos en el inventario creativo del cliente, más pruebas de servidor y checks de modelos.",
+        "resultado": "Aprobada: commit 9ff437e con 1,686 checks de modelos y los 8 íconos correctos en la verificación visual en vivo.",
+        "commit": "9ff437e",
+        "fecha": "2026-12-28T03:38:58-06:00"
+      },
+      "firma": "enbCaHCa1GK43Xm5h8ZwjCFIMjzlhTxMZN0Maj49rO534XHTERgktvjfXms3BgO6O0zRmuMSw70WbRU/4j0OAA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H2-F1",
+      "resultado": "validada",
+      "motivo": "Aprobada: commit 78fa184 con 2,638 checks y el modelo 3D correcto en runClient. Angel observó después que el vidrio se veía oscuro y la tubería gruesa, lo que se corrigió en v0.8.1 y v0.8.2.",
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "6c8b57e00de89889c543832c1f2d8e3446a7178ba016dfc38be5ffeb00c074b5",
+      "definicion_sha256": "4b5c2d444cd7bffaa40d15b2e75b667f23872a21830a3691ab5559b9a4f259fd",
+      "capturas": [
+        {
+          "archivo": "capturas/H2-F1-1.png",
+          "descripcion": "runClient de v0.8.0: líneas de tuberías 3D de los 4 tiers con marco metálico y ventana central.",
+          "fecha": "2026-12-28T03:38:59-06:00",
+          "commit": "78fa184",
+          "sha256": "dd0f1c875476140d7c1f681d07c90fb1a65a08209725e361dda653d033ddf05a",
+          "ancho": 1600,
+          "alto": 900
+        },
+        {
+          "archivo": "capturas/H2-F1-2.png",
+          "descripcion": "runClient de v0.8.0: tubería de Diamante con puerto de inserción junto a un cofre.",
+          "fecha": "2026-12-28T03:38:59-06:00",
+          "commit": "78fa184",
+          "sha256": "62a60ce0f0088e7b2d4a3a4b0bcf7a5550abfaaa4164a6260505f620d2f0e2a8",
+          "ancho": 1600,
+          "alto": 900
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Modelo 3D de los 4 tiers con marco metálico y ventana central, puertos sobre la tubería y checks de modelos.",
+        "resultado": "Aprobada: commit 78fa184 con 2,638 checks y el modelo 3D correcto en runClient. Angel observó después que el vidrio se veía oscuro y la tubería gruesa, lo que se corrigió en v0.8.1 y v0.8.2.",
+        "commit": "78fa184",
+        "fecha": "2026-12-28T03:38:59-06:00"
+      },
+      "firma": "FixOPyYveiaFuxFTYXEa480dWAen7ak+WFHXX/aGhFN7jgm/dua/Nrt6CN+R6+40pz6sEi+0yk45Pj2pRQowDA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H2-F2",
+      "resultado": "validada",
+      "motivo": "Aprobada: commit 4b8d2fe con 2,726 checks y vidrio transparente visible en runClient.",
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "17f93e333d5ed7611600205ff8a5248efb28059e47bdeaf882c1385aae4d81da",
+      "definicion_sha256": "257be16e95b71ee8aecc611a231773280e259db1758f3a3f79a96e9a8937f2df",
+      "capturas": [
+        {
+          "archivo": "capturas/H2-F2-1.png",
+          "descripcion": "runClient de v0.8.1: tuberías de los 4 tiers con ventanas de vidrio transparente.",
+          "fecha": "2026-12-28T03:38:59-06:00",
+          "commit": "4b8d2fe",
+          "sha256": "e0f65bc61fa64825fa29f246bdd6c2ca92065937508c8d9a3ddf9195a939766f",
+          "ancho": 1600,
+          "alto": 900
+        },
+        {
+          "archivo": "capturas/H2-F2-2.png",
+          "descripcion": "runClient de v0.8.1: cruces de tuberías de los 4 tiers con vidrio transparente.",
+          "fecha": "2026-12-28T03:38:59-06:00",
+          "commit": "4b8d2fe",
+          "sha256": "3408c5763e4c8c4055680e5ec72cd6f3b8cec5ec014aade70373576133421da2",
+          "ancho": 1600,
+          "alto": 900
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Transparencia del vidrio en los 4 tiers con render cutout, marco opaco y checks de modelos.",
+        "resultado": "Aprobada: commit 4b8d2fe con 2,726 checks y vidrio transparente visible en runClient.",
+        "commit": "4b8d2fe",
+        "fecha": "2026-12-28T03:38:59-06:00"
+      },
+      "firma": "eHf+J7UM2tFMr5x4AwS4e1QM5k2uoUPuvJrpIMFg3nf7uu3C7mz1UVbMtMwCw0RvbiihYxMMwEmw3XWLaTvIAA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H2-F3",
+      "resultado": "validada",
+      "motivo": "Aprobada: commit 96f854e con 2,726 checks, test_v082.py 23/23 y verificación visual en runClient.",
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "087c91e1688a3806b0132e1b968a5886c0ba68735691cfabaceda2dc17d9d7c6",
+      "definicion_sha256": "a9350548793e5db3a6200ddf4162109aea14741da5597a0783f492a8388059ea",
+      "capturas": [
+        {
+          "archivo": "capturas/H2-F3-1.png",
+          "descripcion": "runClient de v0.8.2: líneas delgadas de los 4 tiers sobre fondo claro.",
+          "fecha": "2026-12-28T03:38:59-06:00",
+          "commit": "96f854e",
+          "sha256": "7aea37048f4ce0859a9e5693c0231859957bbc33ccb18b5189c6ea76cde5e9fb",
+          "ancho": 1920,
+          "alto": 1080
+        },
+        {
+          "archivo": "capturas/H2-F3-2.png",
+          "descripcion": "runClient de v0.8.2: puerto de extracción (ámbar) y puerto de inserción (azul) con las flechas de la banda alineadas con la tubería.",
+          "fecha": "2026-12-28T03:38:59-06:00",
+          "commit": "96f854e",
+          "sha256": "489af48104cb89dcd9676aa6a67bc2c397449e4f2b280e133b4be1a9d3211663",
+          "ancho": 1920,
+          "alto": 1080
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Grosor de la tubería, colisión y selección, y orientación de las flechas de la banda en las caras de los puertos en extracción e inserción.",
+        "resultado": "Aprobada: commit 96f854e con 2,726 checks, test_v082.py 23/23 y verificación visual en runClient.",
+        "commit": "96f854e",
+        "fecha": "2026-12-28T03:38:59-06:00"
+      },
+      "firma": "8FziXYeSlM/wuAvUO0vS0klySPYZhdfn+9tv9jqFEGc9FllubEPXDd5nWU4wy8VnhKYeOTglHu/TT7Hohl1HAA=="
+    }
+  ]
+}

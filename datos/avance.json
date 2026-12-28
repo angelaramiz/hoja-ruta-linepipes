@@ -1,0 +1,179 @@
+{
+  "actualizado": "2026-12-28T03:38:59-06:00",
+  "fases": {
+    "H1-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H1-F1-C1",
+        "H1-F1-C2",
+        "H1-F1-C3",
+        "H1-F1-C4"
+      ],
+      "nota": "Validada por mine: de v0.3.0 a v0.5.1 se cerró el backlog #1 a #7; 107/107 pruebas de servidor Forge y 456 checks de modelos.",
+      "evidencia": {
+        "commit": "cca565d",
+        "pruebas": "107/107 pruebas de servidor Forge; 456 checks de modelos (check_models.py)."
+      },
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H1-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H1-F2-C1",
+        "H1-F2-C2",
+        "H1-F2-C3",
+        "H1-F2-C4"
+      ],
+      "nota": "Validada por mine: puerto único con modo por llave y GUI de modo único; 120/120 pruebas de servidor Forge y 504 checks de modelos.",
+      "evidencia": {
+        "commit": "eecec0e",
+        "pruebas": "120/120 pruebas de servidor Forge; 504 checks de modelos."
+      },
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H1-F3": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H1-F3-C1",
+        "H1-F3-C2",
+        "H1-F3-C3",
+        "H1-F3-C4"
+      ],
+      "nota": "Validada por mine: 4 tiers de tuberías y puertos (Cobre, Hierro, Oro, Diamante); 136/136 pruebas de servidor Forge.",
+      "evidencia": {
+        "commit": "f28b5ca",
+        "pruebas": "136/136 pruebas de servidor Forge."
+      },
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H1-F4": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H1-F4-C1",
+        "H1-F4-C2",
+        "H1-F4-C3"
+      ],
+      "nota": "Validada por mine: 8 íconos 16×16 pixel-art; 136/136 pruebas de servidor Forge y 1,686 checks de modelos.",
+      "evidencia": {
+        "commit": "9ff437e",
+        "pruebas": "136/136 pruebas de servidor Forge; 1,686 checks de modelos."
+      },
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H2-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H2-F1-C1",
+        "H2-F1-C2",
+        "H2-F1-C3"
+      ],
+      "nota": "Validada por mine: modelo 3D con marco metálico por tier y ventana central; 2,638 checks de modelos.",
+      "evidencia": {
+        "commit": "78fa184",
+        "pruebas": "2,638 checks de modelos; verificación en runClient."
+      },
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H2-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H2-F2-C1",
+        "H2-F2-C2",
+        "H2-F2-C3"
+      ],
+      "nota": "Validada por mine: vidrio transparente minecraft:cutout en los 4 tiers; 2,726 checks de modelos.",
+      "evidencia": {
+        "commit": "4b8d2fe",
+        "pruebas": "2,726 checks de modelos; 136/136 pruebas de servidor Forge."
+      },
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H2-F3": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H2-F3-C1",
+        "H2-F3-C2",
+        "H2-F3-C3"
+      ],
+      "nota": "Validada por mine: tubería delgada (~5 px) y flechas de la banda alineadas; 2,726 checks, test_v082.py 23/23.",
+      "evidencia": {
+        "commit": "96f854e",
+        "pruebas": "2,726 checks de modelos; test_v082.py 23/23; 136/136 pruebas de servidor Forge."
+      },
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H2-F4": {
+      "estado": "en_curso",
+      "criterios_cumplidos": [],
+      "nota": "En curso con dev_mine (tarea c-my72zha8-53cc): triángulos limpios en puertos y brazos, auto-orientación al encadenar tuberías y desconexión manual con Shift + clic derecho con la llave. Todavía no se entrega ni se verifica.",
+      "evidencia": {},
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    }
+  },
+  "bitacora": [
+    {
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F1",
+      "texto": "H1-F1: criterio cumplido H1-F1-C1; criterio cumplido H1-F1-C2; criterio cumplido H1-F1-C3; criterio cumplido H1-F1-C4; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F2",
+      "texto": "H1-F2: criterio cumplido H1-F2-C1; criterio cumplido H1-F2-C2; criterio cumplido H1-F2-C3; criterio cumplido H1-F2-C4; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F3",
+      "texto": "H1-F3: criterio cumplido H1-F3-C1; criterio cumplido H1-F3-C2; criterio cumplido H1-F3-C3; criterio cumplido H1-F3-C4; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T03:38:58-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H1-F4",
+      "texto": "H1-F4: criterio cumplido H1-F4-C1; criterio cumplido H1-F4-C2; criterio cumplido H1-F4-C3; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H2-F1",
+      "texto": "H2-F1: criterio cumplido H2-F1-C1; criterio cumplido H2-F1-C2; criterio cumplido H2-F1-C3; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H2-F2",
+      "texto": "H2-F2: criterio cumplido H2-F2-C1; criterio cumplido H2-F2-C2; criterio cumplido H2-F2-C3; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H2-F3",
+      "texto": "H2-F3: criterio cumplido H2-F3-C1; criterio cumplido H2-F3-C2; criterio cumplido H2-F3-C3; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T03:38:59-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H2-F4",
+      "texto": "H2-F4: nota; estado pendiente → en_curso."
+    }
+  ]
+}

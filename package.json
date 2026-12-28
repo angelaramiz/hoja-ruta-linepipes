@@ -1,0 +1,12 @@
+{
+  "name": "plantilla-hoja-de-ruta",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node herramientas/construir.mjs",
+    "test": "node --test pruebas/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
