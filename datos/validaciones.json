@@ -407,6 +407,90 @@
         "fecha": "2026-12-28T06:40:30-06:00"
       },
       "firma": "iY1jjcs45OlZQYLV9M8zlzMCjfhhL2WZLGaq403EEb7WwpVLb3iwshWcbnRb60pEjRWg3Y0I2GYLRHCJ25CqCw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H4-F1",
+      "resultado": "validada",
+      "motivo": "Aprobada: test_h4f1 5/5 (16 bloques y 364 modelos, recetas con más material, capacidades por grosor, buffer 4/8/16/32 persistente tras recargar el chunk y drops exactos al romper), check_models 26,119 OK y gradle build OK; en vivo se ven los 4 grosores crecientes en Cobre, Hierro, Oro y Netherita.",
+      "fecha": "2026-12-28T08:47:02-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "f69b39617eccc2048fbc542c6138a88bee55ff8e426d8eb8fa3e88508ee6f1a4",
+      "definicion_sha256": "7484cd357a41500b1bc36e2c175d7053f7f45c98a068eab8fa6039906a1fbbdf",
+      "capturas": [
+        {
+          "archivo": "capturas/H4-F1-1.png",
+          "descripcion": "runClient de v1.0.0: cuatro filas de tuberías, una por metal (Cobre, Hierro, Oro y Netherita), cada una con sus 4 grosores crecientes de izquierda a derecha: 1x Normal, 2x Ancha, 4x Enorme y 8x Colosal.",
+          "fecha": "2026-12-28T08:47:02-06:00",
+          "commit": "d8c8303316c90d6f3b374723b1f995e169356afbea5daebaf11a21b35f35391f",
+          "sha256": "84ce415c79367aa77f7a1d03f9b21f81e376dbcc03b85d1f9c69196a86c25b52",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Commit d8c8303316c90d6f3b374723b1f995e169356afbea5daebaf11a21b35f35391f: 4 grosores (1x Normal, 2x Ancha, 4x Enorme, 8x Colosal) en los 4 metales (16 bloques/ítems, hitbox y render escalados, recetas con más material, nombres en 3 idiomas) y buffer interno tipo tolva sin GUI de 4/8/16/32 ítems por bloque, persistente en NBT y con drops exactos, en pruebas de servidor y en runClient.",
+        "resultado": "Aprobada: test_h4f1 5/5 (16 bloques y 364 modelos, recetas con más material, capacidades por grosor, buffer 4/8/16/32 persistente tras recargar el chunk y drops exactos al romper), check_models 26,119 OK y gradle build OK; en vivo se ven los 4 grosores crecientes en Cobre, Hierro, Oro y Netherita.",
+        "commit": "d8c8303316c90d6f3b374723b1f995e169356afbea5daebaf11a21b35f35391f",
+        "fecha": "2026-12-28T08:47:02-06:00"
+      },
+      "firma": "CbE5Z+hW5xgRtHZGmo5/shkvD3znYYVxPuwBioFxkpTCl4hTskKY6E67AKb4tYC3QdEIB/S33qZ4x9OeEDXfCA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H4-F2",
+      "resultado": "validada",
+      "motivo": "Aprobada: test_h4f2 3/3 (Jade solo compileOnly sin clases de Jade en el jar, datos del HUD y carga aislada con y sin Jade), 0 ERROR sin Jade y con Jade real; en vivo el HUD de Jade muestra metal, grosor, capacidad, oxidación/encerado y buffer interno 5/16 ítems.",
+      "fecha": "2026-12-28T08:47:02-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "91b7c87d2a8840fdb858d7fb6f46bc3b5aa5c2d29a416e3e5acf5c596e58cf9d",
+      "definicion_sha256": "b37e9323743c7849ba231bb1bf805ab0de208961c7962a1e0d3030176ea6caf8",
+      "capturas": [
+        {
+          "archivo": "capturas/H4-F2-1.png",
+          "descripcion": "runClient de v1.0.0 con el mod real de Jade (Forge 1.20.1): al mirar una tubería de cobre 4x, el HUD de Jade muestra «Tubería de cobre (4x Enorme)», metal y grosor, capacidad 16 ítems/ciclo (8 ítems/s), estado de oxidación desgastada encerada con panal y «Buffer interno: 5/16 ítems».",
+          "fecha": "2026-12-28T08:47:02-06:00",
+          "commit": "560114f62c2b5a7dbdc6c02e2f67d5e23fd2f7ea6c46ed2df626ad3b8f740610",
+          "sha256": "a39f59e4575fefbcd7368cb249a3fe06d1f6c7182cb1aab8e8889434d85f9e03",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Commit 560114f62c2b5a7dbdc6c02e2f67d5e23fd2f7ea6c46ed2df626ad3b8f740610: integración opcional con Jade 11.13.1+forge (compileOnly, 0 clases snownee/jade en linepipes-1.0.0.jar), carga sin errores sin Jade y con el mod real de Jade en Forge 1.20.1-47.4.10, y HUD con metal, grosor, capacidad, oxidación/encerado y buffer interno, en pruebas de servidor y en runClient.",
+        "resultado": "Aprobada: test_h4f2 3/3 (Jade solo compileOnly sin clases de Jade en el jar, datos del HUD y carga aislada con y sin Jade), 0 ERROR sin Jade y con Jade real; en vivo el HUD de Jade muestra metal, grosor, capacidad, oxidación/encerado y buffer interno 5/16 ítems.",
+        "commit": "560114f62c2b5a7dbdc6c02e2f67d5e23fd2f7ea6c46ed2df626ad3b8f740610",
+        "fecha": "2026-12-28T08:47:02-06:00"
+      },
+      "firma": "BBgUxNyv3xPrdT6e6I8cOHbxy7vzvp7GuECco6FfKXRGNOtf84jsKyhHLgBaGZijvmQd1LNcj7YyA5rAOH+6Cg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H4-F3",
+      "resultado": "validada",
+      "motivo": "Aprobada: test_h4f3 6/6 (Adaptador 1x-2x, caudal del tramo más lento, sin Adaptador no conecta, no mezcla metales, sin puerto no conecta al cofre y Adaptador compartido), regresión completa 23 suites 218/218, check_models 26,119 OK y gradle build OK; en vivo el Adaptador une grosores distintos y sin él quedan separados.",
+      "fecha": "2026-12-28T08:47:02-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "1dafddbb7ab07e093a98d13cfd8f6802174354d448ae4efac617421f03306be9",
+      "definicion_sha256": "e2641f3b45d687dfece9eaf62ad1b1d324c83df0960b9f760d7650ef166d81d6",
+      "capturas": [
+        {
+          "archivo": "capturas/H4-F3-1.png",
+          "descripcion": "runClient de v1.0.0: a la izquierda, un cofre con puerto de extracción, tubería de cobre delgada, Adaptador universal, tubería de cobre gruesa y puerto de inserción hacia otro cofre, conectados por el Adaptador; a la derecha, la misma pareja de grosores sin Adaptador queda separada, sin conexión.",
+          "fecha": "2026-12-28T08:47:02-06:00",
+          "commit": "30085d38f6018609677b7e8bd0f430fc9d928677dd0e4e9bdb447546915f78ea",
+          "sha256": "5e1ce809adb6ee4e32e5a68ec60a71e51302d96eba3b4cc2938076fbb8b715cc",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Commit 30085d38f6018609677b7e8bd0f430fc9d928677dd0e4e9bdb447546915f78ea: Adaptador universal linepipes:adapter conecta grosores distintos del mismo metal, sin Adaptador no conectan, el caudal se limita al grosor mínimo de la red, no mezcla metales y sin puerto no conecta a contenedores, en pruebas de servidor y en runClient.",
+        "resultado": "Aprobada: test_h4f3 6/6 (Adaptador 1x-2x, caudal del tramo más lento, sin Adaptador no conecta, no mezcla metales, sin puerto no conecta al cofre y Adaptador compartido), regresión completa 23 suites 218/218, check_models 26,119 OK y gradle build OK; en vivo el Adaptador une grosores distintos y sin él quedan separados.",
+        "commit": "30085d38f6018609677b7e8bd0f430fc9d928677dd0e4e9bdb447546915f78ea",
+        "fecha": "2026-12-28T08:47:02-06:00"
+      },
+      "firma": "VxoYqCyCSFBQMwTQt+uOoPW2mlD9IUZW+O6ODLe3tyBZ780Sco3CfGd7j75M8i1rKMNzBgaAssWQVc1amlXPBw=="
     }
   ]
 }
