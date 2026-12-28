@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T08:47:00-06:00",
+  "actualizado": "2026-12-28T10:52:05-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -241,6 +241,22 @@
       "fecha": "2026-12-28T08:47:00-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H5-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H5-F1-C1",
+        "H5-F1-C2",
+        "H5-F1-C3"
+      ],
+      "nota": "Entregada por dev_mine: v1.1.0 H5-F1 (commit 84325a5). 20 bloques/ítems de tubería inalámbrica (4 metales × T1–T5) con 5 alcances: T1 mismo chunk (1×1), T2 3×3, T3 5×5, T4 toda la dimensión y T5 interdimensional. Enlace mutuo 1:1 con alcance efectivo = tier menor; transfiere solo con los chunks de ambos extremos cargados (isLoaded, sin forzar carga); conserva velocidad, filtros, Adaptador y la regla de sin contenedor sin puerto. Jade 11.13.1+forge opcional muestra tier, enlace, estado y buffer. Verificada en vivo por mine en runClient con el mod real de Jade.",
+      "evidencia": {
+        "commit": "84325a576de29c370ddd094d406389ddeee849513c76a9011dc192b0e5f04931",
+        "pruebas": "test_h5f1 10/10 con Jade real y 10/10 sin Jade; regresión completa 24 suites 228/228; check_models 29,265 OK; gradle build OK; Jade 11.13.1+forge compileOnly, 0 clases de Jade en linepipes-1.1.0.jar; 0 ERROR en cliente real con Jade."
+      },
+      "fecha": "2026-12-28T10:52:05-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
   },
   "bitacora": [
@@ -339,6 +355,12 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H4-F3",
       "texto": "H4-F3: criterio cumplido H4-F3-C1; criterio cumplido H4-F3-C2; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T10:52:05-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H5-F1",
+      "texto": "H5-F1: criterio cumplido H5-F1-C1; criterio cumplido H5-F1-C2; criterio cumplido H5-F1-C3; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
     }
   ]
 }

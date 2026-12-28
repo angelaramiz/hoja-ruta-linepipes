@@ -491,6 +491,43 @@
         "fecha": "2026-12-28T08:47:02-06:00"
       },
       "firma": "VxoYqCyCSFBQMwTQt+uOoPW2mlD9IUZW+O6ODLe3tyBZ780Sco3CfGd7j75M8i1rKMNzBgaAssWQVc1amlXPBw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H5-F1",
+      "resultado": "validada",
+      "motivo": "Aprobada: test_h5f1 10/10 con Jade real y 10/10 sin Jade, regresión completa 24 suites 228/228, check_models 29,265 OK y gradle build OK; Jade compileOnly con 0 clases de Jade en linepipes-1.1.0.jar y 0 ERROR en cliente real con Jade; en vivo el HUD de Jade muestra tier T4, enlace, estado enlazado, capacidad y buffer, y la pareja inalámbrica transfiere sin tubería física entre los extremos.",
+      "fecha": "2026-12-28T10:52:09-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "000ccd1811cf04a38d22b3dd26d19658a41e6de52d12a4ebbece82b9eea772ce",
+      "definicion_sha256": "0f9d4a4863694154f6b21153c81ff0a95d5752db346a418b52207fc3ab78eb5b",
+      "capturas": [
+        {
+          "archivo": "capturas/H5-F1-1.png",
+          "descripcion": "runClient de v1.1.0 con el mod real de Jade 11.13.1+forge: tubería inalámbrica de hierro junto a un puerto y un barril; el HUD de Jade muestra «Tubería inalámbrica de hierro T4 (toda la dimensión)», metal hierro, tier de alcance T4, capacidad 4 ítems/ciclo · 8 ítems/s, enlace inalámbrico con las coordenadas del otro extremo, «Estado del enlace: enlazado» y buffer interno 0/4 ítems.",
+          "fecha": "2026-12-28T10:52:09-06:00",
+          "commit": "84325a576de29c370ddd094d406389ddeee849513c76a9011dc192b0e5f04931",
+          "sha256": "48b74e917ac1011240d91432ff274c90af97fa6e48bbb8e8a13f8a58ac4ba227",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H5-F1-2.png",
+          "descripcion": "runClient de v1.1.0: pareja de tuberías inalámbricas separadas, cada una conectada a su barril con puerto, sin tubería física entre ellas; al fondo, los rótulos T1, T2, T3, T4 y T5 de los 5 tiers de alcance.",
+          "fecha": "2026-12-28T10:52:09-06:00",
+          "commit": "84325a576de29c370ddd094d406389ddeee849513c76a9011dc192b0e5f04931",
+          "sha256": "675e2eeac362a3e9114a0bf1caef73b496fb980c8f541e74a2aaa5a3e7129a16",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Commit 84325a576de29c370ddd094d406389ddeee849513c76a9011dc192b0e5f04931: 20 bloques/ítems de tubería inalámbrica (4 metales × T1–T5); 5 alcances (T1 mismo chunk 1×1, T2 3×3, T3 5×5, T4 toda la dimensión, T5 interdimensional); enlace mutuo 1:1 con alcance efectivo = tier menor de ambos extremos; transferencia estricta solo con los chunks de ambos extremos cargados (isLoaded, sin forzar carga); se conservan velocidad, filtros, Adaptador y la regla de sin contenedor sin puerto; Jade 11.13.1+forge opcional (compileOnly, 0 clases de Jade en el jar), en pruebas de servidor y en runClient con el mod real de Jade.",
+        "resultado": "Aprobada: test_h5f1 10/10 con Jade real y 10/10 sin Jade, regresión completa 24 suites 228/228, check_models 29,265 OK y gradle build OK; Jade compileOnly con 0 clases de Jade en linepipes-1.1.0.jar y 0 ERROR en cliente real con Jade; en vivo el HUD de Jade muestra tier T4, enlace, estado enlazado, capacidad y buffer, y la pareja inalámbrica transfiere sin tubería física entre los extremos.",
+        "commit": "84325a576de29c370ddd094d406389ddeee849513c76a9011dc192b0e5f04931",
+        "fecha": "2026-12-28T10:52:09-06:00"
+      },
+      "firma": "4wSYwTidq8xLw/GM2t6FZzbx2UVO7E2eIR9p0FDDMGLgTgYakTvKBGMpAXJ++N2b5hpocB0AeADhy5mOIYq8Bg=="
     }
   ]
 }
