@@ -263,6 +263,73 @@
       "afecta": [
         "H6-F1"
       ]
+    },
+    {
+      "fecha": "2026-12-28T05:08:50-06:00",
+      "quien": "Angel",
+      "motivo": "Cerrar el Hito 2 con la corrección v0.8.4 de conexión a contenedores",
+      "accion": "agregar",
+      "id": "H2-F5",
+      "resumen": "Se añadió la fase H2-F5: Tuberías sin puerto no se conectan a contenedores (v0.8.4)",
+      "detalle": [],
+      "afecta": [
+        "H2-F5"
+      ]
+    },
+    {
+      "fecha": "2026-12-28T05:08:50-06:00",
+      "quien": "Angel",
+      "motivo": "El Hito 2 cierra con v0.8.4",
+      "accion": "editar",
+      "id": "H2",
+      "resumen": "Se modificó el hito H2",
+      "detalle": [
+        {
+          "campo": "nombre",
+          "antes": "Rediseño 3D, vidrio transparente y UX de flujo (v0.8.0 → v0.8.3)",
+          "despues": "Rediseño 3D, vidrio transparente y UX de flujo (v0.8.0 → v0.8.4)"
+        }
+      ],
+      "afecta": [
+        "H2"
+      ]
+    },
+    {
+      "fecha": "2026-12-28T05:08:53-06:00",
+      "quien": "Angel",
+      "motivo": "Angel definió Oro = velocidad y el escalado de Netherita de 64 ítems/s en 1x a 512 ítems/s en 8x, compatible con Bigger Stacks",
+      "accion": "editar",
+      "id": "H3-F3",
+      "resumen": "Se modificó la fase H3-F3 (si estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "logro",
+          "antes": "Cobre, Oro y Netherite tienen propiedades propias al estilo BuildCraft o Classic Pipes.",
+          "despues": "Cobre se oxida y alarga su ciclo de ticks (se puede encerar con panal). Oro (Tier 3): velocidad (impulso de velocidad de transporte estilo BuildCraft). Netherita (Tier 4): arranca en 64 ítems/s en grosor 1x y escala exponencialmente hasta 512 ítems/s en 8x (Colosal), respetando dinámicamente IItemHandler.getSlotLimit() y el tamaño real de stack para integrarse sin tope artificial de 64 con mods como Bigger Stacks."
+        }
+      ],
+      "afecta": [
+        "H3-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-28T05:08:54-06:00",
+      "quien": "Angel",
+      "motivo": "Decisiones finales de Angel para las propiedades de Oro y Netherita",
+      "accion": "editar",
+      "id": "H3-F3-C1",
+      "resumen": "Se modificó el criterio H3-F3-C1 (si H3-F3 estaba validada, pide nueva validación)",
+      "detalle": [
+        {
+          "campo": "texto",
+          "antes": "Angel define la propiedad especial de Cobre, Oro y Netherite.",
+          "despues": "Cobre: la oxidación alarga el ciclo de ticks y se puede encerar con panal. Oro (Tier 3): velocidad (impulso de velocidad de transporte estilo BuildCraft). Netherita (Tier 4): arranca en 64 ítems/s en grosor 1x y escala exponencialmente hasta 512 ítems/s en 8x (Colosal), respetando dinámicamente IItemHandler.getSlotLimit() y el tamaño real de stack para integrarse sin tope artificial de 64 con mods como Bigger Stacks."
+        }
+      ],
+      "afecta": [
+        "H3-F3-C1",
+        "H3-F3"
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@
     "hito": 7,
     "fases": {
       "H1": 5,
-      "H2": 5,
+      "H2": 6,
       "H3": 4,
       "H4": 4,
       "H5": 2,
@@ -26,7 +26,8 @@
       "H4-F2": 3,
       "H4-F3": 3,
       "H5-F1": 4,
-      "H6-F1": 3
+      "H6-F1": 3,
+      "H2-F5": 5
     }
   },
   "hitos": [
@@ -162,7 +163,7 @@
     {
       "id": "H2",
       "orden": 2,
-      "nombre": "Rediseño 3D, vidrio transparente y UX de flujo (v0.8.0 → v0.8.3)",
+      "nombre": "Rediseño 3D, vidrio transparente y UX de flujo (v0.8.0 → v0.8.4)",
       "objetivo": "Tuberías 3D delgadas con marco metálico y vidrio transparente, flechas claras y flujo fácil de orientar.",
       "depende_de": [],
       "cancelado": false,
@@ -275,6 +276,37 @@
             }
           ],
           "origen": "Mejoras de UX pedidas por Angel"
+        },
+        {
+          "id": "H2-F5",
+          "orden": 5,
+          "nombre": "Tuberías sin puerto no se conectan a contenedores (v0.8.4)",
+          "logro": "Las tuberías sin puerto nunca se conectan a contenedores con inventario; solo conectan al instalar un puerto.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H2-F5-C1",
+              "orden": 1,
+              "texto": "Sin puerto no hay conexión, brazo, socket ni hitbox hacia contenedores con inventario."
+            },
+            {
+              "id": "H2-F5-C2",
+              "orden": 2,
+              "texto": "Al instalar un puerto la tubería se conecta al contenedor, y al quitarlo se desconecta."
+            },
+            {
+              "id": "H2-F5-C3",
+              "orden": 3,
+              "texto": "Las tuberías del mismo tier siguen conectándose entre sí."
+            },
+            {
+              "id": "H2-F5-C4",
+              "orden": 4,
+              "texto": "Commit 3252045 con check_models 2,732 OK, test_v084 8/8 y verificación visual en runClient."
+            }
+          ],
+          "origen": "QA visual de mine sobre v0.8.3: las tuberías sin puerto se conectaban a los cofres"
         }
       ]
     },
@@ -337,14 +369,14 @@
           "id": "H3-F3",
           "orden": 3,
           "nombre": "Propiedades especiales de Cobre, Oro y Netherite",
-          "logro": "Cobre, Oro y Netherite tienen propiedades propias al estilo BuildCraft o Classic Pipes.",
+          "logro": "Cobre se oxida y alarga su ciclo de ticks (se puede encerar con panal). Oro (Tier 3): velocidad (impulso de velocidad de transporte estilo BuildCraft). Netherita (Tier 4): arranca en 64 ítems/s en grosor 1x y escala exponencialmente hasta 512 ítems/s en 8x (Colosal), respetando dinámicamente IItemHandler.getSlotLimit() y el tamaño real de stack para integrarse sin tope artificial de 64 con mods como Bigger Stacks.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
             {
               "id": "H3-F3-C1",
               "orden": 1,
-              "texto": "Angel define la propiedad especial de Cobre, Oro y Netherite."
+              "texto": "Cobre: la oxidación alarga el ciclo de ticks y se puede encerar con panal. Oro (Tier 3): velocidad (impulso de velocidad de transporte estilo BuildCraft). Netherita (Tier 4): arranca en 64 ítems/s en grosor 1x y escala exponencialmente hasta 512 ítems/s en 8x (Colosal), respetando dinámicamente IItemHandler.getSlotLimit() y el tamaño real de stack para integrarse sin tope artificial de 64 con mods como Bigger Stacks."
             },
             {
               "id": "H3-F3-C2",

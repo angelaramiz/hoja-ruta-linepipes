@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T03:38:59-06:00",
+  "actualizado": "2026-12-28T05:08:53-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -117,11 +117,36 @@
       "actualizado_por": "dev_mine (openbot-pm_vm)"
     },
     "H2-F4": {
-      "estado": "en_curso",
-      "criterios_cumplidos": [],
-      "nota": "En curso con dev_mine (tarea c-my72zha8-53cc): triángulos limpios en puertos y brazos, auto-orientación al encadenar tuberías y desconexión manual con Shift + clic derecho con la llave. Todavía no se entrega ni se verifica.",
-      "evidencia": {},
-      "fecha": "2026-12-28T03:38:59-06:00",
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H2-F4-C1",
+        "H2-F4-C2",
+        "H2-F4-C3",
+        "H2-F4-C4"
+      ],
+      "nota": "Entregada por dev_mine: v0.8.3 (commit 02d95f1) con triángulos limpios, auto-orientación al encadenar y desconexión manual con Shift + llave. Verificada en vivo por mine en runClient.",
+      "evidencia": {
+        "commit": "02d95f1",
+        "pruebas": "check_models 2,732 OK; test_v082.py 23/23; test_v083.py 18/18; 136/136 pruebas de servidor Forge; gradle test y build OK."
+      },
+      "fecha": "2026-12-28T05:08:50-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H2-F5": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H2-F5-C1",
+        "H2-F5-C2",
+        "H2-F5-C3",
+        "H2-F5-C4"
+      ],
+      "nota": "Entregada por dev_mine: v0.8.4 (commit 3252045). Sin puerto no hay conexión ni brazo hacia contenedores; solo conectan al instalar un puerto. Verificada en vivo por mine en runClient.",
+      "evidencia": {
+        "commit": "3252045",
+        "pruebas": "check_models 2,732 OK; test_v082 23/23; test_v083 18/18; test_v084 8/8; 15 suites anteriores 136/136; gradle test y build OK."
+      },
+      "fecha": "2026-12-28T05:08:53-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
@@ -174,6 +199,18 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H2-F4",
       "texto": "H2-F4: nota; estado pendiente → en_curso."
+    },
+    {
+      "fecha": "2026-12-28T05:08:50-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H2-F4",
+      "texto": "H2-F4: criterio cumplido H2-F4-C1; criterio cumplido H2-F4-C2; criterio cumplido H2-F4-C3; criterio cumplido H2-F4-C4; nota; evidencia: commit; evidencia: pruebas; estado en_curso → por_verificar."
+    },
+    {
+      "fecha": "2026-12-28T05:08:53-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H2-F5",
+      "texto": "H2-F5: criterio cumplido H2-F5-C1; criterio cumplido H2-F5-C2; criterio cumplido H2-F5-C3; criterio cumplido H2-F5-C4; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
     }
   ]
 }

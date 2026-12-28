@@ -249,6 +249,80 @@
         "fecha": "2026-12-28T03:38:59-06:00"
       },
       "firma": "8FziXYeSlM/wuAvUO0vS0klySPYZhdfn+9tv9jqFEGc9FllubEPXDd5nWU4wy8VnhKYeOTglHu/TT7Hohl1HAA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H2-F4",
+      "resultado": "validada",
+      "motivo": "Aprobada: commit 02d95f1 con check_models 2,732 OK, test_v082 23/23, test_v083 18/18 y verificación visual en vivo en runClient.",
+      "fecha": "2026-12-28T05:08:58-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "ef0b0d977956df30884e6d730c6de1dab3dd0b7e503d4f4cefd692bd9193d230",
+      "definicion_sha256": "4a49c6073c6de92079dbf0363bd05548c48faeda388c91663a39f6218c79cfce",
+      "capturas": [
+        {
+          "archivo": "capturas/H2-F4-1.png",
+          "descripcion": "runClient de v0.8.3: acercamiento a los puertos y brazos con triángulos limpios que marcan el sentido del flujo.",
+          "fecha": "2026-12-28T05:08:58-06:00",
+          "commit": "02d95f1",
+          "sha256": "159ae72cff87ea666e894c5c0ffe561f2d8e84790d5cbea71e9ecbe30a1e9d56",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H2-F4-2.png",
+          "descripcion": "runClient de v0.8.3: cadena de tuberías con los triángulos orientados solos y un tramo desconectado a mano con Shift + llave.",
+          "fecha": "2026-12-28T05:08:58-06:00",
+          "commit": "02d95f1",
+          "sha256": "b192ae342071e167b42a55f2d2cb99aeaf85d2fe959d8d8c5e757cc108aebbe3",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Triángulos limpios en puertos y brazos, auto-orientación de flechas al colocar tuberías en cadena y desconexión o reconexión manual con Shift + clic derecho con la llave, en pruebas de servidor y en runClient.",
+        "resultado": "Aprobada: commit 02d95f1 con check_models 2,732 OK, test_v082 23/23, test_v083 18/18 y verificación visual en vivo en runClient.",
+        "commit": "02d95f1",
+        "fecha": "2026-12-28T05:08:58-06:00"
+      },
+      "firma": "EcCSl4DpohlBJrWBE88GH+9+bGkcqcyHO3HbdL1R3Jynf/09YRSalEZ3RLubEuyY/2PoBW72shlj4cI75jvRAw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H2-F5",
+      "resultado": "validada",
+      "motivo": "Aprobada: commit 3252045; las tuberías sin puerto nunca se conectan a contenedores con inventario y solo conectan al instalar un puerto.",
+      "fecha": "2026-12-28T05:08:58-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "dd91cbc6e17b40f796fd7ebc0bb5fb7e16310db3365eef1488d382a96ff537ba",
+      "definicion_sha256": "6888758cd052db7450702c151d2bf366655e0bdf143aed43aa0406783f1b3ef5",
+      "capturas": [
+        {
+          "archivo": "capturas/H2-F5-1.png",
+          "descripcion": "runClient de v0.8.4: tuberías sin puerto entre dos cofres, con los extremos tapados y sin brazo ni conexión hacia los cofres.",
+          "fecha": "2026-12-28T05:08:58-06:00",
+          "commit": "3252045",
+          "sha256": "d159dcf4d317f0370adc9cc950f657dc949d2d6ee1d065b4bc5d3080f768ab02",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H2-F5-2.png",
+          "descripcion": "runClient de v0.8.4: con puerto de Extracción (ámbar) a la izquierda y de Inserción (azul) a la derecha, la tubería se conecta a ambos cofres y los triángulos siguen el flujo.",
+          "fecha": "2026-12-28T05:08:58-06:00",
+          "commit": "3252045",
+          "sha256": "4ee89c5159717b97d781a1795db0b29cb72b6b922cca923c90dd0e8edaa4453d",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Tuberías junto a cofres sin puerto, instalación y retiro de puertos, y conexión entre tuberías del mismo tier, en pruebas de servidor y en runClient.",
+        "resultado": "Aprobada: commit 3252045 con check_models 2,732 OK, test_v084 8/8, test_v083 18/18, test_v082 23/23 y verificación visual en vivo en runClient: sin puerto no hay conexión a contenedores y con puerto sí.",
+        "commit": "3252045",
+        "fecha": "2026-12-28T05:08:58-06:00"
+      },
+      "firma": "Ann7yrtJlFu++0fUVfcy2IwxdqZizgiOvJxMJHbRqXmoRGbhwTRYwhda2SnCcK95ENxCU7ACmcJZFlFPE2qYCw=="
     }
   ]
 }
