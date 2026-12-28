@@ -528,6 +528,43 @@
         "fecha": "2026-12-28T10:52:09-06:00"
       },
       "firma": "4wSYwTidq8xLw/GM2t6FZzbx2UVO7E2eIR9p0FDDMGLgTgYakTvKBGMpAXJ++N2b5hpocB0AeADhy5mOIYq8Bg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H6-F1",
+      "resultado": "validada",
+      "motivo": "Aprobada: test_h6f1 8/8 con Jade real y 8/8 sin Jade, regresión completa 25 suites 236/236 con Jade real y 236/236 sin Jade, check_models 31,666 OK y gradle build OK con jar idéntico al entregado; Jade compileOnly con 0 clases de Jade en linepipes-1.2.0.jar y 0 ERROR en cliente real Forge 1.20.1-47.4.10 con Jade y JadePlugin cargado; en vivo el HUD de Jade muestra grosor 1x, caudal por canal, buffer y Canal 1 Agua y Canal 2 Lava a 400/2000 mB (canales en uso 2/4), y las tuberías de líquidos de los 4 metales y 4 grosores transportan agua y lava por la misma línea sin conectar con un tanque sin puerto.",
+      "fecha": "2026-12-28T12:57:25-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "634af4f86871ca6f0dd23d259f614d80147847e3724ac54a5a3de98809d74713",
+      "definicion_sha256": "ba51ce4d7e2ba90443e606cc74bc423edd9664e9b917e64c5512c7d4277b6920",
+      "capturas": [
+        {
+          "archivo": "capturas/H6-F1-1.png",
+          "descripcion": "Cliente de producción Forge 1.20.1-47.4.10 con v1.2.0: tuberías de líquidos multi-canal de los 4 metales y los 4 grosores 1x, 2x, 4x y 8x, con sus rótulos; agua y lava circulan por la misma línea entre dos tanques con puerto, y a la derecha una tubería junto a un tanque sin puerto no se conecta.",
+          "fecha": "2026-12-28T12:57:25-06:00",
+          "commit": "3f8cdfb76443cd42869583a8111eecb0699fe3f1fbbc566da6b817c2c12c340e",
+          "sha256": "0dbcc7ced24806b3e08e7c4d3181c93e7c02e7553aeb5b6ea1974961e94f7e78",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H6-F1-2.png",
+          "descripcion": "Cliente de producción Forge 1.20.1-47.4.10 con v1.2.0 y el mod real de Jade 11.13.1+forge: el HUD de Jade sobre una tubería de líquidos muestra «Tubería de líquidos de hierro (1x Estándar)», «Por canal: 500 mB/ciclo · 1000 mB/s · buffer 2000 mB», «Canal 1: Agua 400/2000 mB», «Canal 2: Lava 400/2000 mB», canales 3 y 4 vacíos y «Canales en uso: 2/4 · puertos: 1».",
+          "fecha": "2026-12-28T12:57:25-06:00",
+          "commit": "3f8cdfb76443cd42869583a8111eecb0699fe3f1fbbc566da6b817c2c12c340e",
+          "sha256": "f309f437eb7f3888067f011ff3f7d654174be2918b167f6d51f254371ab757a9",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Commit 3f8cdfb76443cd42869583a8111eecb0699fe3f1fbbc566da6b817c2c12c340e: 16 tuberías de líquidos multi-canal (4 metales × grosores 1x, 2x, 4x y 8x); varios líquidos a la vez por canales independientes sin mezclarse (agua y lava por la misma línea); misma red y mismos grosores que los ítems; tanque de prueba y regla de sin contenedor sin puerto; persistencia por canal; Jade 11.13.1+forge opcional (compileOnly, 0 clases de Jade en el jar), en pruebas de servidor y en cliente de producción con el mod real de Jade.",
+        "resultado": "Aprobada: test_h6f1 8/8 con Jade real y 8/8 sin Jade, regresión completa 25 suites 236/236 con Jade real y 236/236 sin Jade, check_models 31,666 OK y gradle build OK con jar idéntico al entregado; Jade compileOnly con 0 clases de Jade en linepipes-1.2.0.jar y 0 ERROR en cliente real Forge 1.20.1-47.4.10 con Jade y JadePlugin cargado; en vivo el HUD de Jade muestra grosor 1x, caudal por canal, buffer y Canal 1 Agua y Canal 2 Lava a 400/2000 mB (canales en uso 2/4), y las tuberías de líquidos de los 4 metales y 4 grosores transportan agua y lava por la misma línea sin conectar con un tanque sin puerto.",
+        "commit": "3f8cdfb76443cd42869583a8111eecb0699fe3f1fbbc566da6b817c2c12c340e",
+        "fecha": "2026-12-28T12:57:25-06:00"
+      },
+      "firma": "z7Gpd8VOHJUmlK3Jib1kb1tiufF1YGpXnXmdqLRx4TMHz2IA7cdqZBaJ47RiFE3HpC3WJIhrq/0gh7rkE3BbAg=="
     }
   ]
 }
