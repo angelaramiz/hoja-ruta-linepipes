@@ -29,3 +29,14 @@ La guía completa está en `COMO-USAR.md`.
 - `datos/capturas/`: capturas de evidencia de las fases verificadas.
 - `datos/cambios.json`: historial de cambios al plan.
 - `datos/validador_ed25519.pub`: clave pública del validador. La privada no está en el repositorio.
+
+## Parches menores
+
+Las correcciones, los errores y los ajustes se registran como parches menores en `datos/parches.json`. Quien verifica firma cada parche con:
+
+```
+node herramientas/validar-parche.mjs --datos borrador.json --clave /ruta/fuera/del/proyecto/validador_ed25519.pem
+```
+
+El formato del borrador está al inicio de `herramientas/validar-parche.mjs`. La firma Ed25519 cubre todo el parche, incluidas sus capturas. Los parches aparecen en su propia sección; el conteo de avance solo incluye las fases de los hitos. Si se altera un parche o una de sus capturas, la construcción falla.
+

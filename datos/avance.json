@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T12:57:18-06:00",
+  "actualizado": "2026-12-29T02:46:42-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -272,6 +272,86 @@
       "fecha": "2026-12-28T12:57:18-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H7-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H7-F1-C1",
+        "H7-F1-C2"
+      ],
+      "nota": "Entregada por dev_mine: H7-F1 unifica las 20 variantes Ender (4 metales × 5 tiers) en 5 tiers sin metal, con una sola cadena de 5 recetas.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "0de4bf18c1649d92094ced03c436ab35bfda049c05afccc0cb0c5701373ba545",
+        "pruebas": "test_h7f1 4/4. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR."
+      },
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H7-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H7-F2-C1",
+        "H7-F2-C2"
+      ],
+      "nota": "Entregada por dev_mine: H7-F2 agrega la forma y la colisión del puerto a las tuberías de ítems, Ender y líquidos, con detección común de la parte apuntada.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "a0ef5348ba540efef4f62db4450ef7961e5c88be974d6e03be8a20a600e506df",
+        "pruebas": "test_h7f2 5/5. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR."
+      },
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H7-F3": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H7-F3-C1",
+        "H7-F3-C2"
+      ],
+      "nota": "Entregada por dev_mine: H7-F3 permite instalar el puerto con Shift + clic derecho directamente sobre la cara de un cofre, barril o tanque.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "8e5d795589723b2ca4508d9ad670d430d38fa326bdfa1f6ec737e97e9ecd7aa4",
+        "pruebas": "test_h7f3 5/5 en 32ee5df. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR."
+      },
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H7-F4": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H7-F4-C1",
+        "H7-F4-C2"
+      ],
+      "nota": "Entregada por dev_mine: H7-F4 hace que la llave actúe sobre el puerto cuando se le apunta, alternando Extracción e Inserción.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "3248082f7343d62f6950397a3b51411df3e9c31a3ccb93ee91cab27dfda8727e",
+        "pruebas": "test_h7f4 5/5. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR."
+      },
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H7-F5": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H7-F5-C1",
+        "H7-F5-C2"
+      ],
+      "nota": "Entregada por dev_mine: H7-F5 corrige el índice de direcciones de los brazos en PipeBlock.getShape para las tuberías de ítems y Ender, y unifica la detección de núcleo, brazos y puertos.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "c1efc3ff197f2fe74d49415250d74680adbe19620f506ab4ce58df91011d68be",
+        "pruebas": "test_h7f5 4/4 (60 combinaciones de tuberías y direcciones). Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR."
+      },
+      "fecha": "2026-12-29T02:46:42-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
   },
   "bitacora": [
@@ -382,6 +462,36 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H6-F1",
       "texto": "H6-F1: criterio cumplido H6-F1-C1; criterio cumplido H6-F1-C2; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H7-F1",
+      "texto": "H7-F1: criterio cumplido H7-F1-C1; criterio cumplido H7-F1-C2; nota; evidencia: rama; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H7-F2",
+      "texto": "H7-F2: criterio cumplido H7-F2-C1; criterio cumplido H7-F2-C2; nota; evidencia: rama; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H7-F3",
+      "texto": "H7-F3: criterio cumplido H7-F3-C1; criterio cumplido H7-F3-C2; nota; evidencia: rama; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H7-F4",
+      "texto": "H7-F4: criterio cumplido H7-F4-C1; criterio cumplido H7-F4-C2; nota; evidencia: rama; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-29T02:46:42-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H7-F5",
+      "texto": "H7-F5: criterio cumplido H7-F5-C1; criterio cumplido H7-F5-C2; nota; evidencia: rama; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
     }
   ]
 }

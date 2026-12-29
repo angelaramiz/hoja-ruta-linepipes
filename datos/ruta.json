@@ -1,14 +1,15 @@
 {
   "version": 1,
   "siguientes": {
-    "hito": 7,
+    "hito": 8,
     "fases": {
       "H1": 5,
       "H2": 6,
       "H3": 4,
       "H4": 4,
       "H5": 2,
-      "H6": 2
+      "H6": 2,
+      "H7": 6
     },
     "criterios": {
       "H1-F1": 5,
@@ -27,7 +28,12 @@
       "H4-F3": 3,
       "H5-F1": 4,
       "H6-F1": 3,
-      "H2-F5": 5
+      "H2-F5": 5,
+      "H7-F1": 3,
+      "H7-F2": 3,
+      "H7-F3": 3,
+      "H7-F4": 3,
+      "H7-F5": 3
     }
   },
   "hitos": [
@@ -530,6 +536,121 @@
             }
           ],
           "origen": "Roadmap de Angel"
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "orden": 7,
+      "nombre": "Fixes (v1.2.4)",
+      "objetivo": "Una sola familia de tuberías Ender y puertos y brazos de tubería con forma, colisión e interacción correctas.",
+      "depende_de": [],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H7-F1",
+          "orden": 1,
+          "nombre": "Tuberías Ender unificadas",
+          "logro": "Existe una sola familia de tuberías Ender con sus 5 tiers de alcance, sin variantes por metal, y las tuberías anteriores migran al tier equivalente.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H7-F1-C1",
+              "orden": 1,
+              "texto": "Hay 5 tuberías Ender, una por tier de alcance, con una sola cadena de recetas."
+            },
+            {
+              "id": "H7-F1-C2",
+              "orden": 2,
+              "texto": "Las tuberías Ender anteriores migran al tier equivalente y conservan su enlace."
+            }
+          ],
+          "origen": "Correcciones pedidas por Angel el 2026-12-29"
+        },
+        {
+          "id": "H7-F2",
+          "orden": 2,
+          "nombre": "Forma y colisión del puerto",
+          "logro": "El puerto tiene su propia caja de selección y de colisión, por lo que el jugador puede apuntarle y ajustarlo.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H7-F2-C1",
+              "orden": 1,
+              "texto": "El puerto tiene forma de selección y de colisión propias en tuberías de ítems, Ender y líquidos."
+            },
+            {
+              "id": "H7-F2-C2",
+              "orden": 2,
+              "texto": "Al apuntar al puerto, el juego reconoce el puerto como la parte apuntada."
+            }
+          ],
+          "origen": "Correcciones pedidas por Angel el 2026-12-29"
+        },
+        {
+          "id": "H7-F3",
+          "orden": 3,
+          "nombre": "Colocar el puerto con Shift + clic sobre el cofre",
+          "logro": "Con Shift + clic derecho sobre un cofre o tanque, el puerto se instala en la tubería adyacente.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H7-F3-C1",
+              "orden": 1,
+              "texto": "Shift + clic derecho con el puerto sobre un cofre o tanque lo instala en la tubería adyacente."
+            },
+            {
+              "id": "H7-F3-C2",
+              "orden": 2,
+              "texto": "Si no hay una tubería compatible o ya hay un puerto, no se consume otro puerto."
+            }
+          ],
+          "origen": "Correcciones pedidas por Angel el 2026-12-29"
+        },
+        {
+          "id": "H7-F4",
+          "orden": 4,
+          "nombre": "Llave sobre el puerto",
+          "logro": "La llave usada sobre el puerto cambia el modo de ese puerto entre Extracción e Inserción.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H7-F4-C1",
+              "orden": 1,
+              "texto": "Usar la llave sobre el puerto alterna entre Extracción e Inserción sin cambiar las conexiones de la tubería."
+            },
+            {
+              "id": "H7-F4-C2",
+              "orden": 2,
+              "texto": "Shift + llave sobre el puerto lo quita y devuelve el ítem."
+            }
+          ],
+          "origen": "Correcciones pedidas por Angel el 2026-12-29"
+        },
+        {
+          "id": "H7-F5",
+          "orden": 5,
+          "nombre": "Formas de los brazos y detección de la parte apuntada",
+          "logro": "Cada brazo de conexión tiene su caja de selección y colisión donde se ve, y se puede conectar, desconectar o romper apuntando a ese brazo.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H7-F5-C1",
+              "orden": 1,
+              "texto": "La selección y la colisión de cada brazo coinciden con su dirección visible en tuberías de ítems, Ender y líquidos."
+            },
+            {
+              "id": "H7-F5-C2",
+              "orden": 2,
+              "texto": "Apuntar a un brazo permite usar la llave sobre esa conexión; se corrige el orden de direcciones en PipeBlock.getShape."
+            }
+          ],
+          "origen": "Correcciones pedidas por Angel el 2026-12-29"
         }
       ]
     }

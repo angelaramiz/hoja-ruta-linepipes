@@ -404,6 +404,78 @@
       "afecta": [
         "H4-F2"
       ]
+    },
+    {
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "quien": "Angel",
+      "motivo": "Angel reportó errores al probar LinePipes y pidió un nuevo hito para corregirlos.",
+      "accion": "agregar",
+      "id": "H7",
+      "resumen": "Se añadió el hito H7: Fixes (v1.2.4)",
+      "detalle": [],
+      "afecta": [
+        "H7"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "quien": "Angel",
+      "motivo": "Angel reportó errores al probar LinePipes y pidió un nuevo hito para corregirlos.",
+      "accion": "agregar",
+      "id": "H7-F1",
+      "resumen": "Se añadió la fase H7-F1: Tuberías Ender unificadas",
+      "detalle": [],
+      "afecta": [
+        "H7-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "quien": "Angel",
+      "motivo": "Angel reportó errores al probar LinePipes y pidió un nuevo hito para corregirlos.",
+      "accion": "agregar",
+      "id": "H7-F2",
+      "resumen": "Se añadió la fase H7-F2: Forma y colisión del puerto",
+      "detalle": [],
+      "afecta": [
+        "H7-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "quien": "Angel",
+      "motivo": "Angel reportó errores al probar LinePipes y pidió un nuevo hito para corregirlos.",
+      "accion": "agregar",
+      "id": "H7-F3",
+      "resumen": "Se añadió la fase H7-F3: Colocar el puerto con Shift + clic sobre el cofre",
+      "detalle": [],
+      "afecta": [
+        "H7-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "quien": "Angel",
+      "motivo": "Angel reportó errores al probar LinePipes y pidió un nuevo hito para corregirlos.",
+      "accion": "agregar",
+      "id": "H7-F4",
+      "resumen": "Se añadió la fase H7-F4: Llave sobre el puerto",
+      "detalle": [],
+      "afecta": [
+        "H7-F4"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T02:46:42-06:00",
+      "quien": "Angel",
+      "motivo": "Angel reportó errores al probar LinePipes y pidió un nuevo hito para corregirlos.",
+      "accion": "agregar",
+      "id": "H7-F5",
+      "resumen": "Se añadió la fase H7-F5: Formas de los brazos y detección de la parte apuntada",
+      "detalle": [],
+      "afecta": [
+        "H7-F5"
+      ]
     }
   ]
 }

@@ -107,6 +107,16 @@ node herramientas/construir.mjs
 - En fases sin pantalla (dictámenes, respaldo, configuración), una captura legible del resultado de la prueba o de la revisión, sin datos sensibles.
 - No uses imágenes generadas ni armadas como evidencia.
 
+## Parches menores
+
+Las correcciones, los errores y los ajustes se registran como parches menores en `datos/parches.json`. Quien verifica firma cada parche con:
+
+```
+node herramientas/validar-parche.mjs --datos borrador.json --clave /ruta/fuera/del/proyecto/validador_ed25519.pem
+```
+
+El formato del borrador está al inicio de `herramientas/validar-parche.mjs`. La firma Ed25519 cubre todo el parche, incluidas sus capturas. Los parches aparecen en su propia sección; el conteo de avance solo incluye las fases de los hitos. Si se altera un parche o una de sus capturas, la construcción falla.
+
 ## Pruebas
 
 ```bash

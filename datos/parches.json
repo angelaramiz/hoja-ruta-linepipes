@@ -1,0 +1,248 @@
+{
+  "parches": [
+    {
+      "version": "v1.2.1",
+      "titulo": "Sello verde y receta con bola de slime",
+      "tipo": "Ajuste de receta y visual",
+      "descripcion": "La receta de las tuberías de líquidos 1x usa minecraft:slime_ball en lugar de la cubeta. El núcleo y los brazos muestran franjas verdes visibles del sello de slime. Diseño aprobado por Angel.",
+      "commit": "3ce83cd80a09b7189fa350f4ff2bacd0829301a29a009569be4131e996f01b5e",
+      "commits": [
+        {
+          "id": "32658943962db9400346f5e954fb7d39541b5072a590482dd5d399525c2cdd69",
+          "descripcion": "Receta 1x de líquidos con bola de slime y sello verde de slime."
+        },
+        {
+          "id": "3ce83cd80a09b7189fa350f4ff2bacd0829301a29a009569be4131e996f01b5e",
+          "descripcion": "Franja verde de slime visible en el núcleo y los brazos de las tuberías de líquidos."
+        }
+      ],
+      "fecha": "2026-12-29T02:46:45-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "Receta de líquidos 1x y aspecto en vivo de las tuberías de líquidos de cobre, hierro, oro y netherita en el cliente Forge 1.20.1, con y sin conexión entre tanques, usando Jade.",
+        "resultado": "Aprobado: test_h6f1 8/8, check_models 31,666 OK y gradle build OK; las franjas verdes se ven en el núcleo y los brazos, y Jade muestra la información de la tubería. Angel aprobó el cambio.",
+        "commit": "3ce83cd80a09b7189fa350f4ff2bacd0829301a29a009569be4131e996f01b5e",
+        "fecha": "2026-12-29T02:46:45-06:00"
+      },
+      "capturas": [
+        {
+          "archivo": "capturas/P1-2-1-1.png",
+          "descripcion": "Acercamiento en el cliente a cuatro tuberías de líquidos (cobre, hierro, oro y netherita) con la franja verde del sello de slime.",
+          "fecha": "2026-12-29T02:46:45-06:00",
+          "commit": "3ce83cd80a09b7189fa350f4ff2bacd0829301a29a009569be4131e996f01b5e",
+          "sha256": "7655ae66f50085e94070ff18df225090c6899407224b968800d8e78ba6bc1b10",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-1-2.png",
+          "descripcion": "Tuberías de líquidos conectadas entre tanques, con el sello verde en núcleos y brazos; Jade muestra la información de una tubería de hierro.",
+          "fecha": "2026-12-29T02:46:45-06:00",
+          "commit": "3ce83cd80a09b7189fa350f4ff2bacd0829301a29a009569be4131e996f01b5e",
+          "sha256": "9554cb667379f8054b898ea5712a23c506949b90fd6d585da37e0d0b8e905b7f",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "firma": "aVh3HOCn85otgWbD9FJ9ZcyrRR0beGi/sL/kgPS5Oe1GAiCwZ06Chz8zOrxet4WeBhGQ4J7JsL/TYR+5NeH8AQ=="
+    },
+    {
+      "version": "v1.2.2",
+      "titulo": "Líquidos 16x, canales por grosor y carcasa de vidrio",
+      "tipo": "Ajuste de líquidos",
+      "descripcion": "Las tuberías de líquidos agregan el grosor 16x. Los grosores 1x, 2x, 4x, 8x y 16x tienen 1, 2, 4, 6 y 9 canales y nombres de Tier 1 a Tier 5. Tras varias iteraciones de diseño, Angel eligió una carcasa con un solo vidrio grande enmarcado en cada costado, que deja ver los canales internos, y una rejilla de bocas en las puntas.",
+      "commit": "0293ff51c6049868e10d72a3be34d7e29ddfef589d0cb649e84f43bb7c6857c2",
+      "commits": [
+        {
+          "id": "a2feabdab60537293b5eaf67318e5a2181835a4257b91621b0a83ea149d29887",
+          "descripcion": "Líquidos con grosor 16x, canales según el grosor (1/2/4/6/9) y nombres Tier 1–5."
+        },
+        {
+          "id": "4a8b8123cbe3a40037cb8dcfae45dc08d8e4d30831453fa2a47c6fa65ecd8eef",
+          "descripcion": "Iteración de diseño: líquidos como haces de tubos."
+        },
+        {
+          "id": "cb2f1158149063e02ecc42228a1bd35c57edab5d7ff29f49ae936e15b671e357",
+          "descripcion": "Iteración de diseño: carcasas continuas de vidrio con marco."
+        },
+        {
+          "id": "0293ff51c6049868e10d72a3be34d7e29ddfef589d0cb649e84f43bb7c6857c2",
+          "descripcion": "Diseño elegido por Angel: un vidrio grande con marco por costado y bocas solo en las puntas."
+        }
+      ],
+      "fecha": "2026-12-29T02:46:49-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "Las 20 combinaciones de 4 metales y 5 grosores de líquidos en el cliente Forge 1.20.1: tramos rectos, puntas, canales internos e información de Jade en una tubería 16x.",
+        "resultado": "Aprobado: check_models 32,011 OK, test_h6f1 9/9 y 25 suites en verde. Cada bloque muestra un vidrio grande con marco y sello verde por costado; las puntas muestran 2×1, 2×2, 3×2 y 3×3 bocas. El marco se repite en la unión de cada bloque.",
+        "commit": "0293ff51c6049868e10d72a3be34d7e29ddfef589d0cb649e84f43bb7c6857c2",
+        "fecha": "2026-12-29T02:46:49-06:00"
+      },
+      "capturas": [
+        {
+          "archivo": "capturas/P1-2-2-1.png",
+          "descripcion": "Matriz de tuberías de líquidos de los 4 metales y los 5 grosores, de 1x a 16x.",
+          "fecha": "2026-12-29T02:46:49-06:00",
+          "commit": "0293ff51c6049868e10d72a3be34d7e29ddfef589d0cb649e84f43bb7c6857c2",
+          "sha256": "9687e5608a3631c3727d73430e2cad36ab658596f8ddfa606665541ec72faaeb",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-2-2.png",
+          "descripcion": "Tramos de tuberías de líquidos de oro: un vidrio grande enmarcado por bloque y por costado, con los canales internos y la flecha visibles.",
+          "fecha": "2026-12-29T02:46:49-06:00",
+          "commit": "0293ff51c6049868e10d72a3be34d7e29ddfef589d0cb649e84f43bb7c6857c2",
+          "sha256": "5ec7f2b90789ba0a806a24cb96a9f379ab25b0db0cbf863794fa38795a8049bf",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-2-3.png",
+          "descripcion": "Puntas de las tuberías 2x, 4x, 8x y 16x con rejillas de bocas de 2×1, 2×2, 3×2 y 3×3.",
+          "fecha": "2026-12-29T02:46:49-06:00",
+          "commit": "0293ff51c6049868e10d72a3be34d7e29ddfef589d0cb649e84f43bb7c6857c2",
+          "sha256": "beab60b3da8ebb4441b0e25d47908a1c082e552fcfe62ab477a41e9f278a80b5",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-2-4.png",
+          "descripcion": "Jade sobre una tubería de oro 16x: muestra «Tubería de líquidos de oro — Tier 5 (16x)» y 9 canales.",
+          "fecha": "2026-12-29T02:46:49-06:00",
+          "commit": "0293ff51c6049868e10d72a3be34d7e29ddfef589d0cb649e84f43bb7c6857c2",
+          "sha256": "41689480218ebeec0050ebb37d183774454b5543ac1d64e28e6bc0b7d1ba2e8d",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "firma": "6uAwJ2KdlzVgIP4ZqBbdT/URI2h8G040RGzgb1A7svqyImD84J/6cLfxptmYW+ni4L+mFXWhD/2rha1GevQJBg=="
+    },
+    {
+      "version": "v1.2.3",
+      "titulo": "Optimización de modelos contra el agotamiento de memoria",
+      "tipo": "Corrección de error",
+      "descripcion": "Antes, el cliente de Minecraft se cerraba con OutOfMemoryError al cargar los modelos con 4 GB de memoria. Los modelos duplicados se reemplazaron por plantillas compartidas y un modelo dinámico en el cliente, sin cambiar el aspecto. Modelos JSON: de 1,020 a 98; elementos: de 12,294 a 1,214; tamaño: de 11.3 MB a 330 KB; referencias de blockstate: de 1,516 a 58.",
+      "commit": "ac3da62a53321b953dc408b0ce58e52795fd01a03470b2063b38006f9533f8e4",
+      "commits": [
+        {
+          "id": "ac3da62a53321b953dc408b0ce58e52795fd01a03470b2063b38006f9533f8e4",
+          "descripcion": "Comparte plantillas de modelos y usa un modelo dinámico en el cliente."
+        }
+      ],
+      "fecha": "2026-12-29T02:46:49-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "Arranque y entrada al mundo con el cliente Forge 1.20.1 y Jade, con 4 GB y con 3 GB de memoria; comparación visual en vivo contra la versión anterior.",
+        "resultado": "Aprobado: antes daba OutOfMemoryError con 4 GB; ahora arranca con 4 GB y con 3 GB, con 0 ERROR. check_models 21,534 OK y 25/25 suites en verde. Ítems, líquidos, oxidación del cobre, tuberías inalámbricas, puertos, adaptador, codos y T se ven igual que antes.",
+        "commit": "ac3da62a53321b953dc408b0ce58e52795fd01a03470b2063b38006f9533f8e4",
+        "fecha": "2026-12-29T02:46:49-06:00"
+      },
+      "capturas": [
+        {
+          "archivo": "capturas/P1-2-3-1.png",
+          "descripcion": "Versión optimizada en el cliente: matriz de tuberías de ítems de los 4 metales y distintos grosores.",
+          "fecha": "2026-12-29T02:46:49-06:00",
+          "commit": "ac3da62a53321b953dc408b0ce58e52795fd01a03470b2063b38006f9533f8e4",
+          "sha256": "e5b9ebbe63609e60357242a192310803be4fa14e67c8b0aa7278bc53b5e43222",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-3-2.png",
+          "descripcion": "Versión optimizada: tramos de tuberías de líquidos, que conservan el vidrio enmarcado y la rejilla de bocas.",
+          "fecha": "2026-12-29T02:46:49-06:00",
+          "commit": "ac3da62a53321b953dc408b0ce58e52795fd01a03470b2063b38006f9533f8e4",
+          "sha256": "43a152494c8d60b1cffe564ff0c84a0ca0b02d5560c1d4011ab992da436e23b9",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-3-3.png",
+          "descripcion": "Versión optimizada: estados de oxidación de las tuberías de cobre junto a tuberías de oro y netherita.",
+          "fecha": "2026-12-29T02:46:49-06:00",
+          "commit": "ac3da62a53321b953dc408b0ce58e52795fd01a03470b2063b38006f9533f8e4",
+          "sha256": "36646ed6e9a7b108cf5d32db866a158e8449be90d82c1d6c23432d0fc43045a2",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-3-4.png",
+          "descripcion": "Versión optimizada: tuberías inalámbricas, adaptador 4x–16x, puertos de extracción e inserción, codo y T de líquidos.",
+          "fecha": "2026-12-29T02:46:49-06:00",
+          "commit": "ac3da62a53321b953dc408b0ce58e52795fd01a03470b2063b38006f9533f8e4",
+          "sha256": "92038af2af5608df458a4f54e732a8fdb4ea67eeda84d79582458809d5cb7e34",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "firma": "GRs+l6HMxZ25GhcVODCWy2ymo/dNu35z6NiL7jIIyaEonB27h8Q/uo1D8dNFrNSPsrHKXZNNMaU4FpDyo/1sDw=="
+    },
+    {
+      "version": "v1.2.4",
+      "titulo": "Hito 7 – Fixes de tuberías Ender, puertos y brazos",
+      "tipo": "Corrección de errores",
+      "descripcion": "Unifica las tuberías Ender en 5 tiers, da al puerto su propia forma y colisión, permite colocarlo con Shift + clic sobre el cofre, cambia su modo con la llave y corrige las formas de los brazos de las tuberías.",
+      "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+      "commits": [
+        {
+          "id": "0de4bf18c1649d92094ced03c436ab35bfda049c05afccc0cb0c5701373ba545",
+          "descripcion": "H7-F1 Tuberías Ender unificadas."
+        },
+        {
+          "id": "a0ef5348ba540efef4f62db4450ef7961e5c88be974d6e03be8a20a600e506df",
+          "descripcion": "H7-F2 Forma y colisión del puerto."
+        },
+        {
+          "id": "8e5d795589723b2ca4508d9ad670d430d38fa326bdfa1f6ec737e97e9ecd7aa4",
+          "descripcion": "H7-F3 Colocar el puerto con Shift + clic sobre el cofre."
+        },
+        {
+          "id": "3248082f7343d62f6950397a3b51411df3e9c31a3ccb93ee91cab27dfda8727e",
+          "descripcion": "H7-F4 Llave sobre el puerto."
+        },
+        {
+          "id": "c1efc3ff197f2fe74d49415250d74680adbe19620f506ab4ce58df91011d68be",
+          "descripcion": "H7-F5 Formas de los brazos y detección de la parte apuntada."
+        },
+        {
+          "id": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+          "descripcion": "Documentación del Hito 7 y ajuste de la prueba H4-F1 a la familia Ender unificada."
+        }
+      ],
+      "fecha": "2026-12-29T02:46:49-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de código y pruebas de cada una de las 5 fases del Hito 7, migración desde ac3da62 y pruebas en vivo con clics reales en el cliente Forge 1.20.1.",
+        "resultado": "Aprobado: las 5 fases quedaron validadas y firmadas por separado. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+        "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+        "fecha": "2026-12-29T02:46:49-06:00"
+      },
+      "capturas": [],
+      "hito": "H7",
+      "fases": [
+        {
+          "fase": "H7-F1",
+          "validacion_sha256": "17aea652cf04994ad669c1b3070b0985843eaf0e70c926d7f5e8fc5e064a6549"
+        },
+        {
+          "fase": "H7-F2",
+          "validacion_sha256": "f05a8de15f69e800d9e4d63555a1aca91aeb2c8877ac1330fb49e858e3d866c5"
+        },
+        {
+          "fase": "H7-F3",
+          "validacion_sha256": "777ac700d1599aae4c40106b35cc85b7abde257047ac67dbf915df36af2453e1"
+        },
+        {
+          "fase": "H7-F4",
+          "validacion_sha256": "bce319aeefb9a9b91f585ebe8f9aed21dacc5722887e25996f92df9ba31deb6e"
+        },
+        {
+          "fase": "H7-F5",
+          "validacion_sha256": "1ed6617f402fdd4eea908209560d92c4ba5cd49b17750a5ac54bec27e096ae8c"
+        }
+      ],
+      "firma": "XhH0STeiB5tgB75g5Pa1xPOzYu/78JjGNn3dI5iDJGoOHDiGbNn07fUHRFdMGjKPrceMFspAWSCywMDphRNbCA=="
+    }
+  ]
+}

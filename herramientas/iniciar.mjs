@@ -66,5 +66,6 @@ escribirJson(path.join(datos, "ruta.json"), { version: 1, siguientes: { hito: 1,
 escribirJson(path.join(datos, "avance.json"), { actualizado: ahoraEnZona(zona), fases: {}, bitacora: [] });
 escribirJson(path.join(datos, "validaciones.json"), { validaciones: [] });
 escribirJson(path.join(datos, "cambios.json"), { cambios: [] });
+fs.rmSync(path.join(datos, "parches.json"), { force: true });
 console.log(`Proyecto «${args.nombre}» iniciado. Clave pública en datos/validador_ed25519.pub; la privada quedó fuera del proyecto con permisos 600.`);
 console.log('Agrega hitos con: node herramientas/plan.mjs hito-agregar --nombre "..." --quien "..." --motivo "..."');

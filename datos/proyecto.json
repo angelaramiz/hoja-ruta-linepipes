@@ -22,5 +22,6 @@
       "motivo": "llave privada"
     }
   ],
-  "pie": "Avance registrado por dev_mine (openbot-pm_vm); validación de mine (PM de LinePipes). Una fase solo cuenta como hecha cuando mine (PM de LinePipes) la verifica de principio a fin."
+  "pie": "Avance registrado por dev_mine (openbot-pm_vm); validación de mine (PM de LinePipes). Una fase solo cuenta como hecha cuando mine (PM de LinePipes) la verifica de principio a fin.",
+  "repositorio": "https://github.com/angelaramiz/linepipe"
 }

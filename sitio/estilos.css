@@ -129,3 +129,10 @@ footer { color: var(--suave); font-size: .86rem; border-top: 1px solid var(--bor
 [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
 summary:focus-visible { outline-offset: -3px; border-radius: 6px; }
+
+/* Parches menores */
+.parches { margin: 16px 0 18px; }
+.parches > h2 { font-size: 1.1rem; margin: 0 0 4px; }
+.commits-parche { margin: 4px 0; padding-left: 22px; font-size: .93rem; }
+.commits-parche li { margin: 3px 0; }
+.parche .sello + h4 { margin-top: 12px; }

@@ -565,6 +565,155 @@
         "fecha": "2026-12-28T12:57:25-06:00"
       },
       "firma": "z7Gpd8VOHJUmlK3Jib1kb1tiufF1YGpXnXmdqLRx4TMHz2IA7cdqZBaJ47RiFE3HpC3WJIhrq/0gh7rkE3BbAg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H7-F1",
+      "resultado": "validada",
+      "motivo": "Aprobada: 5 tiers Ender con una sola cadena de recetas; las tuberías anteriores se convierten al tier equivalente sin perder su enlace. test_h7f1 4/4. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "de8161a33a532621ae44466d9d3380de70261ee04b4139af00f23a25e6fe6176",
+      "definicion_sha256": "c587d5ce479e6f77bbf2c4a16258d75936ac34850ee90cb00e7cb18372f9fe2f",
+      "capturas": [
+        {
+          "archivo": "capturas/H7-F1-1.png",
+          "descripcion": "Cliente de producción: tubería Ender T3 (5×5 chunks) conectada a tuberías de cobre; Jade muestra «Tubería Ender T3 (5×5 chunks)» y su capacidad de 32 ítems/ciclo.",
+          "fecha": "2026-12-29T02:46:41-06:00",
+          "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+          "sha256": "ce91b5b711fee74d3842394ccc3f35842c6aabffdf1e17f579ad4f8ed6cf3b44",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H7-F1-2.png",
+          "descripcion": "Inventario creativo al buscar «Ender»: aparecen solo las cinco tuberías Ender, de T1 a T5, sin variantes por metal.",
+          "fecha": "2026-12-29T02:46:41-06:00",
+          "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+          "sha256": "62ceac4ffb5de77d8bfcbc2c97131530d944b4331dcc28834ee7afc75695665a",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Fase H7-F1 (0de4bf18c1649d92094ced03c436ab35bfda049c05afccc0cb0c5701373ba545), verificada en vivo en el cliente Forge 1.20.1 con la versión final 32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7. Familia Ender unificada en el cliente y en el inventario creativo; recetas únicas por tier y migración en vivo de un mundo guardado con la versión ac3da62.",
+        "resultado": "Aprobada: 5 tiers Ender con una sola cadena de recetas; las tuberías anteriores se convierten al tier equivalente sin perder su enlace. test_h7f1 4/4. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+        "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+        "fecha": "2026-12-29T02:46:41-06:00"
+      },
+      "firma": "I0XIINVsgKHiN8KMs0WvEiKPpYaZi0OdE0jTTpZZkpt/pxqHGXJSTLK3R/hyQjojV3sSCbbC6DW0q5OZ3noGDg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H7-F2",
+      "resultado": "validada",
+      "motivo": "Aprobada: el contorno de selección incluye el puerto instalado entre la tubería y el cofre, y la colisión coincide con la selección. test_h7f2 5/5. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "ff7f73713ca96711a3f2ae5a14da10952331761ae6913d5b476d52d8d2d92e2c",
+      "definicion_sha256": "7dd5a3ef05181172e0da037c8685f7d9ea040b0ed2bfdce22f9f9551f85e5ee5",
+      "capturas": [
+        {
+          "archivo": "capturas/H7-F2-1.png",
+          "descripcion": "Cliente de producción: el contorno de selección de una tubería de hierro incluye el puerto azul instalado junto al cofre; Jade indica 1 puerto instalado.",
+          "fecha": "2026-12-29T02:46:41-06:00",
+          "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+          "sha256": "8549b8cc2863ba9f0d63b0c6209b6f6bb0a69785447a42580e6fb07aec7be57e",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Fase H7-F2 (a0ef5348ba540efef4f62db4450ef7961e5c88be974d6e03be8a20a600e506df), verificada en vivo en el cliente Forge 1.20.1 con la versión final 32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7. Forma de selección y colisión de los puertos en las 6 caras, en tuberías de ítems, Ender y líquidos, y selección en vivo del puerto junto a un cofre.",
+        "resultado": "Aprobada: el contorno de selección incluye el puerto instalado entre la tubería y el cofre, y la colisión coincide con la selección. test_h7f2 5/5. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+        "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+        "fecha": "2026-12-29T02:46:41-06:00"
+      },
+      "firma": "iI6pLGTFWy9LzgLF6coeYz0MEBA5xpSBGTIDw9eIbbx0cp/DwSlxmZiqLraff8nmT4w9NvwJOrwhGvif6XPXCA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H7-F3",
+      "resultado": "validada",
+      "motivo": "Aprobada: el puerto queda instalado en la cara de la tubería adyacente al cofre y se consume un solo puerto. test_h7f3 5/5 en 32ee5df. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+      "fecha": "2026-12-29T02:46:41-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "c0798936b5c806825a98a984d8676fdd100497c5c477fce625a7f9fe836387bf",
+      "definicion_sha256": "9673efc9d21f70be9066220b2c6600a40206c772c94ee22e5a30a8fbb0e96bf5",
+      "capturas": [
+        {
+          "archivo": "capturas/H7-F3-1.png",
+          "descripcion": "Antes y después de hacer Shift + clic derecho con el puerto sobre la cara del cofre: el puerto queda instalado en la tubería adyacente.",
+          "fecha": "2026-12-29T02:46:41-06:00",
+          "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+          "sha256": "b784268dc364fcbba3ede8df6941766be62e265cc81602c23cc56c11f918c5f8",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Fase H7-F3 (8e5d795589723b2ca4508d9ad670d430d38fa326bdfa1f6ec737e97e9ecd7aa4), verificada en vivo en el cliente Forge 1.20.1 con la versión final 32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7. Clic real con Shift + clic derecho sosteniendo el puerto sobre la cara de un cofre junto a una tubería, antes y después de instalarlo; pruebas de barriles, tanques y casos inválidos.",
+        "resultado": "Aprobada: el puerto queda instalado en la cara de la tubería adyacente al cofre y se consume un solo puerto. test_h7f3 5/5 en 32ee5df. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+        "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+        "fecha": "2026-12-29T02:46:41-06:00"
+      },
+      "firma": "I+Roq3FM4iGpvew8vEoLLBQqJZ+I5O5cJiz3q8JxueuYshrH9DnUPNUxK6Ui6LI1hB+g6kd2VM3qK8H2IzXaBw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H7-F4",
+      "resultado": "validada",
+      "motivo": "Aprobada: el puerto cambió de Extracción (ámbar) a Inserción (azul) e invirtió su flecha, conservando la conexión con el cofre. test_h7f4 5/5. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+      "fecha": "2026-12-29T02:46:42-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "e18f184503e890ad839e80973d216108c15466ed2c9a67d2bd06db98228ba9cf",
+      "definicion_sha256": "e2f1ed160654bb2cc4565a979fcdc8fde23fad09a13fc7b19a0a3617a002b811",
+      "capturas": [
+        {
+          "archivo": "capturas/H7-F4-1.png",
+          "descripcion": "Antes y después de usar la llave sobre el puerto: pasa de Extracción (ámbar) a Inserción (azul), con la flecha invertida.",
+          "fecha": "2026-12-29T02:46:42-06:00",
+          "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+          "sha256": "9c0ac04a829f31da2e837fa04d46b85cb73a7339f90ad082d875237f6e2e7f46",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Fase H7-F4 (3248082f7343d62f6950397a3b51411df3e9c31a3ccb93ee91cab27dfda8727e), verificada en vivo en el cliente Forge 1.20.1 con la versión final 32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7. Clic real con la llave apuntando al puerto de una tubería de cobre junto a un cofre; pruebas de la llave en tuberías de ítems, Ender y líquidos.",
+        "resultado": "Aprobada: el puerto cambió de Extracción (ámbar) a Inserción (azul) e invirtió su flecha, conservando la conexión con el cofre. test_h7f4 5/5. Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+        "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+        "fecha": "2026-12-29T02:46:42-06:00"
+      },
+      "firma": "cT+B+wS09nZufxvmkXwVc63Ueqx5XRZTdG7MYmeC2YtkO45eYIrnp9wZDJX46xVT5Ujlgg0rwDSKxOVhLDhNDA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H7-F5",
+      "resultado": "validada",
+      "motivo": "Aprobada: el contorno coincide con los brazos visibles y la llave distingue cada brazo, el núcleo y los puertos. test_h7f5 4/4 (60 combinaciones de tuberías y direcciones). Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+      "fecha": "2026-12-29T02:46:42-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "22c72f38d2bc9692fc3bf4e1c7b440397c6ed2f58b2d12cb2a0344114d1ae9cc",
+      "definicion_sha256": "8b428cb8c48e495f5c7f02327492b412797253b496c6ca0dc60a11726a2b74d9",
+      "capturas": [
+        {
+          "archivo": "capturas/H7-F5-1.png",
+          "descripcion": "Puntería sobre los brazos de tres tipos de tubería: ítems de hierro, líquidos 16x de netherita y Ender T3, con su contorno de selección.",
+          "fecha": "2026-12-29T02:46:42-06:00",
+          "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+          "sha256": "80ca8d91f287418bb11a601adbfc2f6e887555189e23ef77b372869e923dc788",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Fase H7-F5 (c1efc3ff197f2fe74d49415250d74680adbe19620f506ab4ce58df91011d68be), verificada en vivo en el cliente Forge 1.20.1 con la versión final 32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7. Selección, colisión y detección de la parte apuntada en las 6 direcciones para tuberías de ítems 1x–8x, Ender y líquidos 1x–16x; conexión y desconexión apuntando a los brazos.",
+        "resultado": "Aprobada: el contorno coincide con los brazos visibles y la llave distingue cada brazo, el núcleo y los puertos. test_h7f5 4/4 (60 combinaciones de tuberías y direcciones). Cierre del Hito 7 en 32ee5df: 30/30 suites y 260/260 pruebas OK; check_models 20,918 OK; el jar entregado (SHA-256 8eaf181626eb6a356403721b589738649ce122a8c2901a0463a67f66e00bc90f) es idéntico al compilado; cliente Forge 1.20.1 con 4 GB y 0 ERROR.",
+        "commit": "32ee5dffe67089d3f3247db72eacc26eba3a631941bd1ecf82cd6d85111d1fe7",
+        "fecha": "2026-12-29T02:46:42-06:00"
+      },
+      "firma": "bkFL15XH/jD8AdVfyIrf2oYNDHvBE9pRXk5aDv39ZPocPrcH+OmHS03bSfr2re7R/+kPhP+0uDrJiBp+std4AQ=="
     }
   ]
 }

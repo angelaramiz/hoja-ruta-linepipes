@@ -204,7 +204,54 @@ function verificarSeguro(v) {
   return estadoValidacionFirma(v);
 }
 import { verificarFirma } from "./comun.mjs";
+import { idParche, verificarParche, validacionesDeHito } from "./validar-parche.mjs";
 function estadoValidacionFirma(v) { return verificarFirma(clavePublica, v); }
+
+// ---------- parches menores ----------
+const rutaParches = path.join(RAIZ, "datos", "parches.json");
+let parches = [];
+if (fs.existsSync(rutaParches)) {
+  try {
+    const d = leerJson(rutaParches);
+    if (!d || !Array.isArray(d.parches)) err("parches.json", '"parches" debe ser una lista.');
+    else parches = d.parches;
+  } catch (x) { err("parches.json", x.message); }
+}
+{
+  const vistos = new Set();
+  const buenos = [];
+  parches.forEach((p, i) => {
+    const donde = "el parche " + (p && p.version ? p.version : "#" + (i + 1));
+    const fallo = (m) => err("parches.json", donde + ": " + m);
+    if (!p || typeof p !== "object") { fallo("no es un objeto."); return; }
+    if (!/^v\d+\.\d+\.\d+$/.test(p.version ?? "")) { fallo("versión inválida."); return; }
+    if (vistos.has(p.version)) fallo("versión repetida.");
+    vistos.add(p.version);
+    for (const k of ["titulo", "tipo", "descripcion", "commit", "firmante"]) if (!esTexto(p[k])) fallo('falta "' + k + '".');
+    if (!fechaConZona(p.fecha)) fallo("fecha inválida.");
+    if (!Array.isArray(p.commits) || !p.commits.length || p.commits.some(c => !c || !esTexto(c.id) || !esTexto(c.descripcion))) fallo("faltan los commits con su descripción.");
+    if (!clavePublica || !verificarParche(clavePublica, p)) fallo("la firma no es válida: fue alterado o se firmó con otra clave. Vuelve a firmarlo con herramientas/validar-parche.mjs.");
+    if (p.hito !== undefined) {
+      const actual = plan ? validacionesDeHito(plan, validaciones, p.hito) : null;
+      const esperado = (actual || []).map(({ fase, validacion_sha256 }) => ({ fase, validacion_sha256 }));
+      if (!actual || !Array.isArray(p.fases) || !p.fases.length || JSON.stringify(esperado) !== JSON.stringify(p.fases)) {
+        fallo("las validaciones del hito " + p.hito + " cambiaron o ya no existen. Vuelve a revisar y firmar el parche.");
+      }
+    }
+    const registro = { fase: idParche(p.version), resultado: "validada", capturas: p.capturas, prueba_e2e: p.prueba_e2e };
+    if (p.hito !== undefined && Array.isArray(p.capturas) && !p.capturas.length) {
+      // La evidencia viene de las validaciones firmadas de las fases del hito.
+      const pr = p.prueba_e2e;
+      if (!pr || !esTexto(pr.que_se_probo) || !esTexto(pr.resultado) || !esTexto(pr.commit) || !fechaConZona(pr.fecha)) fallo("falta el resumen de la prueba de principio a fin.");
+      capturasRevisadas.set(p, []);
+    } else {
+      revisarCapturas(registro, "del parche " + p.version);
+      capturasRevisadas.set(p, lista(capturasRevisadas.get(registro)));
+    }
+    buenos.push(p);
+  });
+  parches = buenos;
+}
 
 // ---------- términos prohibidos ----------
 function revisarProhibidos() {
@@ -277,6 +324,7 @@ for (const a of Object.values(avance.fases || {})) if (a.fecha) fechas.push(a.fe
 for (const b of lista(avance.bitacora)) if (b.fecha) fechas.push(b.fecha);
 for (const v of lista(validaciones.validaciones)) if (v.fecha) fechas.push(v.fecha);
 for (const c of lista(cambios.cambios)) if (c.fecha) fechas.push(c.fecha);
+for (const p of parches) if (p.fecha) fechas.push(p.fecha);
 const ultima = fechas.sort((x, y) => Date.parse(x) - Date.parse(y)).pop() || null;
 
 const recienteDias = proyecto.dias_marca_reciente ?? 7;
@@ -427,6 +475,52 @@ const htmlHitos = hitosOrden.map(h => renderHito(h, h.cancelado ? "–" : ++num)
 const esperaItems = espera.map(x => `<li>${e(typeof x === "string" ? x : x.texto)}${x && x.hito ? ` <a href="#${e(x.hito)}">(${e(x.hito)})</a>` : ""}</li>`).join("");
 const tituloEspera = proyecto.titulo_espera || "Qué espera de la persona responsable";
 
+const compararVersiones = (a, b) => {
+  const x = a.version.slice(1).split(".").map(Number), y = b.version.slice(1).split(".").map(Number);
+  for (let i = 0; i < 3; i++) if (x[i] !== y[i]) return y[i] - x[i];
+  return 0;
+};
+const parchesOrd = [...parches].sort(compararVersiones);
+
+function renderParche(p, i) {
+  const caps = [...lista(capturasRevisadas.get(p))];
+  let fasesHtml = "";
+  if (p.hito) {
+    const h = todosLosHitos(plan).find(x => x.id === p.hito);
+    const ligados = validacionesDeHito(plan, validaciones, p.hito) || [];
+    for (const l of ligados) {
+      const f = h.fases.find(x => x.id === l.fase);
+      const inf = info.get(f.id);
+      if (!inf || !inf.hecha) {
+        console.error("La hoja de ruta NO se generó. El parche " + p.version + " depende de " + f.id + ", que no está validada.");
+        process.exit(1);
+      }
+      caps.push(...lista(capturasRevisadas.get(l.registro)));
+    }
+    fasesHtml = '<p><a href="#' + e(p.hito) + '">Ver el Hito ' + e(p.hito.slice(1)) + '</a>: ' + ligados.map(l => '<a href="#' + e(l.fase) + '">' + e(l.fase) + '</a>').join(", ") + '. Cada fase tiene su propia validación firmada.</p>';
+  }
+  const pr = p.prueba_e2e;
+  const galeria = '<div class="capturas">' + caps.map(c => '<figure class="captura"><a href="' + e(c.publico) + '" target="_blank" rel="noopener"><img src="' + e(c.publico) + '" alt="' + e(c.descripcion) + '" loading="lazy" decoding="async"' + (c.ancho && c.alto ? ' width="' + e(c.ancho) + '" height="' + e(c.alto) + '"' : '') + '></a><figcaption>' + e(c.descripcion) + '<span class="fecha"> · ' + e(formatearFecha(c.fecha, zona, etq)) + ' · commit ' + e(String(c.commit || "").slice(0, 7)) + ' · toca la imagen para ampliarla</span></figcaption></figure>').join("") + '</div>';
+  return '<section class="hito parche" id="' + e(idParche(p.version)) + '"><details class="hito-det"' + (i === 0 ? " open" : "") + '>' +
+    '<summary><span class="hito-titulo"><span class="hid">' + e(p.version) + '</span> <span class="hnombre">' + e(p.titulo) + '</span></span><span class="insignia e-hecha">Firmado</span><span class="hito-avance">' + e(p.tipo) + ' · ' + e(formatearFecha(p.fecha, zona, etq)) + '</span></summary>' +
+    '<div class="hito-cuerpo"><p class="objetivo">' + e(p.descripcion) + '</p>' + fasesHtml +
+    '<h4>Commits</h4><ol class="commits-parche">' + p.commits.map(c => {
+      const repositorio = proyecto.repositorio;
+      const etiqueta = esTexto(repositorio) && /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/?$/.test(repositorio) && /^[0-9a-f]{7,64}$/.test(c.id)
+        ? '<a href="' + e(repositorio.replace(/\/$/, "") + "/commit/" + c.id) + '" target="_blank" rel="noopener"><code title="' + e(c.id) + '">' + e(c.id.slice(0, 7)) + '</code></a>'
+        : '<code>' + e(c.id) + '</code>';
+      return '<li>' + etiqueta + ' — ' + e(c.descripcion) + '</li>';
+    }).join("") + '</ol>' +
+    '<div class="sello val-ok"><h4>Verificación de ' + e(p.firmante) + '</h4><p><strong>Validado</strong> · ' + e(formatearFecha(p.fecha, zona, etq)) + '</p>' +
+    '<dl class="datos"><dt>Qué se probó</dt><dd>' + e(pr.que_se_probo) + '</dd><dt>Resultado</dt><dd>' + e(pr.resultado) + '</dd><dt>Commit probado</dt><dd>' + e(pr.commit) + '</dd>' +
+    '<dt>Firma Ed25519</dt><dd><code>' + e(p.firma) + '</code></dd></dl></div>' +
+    '<h4>Capturas</h4>' + galeria +
+    '</div></details></section>';
+}
+const htmlParches = parchesOrd.length
+  ? '<section class="parches" id="parches" aria-labelledby="t-parches"><h2 id="t-parches">Parches menores</h2><p class="leyenda">Correcciones, errores y ajustes, del más reciente al más antiguo. Cada parche está firmado con Ed25519; el conteo de avance solo incluye las fases de los hitos.</p>' + parchesOrd.map(renderParche).join("\n") + '</section>'
+  : "";
+
 const html = `<!doctype html>
 <html lang="es">
 <head>
@@ -455,6 +549,8 @@ ${barra(pct, `Avance global: ${pct}% hecho`)}
 ${bloqueadas.length ? `<div class="bloqueado"><h2>Bloqueado</h2><ul class="lista-corta">${bloqueadas.map(f => `<li><a href="#${e(f.id)}">${e(f.id)} · ${e(f.nombre)}</a>: ${e(info.get(f.id).a.bloqueo)}</li>`).join("")}</ul></div>` : ""}
 ${espera.length ? `<details class="espera"><summary>${e(tituloEspera)} <span class="cuenta">(${espera.length})</span></summary><ul class="lista-corta">${esperaItems}</ul></details>` : ""}
 </section>
+
+${htmlParches}
 
 <section class="hitos" aria-labelledby="t-hitos">
 <h2 id="t-hitos" class="sr">Hitos</h2>
