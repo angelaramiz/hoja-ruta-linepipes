@@ -476,6 +476,66 @@
       "afecta": [
         "H7-F5"
       ]
+    },
+    {
+      "fecha": "2026-12-29T06:12:34-06:00",
+      "quien": "Angel",
+      "motivo": "Angel pidió los módulos de acople el 2026-12-28; mine los encargó a dev_mine como Hito 8.",
+      "accion": "agregar",
+      "id": "H8",
+      "resumen": "Se añadió el hito H8: Hito 8 – Módulos de acople",
+      "detalle": [],
+      "afecta": [
+        "H8"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T06:12:35-06:00",
+      "quien": "Angel",
+      "motivo": "Angel pidió los módulos de acople el 2026-12-28; mine los encargó a dev_mine como Hito 8.",
+      "accion": "agregar",
+      "id": "H8-F1",
+      "resumen": "Se añadió la fase H8-F1: Acople de ítems",
+      "detalle": [],
+      "afecta": [
+        "H8-F1"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T06:12:35-06:00",
+      "quien": "Angel",
+      "motivo": "Angel pidió los módulos de acople el 2026-12-28; mine los encargó a dev_mine como Hito 8.",
+      "accion": "agregar",
+      "id": "H8-F2",
+      "resumen": "Se añadió la fase H8-F2: Acople de líquidos",
+      "detalle": [],
+      "afecta": [
+        "H8-F2"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T06:12:35-06:00",
+      "quien": "Angel",
+      "motivo": "Ajuste de Angel: el diseño de las tuberías de líquidos se está rehaciendo, así que el acople de líquidos queda como placeholder metálico.",
+      "accion": "agregar",
+      "id": "H8-F3",
+      "resumen": "Se añadió la fase H8-F3: Modelo 3D escalonado",
+      "detalle": [],
+      "afecta": [
+        "H8-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-29T06:12:35-06:00",
+      "quien": "Angel",
+      "motivo": "Angel pidió los módulos de acople el 2026-12-28; mine los encargó a dev_mine como Hito 8.",
+      "accion": "agregar",
+      "id": "H8-F4",
+      "resumen": "Se añadió la fase H8-F4: Recetas, idiomas, Jade, pruebas y documentación",
+      "detalle": [],
+      "afecta": [
+        "H8-F4"
+      ]
     }
   ]
 }

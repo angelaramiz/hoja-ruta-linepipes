@@ -243,6 +243,139 @@
         }
       ],
       "firma": "XhH0STeiB5tgB75g5Pa1xPOzYu/78JjGNn3dI5iDJGoOHDiGbNn07fUHRFdMGjKPrceMFspAWSCywMDphRNbCA=="
+    },
+    {
+      "version": "v1.2.5",
+      "titulo": "Jade muestra la información del puerto apuntado",
+      "tipo": "Corrección",
+      "descripcion": "Al apuntar al puerto, Jade muestra el nombre y el ícono del puerto, el modo con su color, la cara y el bloque destino, los filtros, el límite efectivo, el canal en líquidos y el pie «en Tubería…». Al apuntar al núcleo o a un brazo, sigue la información de la tubería. La primera entrega (83b4daf) dejaba el título y el ícono de la tubería y encimaba el pie sobre «LinePipes»; c39af8c lo corrigió.",
+      "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+      "commits": [
+        {
+          "id": "83b4dafd40b19520f3dc0efc2526bf3a3ea8ab0330e62bfbe9183e9e7b047135",
+          "descripcion": "Jade envía los datos del puerto apuntado en ítems, líquidos y Ender."
+        },
+        {
+          "id": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "descripcion": "Corrige el título, el ícono y el pie de Jade al apuntar al puerto."
+        }
+      ],
+      "fecha": "2026-12-29T06:13:02-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "En el cliente Forge 1.20.1 con Jade 11.13.1 y -Xmx4G, Jade apuntando al puerto y apuntando al núcleo o a un brazo, en la misma escena, en tuberías de ítems, líquidos 16x y Ender.",
+        "resultado": "Aprobado en c39af8c: al apuntar al puerto, el título es el del puerto, el ícono es el del puerto y el pie gris «en Tubería…» queda separado de «LinePipes», en ítems, líquidos 16x y Ender. Al apuntar al núcleo o al brazo, Jade sigue mostrando la tubería. La captura anterior, de 83b4daf, muestra los tres defectos corregidos. test_v125_jade_puerto 3/3.",
+        "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+        "fecha": "2026-12-29T06:13:02-06:00"
+      },
+      "capturas": [
+        {
+          "archivo": "capturas/P1-2-5-1.png",
+          "descripcion": "Antes (83b4daf), ítems: al apuntar al puerto, Jade conserva el título y el ícono de la tubería y el pie se encima sobre LinePipes.",
+          "fecha": "2026-12-29T06:13:02-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "d325805194463b7e2c66db5dd2b0aec74af4265836b900061717caaeb75bdc77",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-5-2.png",
+          "descripcion": "Después (c39af8c), ítems: al apuntar al puerto, Jade muestra «Puerto de hierro (Tier 2)», el ícono del puerto, Extracción, cara, filtros, límite y el pie «en Tubería de hierro (1x)».",
+          "fecha": "2026-12-29T06:13:02-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "889bfdb54912109988e40ad664f352c942e1241016ea0f433223de5882adb97c",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-5-3.png",
+          "descripcion": "Después, ítems: al apuntar al núcleo, Jade sigue mostrando la tubería de hierro.",
+          "fecha": "2026-12-29T06:13:02-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "e2d30d70a9c7060828f081b66badb08672a9993841cdbab02d341296d17eb115",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-5-4.png",
+          "descripcion": "Después, líquidos 16x: al apuntar al puerto, Jade muestra «Puerto de oro (Tier 3)», el ícono del puerto, el canal asignado y el pie «en Tubería de líquidos de cobre (16x)».",
+          "fecha": "2026-12-29T06:13:02-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "84e470beac7e64607a8bfbaf95dd3880e652d4db448b0148f987066c6a47725b",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-5-5.png",
+          "descripcion": "Después, líquidos 16x: al apuntar al núcleo, Jade sigue mostrando la tubería de líquidos.",
+          "fecha": "2026-12-29T06:13:02-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "17d26d1ef2a528a4f8fb0d15257dfde96528cf7c3874a2f925863bf6404bd1d0",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-5-6.png",
+          "descripcion": "Después, Ender: al apuntar al puerto, Jade muestra «Puerto de oro (Tier 3)», el ícono del puerto y el pie «en Tubería Ender (1x)».",
+          "fecha": "2026-12-29T06:13:02-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "072b1a88363aa5b98dcaa56849fc0b0d5c95b0bbd52f2fdd3c59845fa51f0240",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-5-7.png",
+          "descripcion": "Después, Ender: al apuntar al núcleo, Jade sigue mostrando la tubería Ender enlazada.",
+          "fecha": "2026-12-29T06:13:02-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "7a6662ecbb7290e04b7d3d502a9cb28f5cb1f1f35f0365bda1955ffd4b966b92",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "firma": "TINDXbywhj0435zdHsLg2HDxUB3Ck0l7zLH+WEXlGgC6jOAh81L+Jv8VuIvNcb5L7jxm0Nr20mshPB1KWxhfDw=="
+    },
+    {
+      "version": "v1.2.6",
+      "titulo": "Regresiones de LineNetwork y carga de chunks",
+      "tipo": "Corrección",
+      "descripcion": "Tras H8-F1, 9f1f2ee restaura el cuello de botella del grosor mínimo para que el Adaptador y las redes de un solo tramo vuelvan a limitar por el lado más lento, conserva las cifras nominales históricas y evita que la consulta del acople fuerce la carga de chunks vecinos.",
+      "commit": "9f1f2eee44e9d350c605342fd65d44d7c04122a4e848a5977fc73af8f42de7eb",
+      "commits": [
+        {
+          "id": "9f1f2eee44e9d350c605342fd65d44d7c04122a4e848a5977fc73af8f42de7eb",
+          "descripcion": "Restaura el cuello de botella, las cifras base y la carga diferida de LineNetwork."
+        }
+      ],
+      "fecha": "2026-12-29T06:13:02-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "Diff de 9f1f2ee, compilación del commit, suites de Adaptador, chunks y velocidades, y flujo en vivo a través de un acople limitado por el lado menor.",
+        "resultado": "Aprobado: el commit compila. test_h4f3 (Adaptador), test_v041 (chunks descargados) y test_h8f1 (velocidades por lado menor) pasan. En vivo, Hierro 2x ↔ Netherita 8x movió 48 lingotes en 3.0 s, 16 ítems/s, el límite del lado menor.",
+        "commit": "9f1f2eee44e9d350c605342fd65d44d7c04122a4e848a5977fc73af8f42de7eb",
+        "fecha": "2026-12-29T06:13:02-06:00"
+      },
+      "capturas": [
+        {
+          "archivo": "capturas/P1-2-6-1.png",
+          "descripcion": "Red con acople cuyo límite efectivo es el del lado menor: Jade indica «límite 2 ítems/s» entre Cobre 1x y Oro 4x.",
+          "fecha": "2026-12-29T06:13:02-06:00",
+          "commit": "9f1f2eee44e9d350c605342fd65d44d7c04122a4e848a5977fc73af8f42de7eb",
+          "sha256": "3a2c6699c6ee7401de4f52629ca4d390167d29f1652fa6c1d766e30d62b8f2e7",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-6-2.png",
+          "descripcion": "Uniones acopladas en vivo tras la corrección de LineNetwork, con el reductor escalonado visible.",
+          "fecha": "2026-12-29T06:13:02-06:00",
+          "commit": "9f1f2eee44e9d350c605342fd65d44d7c04122a4e848a5977fc73af8f42de7eb",
+          "sha256": "1c46c873f868e6223d0f755b9581c8e229557a5d90776f3e0ae43c89170d0f53",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "firma": "csdrE+uH3R8dc5zHl0OADJo8oJ1f1KAVQ6msIxh4ox+RnJXWmqe8RBZnEkyhi329ElywJ6H/8zNqhzSh92P/Dg=="
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "siguientes": {
-    "hito": 8,
+    "hito": 9,
     "fases": {
       "H1": 5,
       "H2": 6,
@@ -9,7 +9,8 @@
       "H4": 4,
       "H5": 2,
       "H6": 2,
-      "H7": 6
+      "H7": 6,
+      "H8": 5
     },
     "criterios": {
       "H1-F1": 5,
@@ -33,7 +34,11 @@
       "H7-F2": 3,
       "H7-F3": 3,
       "H7-F4": 3,
-      "H7-F5": 3
+      "H7-F5": 3,
+      "H8-F1": 3,
+      "H8-F2": 3,
+      "H8-F3": 3,
+      "H8-F4": 3
     }
   },
   "hitos": [
@@ -651,6 +656,96 @@
             }
           ],
           "origen": "Correcciones pedidas por Angel el 2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "orden": 8,
+      "nombre": "Hito 8 – Módulos de acople",
+      "objetivo": "Los módulos de acople unen tuberías de distinto metal y/o grosor, con el límite del lado menor, y se ven como un reductor escalonado.",
+      "depende_de": [],
+      "cancelado": false,
+      "fases": [
+        {
+          "id": "H8-F1",
+          "orden": 1,
+          "nombre": "Acople de ítems",
+          "logro": "El acople de ítems se instala en la cara como un puerto, une tuberías de ítems de distinto metal y/o grosor y limita la velocidad por el lado menor.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H8-F1-C1",
+              "orden": 1,
+              "texto": "Se instala con clic derecho sobre la cara que da a la tubería vecina y se quita con Shift + llave, devolviendo el mismo tier."
+            },
+            {
+              "id": "H8-F1-C2",
+              "orden": 2,
+              "texto": "La velocidad queda limitada por el lado menor y la unión tiene forma, colisión y detección propias."
+            }
+          ]
+        },
+        {
+          "id": "H8-F2",
+          "orden": 2,
+          "nombre": "Acople de líquidos",
+          "logro": "El acople de líquidos une tuberías de líquidos de distinto metal y/o número de canales, mapea el canal i del lado menor al canal i del mayor y limita el caudal por el lado menor.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H8-F2-C1",
+              "orden": 1,
+              "texto": "Los canales sobrantes quedan cerrados y conservan su fluido, sin mezclar fluidos."
+            },
+            {
+              "id": "H8-F2-C2",
+              "orden": 2,
+              "texto": "El caudal queda limitado por el lado menor y el acople se quita con Shift + llave."
+            }
+          ]
+        },
+        {
+          "id": "H8-F3",
+          "orden": 3,
+          "nombre": "Modelo 3D escalonado",
+          "logro": "En la unión de ítems se ve un reductor 3D escalonado del grosor menor al mayor. En líquidos queda un placeholder metálico simple y parametrizable mientras se rehace el diseño.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H8-F3-C1",
+              "orden": 1,
+              "texto": "El reductor de ítems pasa del grosor menor al mayor y se distingue el tier."
+            },
+            {
+              "id": "H8-F3-C2",
+              "orden": 2,
+              "texto": "El acople de líquidos usa el placeholder metálico acordado, sin fijar el aspecto final."
+            }
+          ]
+        },
+        {
+          "id": "H8-F4",
+          "orden": 4,
+          "nombre": "Recetas, idiomas, Jade, pruebas y documentación",
+          "logro": "Los acoples tienen recetas en cadena, textos en es_mx, es_es y en_us, información en Jade y documentación.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [],
+          "criterios": [
+            {
+              "id": "H8-F4-C1",
+              "orden": 1,
+              "texto": "Hay una receta en cadena por familia y tier; las de líquidos usan bola de slime."
+            },
+            {
+              "id": "H8-F4-C2",
+              "orden": 2,
+              "texto": "Jade muestra los dos lados, el tier y el límite efectivo del acople, y en líquidos los canales abiertos."
+            }
+          ]
         }
       ]
     }

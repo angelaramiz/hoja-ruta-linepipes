@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T02:46:42-06:00",
+  "actualizado": "2026-12-29T06:12:49-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -352,6 +352,66 @@
       "fecha": "2026-12-29T02:46:42-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H8-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H8-F1-C1",
+        "H8-F1-C2"
+      ],
+      "nota": "dev_mine entregó el acople de ítems en 893b8e3.",
+      "evidencia": {
+        "commit": "893b8e34ef79aa82ad698e3b382944ac01f7f2d33dfd292a643bac74f1493a2b",
+        "pruebas": "test_h8f1 6/6"
+      },
+      "fecha": "2026-12-29T06:12:49-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H8-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H8-F2-C1",
+        "H8-F2-C2"
+      ],
+      "nota": "dev_mine entregó el acople de líquidos en 40ada98.",
+      "evidencia": {
+        "commit": "40ada98acca40e9f7bec85b008dd074b75d6ee3f658ec88e9975cd71685a19aa",
+        "pruebas": "test_h8f2 5/5"
+      },
+      "fecha": "2026-12-29T06:12:49-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H8-F3": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H8-F3-C1",
+        "H8-F3-C2"
+      ],
+      "nota": "dev_mine entregó el reductor escalonado de ítems y el placeholder metálico de líquidos en 5d84ba4.",
+      "evidencia": {
+        "commit": "5d84ba4d01152dcdb6a31d38ea3c6b05af3cdf0771a3fb1a440b2fca9dea7176",
+        "pruebas": "test_h8f3 3/3"
+      },
+      "fecha": "2026-12-29T06:12:49-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H8-F4": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H8-F4-C1",
+        "H8-F4-C2"
+      ],
+      "nota": "dev_mine entregó recetas, idiomas, Jade de acoples y documentación en b01bf25.",
+      "evidencia": {
+        "commit": "b01bf2550fbe808f83836b82282f48e59e520c1db3256a9b074c3375bb90a15d",
+        "pruebas": "test_h8f4 3/3"
+      },
+      "fecha": "2026-12-29T06:12:49-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
   },
   "bitacora": [
@@ -492,6 +552,30 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H7-F5",
       "texto": "H7-F5: criterio cumplido H7-F5-C1; criterio cumplido H7-F5-C2; nota; evidencia: rama; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-29T06:12:49-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H8-F1",
+      "texto": "H8-F1: criterio cumplido H8-F1-C1; criterio cumplido H8-F1-C2; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-29T06:12:49-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H8-F2",
+      "texto": "H8-F2: criterio cumplido H8-F2-C1; criterio cumplido H8-F2-C2; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-29T06:12:49-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H8-F3",
+      "texto": "H8-F3: criterio cumplido H8-F3-C1; criterio cumplido H8-F3-C2; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-29T06:12:49-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H8-F4",
+      "texto": "H8-F4: criterio cumplido H8-F4-C1; criterio cumplido H8-F4-C2; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
     }
   ]
 }

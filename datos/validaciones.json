@@ -714,6 +714,145 @@
         "fecha": "2026-12-29T02:46:42-06:00"
       },
       "firma": "bkFL15XH/jD8AdVfyIrf2oYNDHvBE9pRXk5aDv39ZPocPrcH+OmHS03bSfr2re7R/+kPhP+0uDrJiBp+std4AQ=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H8-F1",
+      "resultado": "validada",
+      "motivo": "Aprobada por mine tras QA de código, pruebas y E2E visual en vivo.",
+      "fecha": "2026-12-29T06:12:50-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "f57a7424b351a5ac148e909ca0166f9677a90f9cdb393ecacaff7214738d9080",
+      "definicion_sha256": "ab9e6d295cedb2ffc15ad711989c90f7b7ca2f03fc5ca5a22fa9a1649269b09f",
+      "capturas": [
+        {
+          "archivo": "capturas/H8-F1-1.png",
+          "descripcion": "Acople de ítems T2 entre Cobre 1x y Oro 4x, instalado con clic derecho; Jade muestra los dos lados y el límite de 2 ítems/s.",
+          "fecha": "2026-12-29T06:12:50-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "3a2c6699c6ee7401de4f52629ca4d390167d29f1652fa6c1d766e30d62b8f2e7",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H8-F1-2.png",
+          "descripcion": "Shift + llave quita el acople T2 y lo devuelve; el mensaje dice «Acople quitado de oeste (Nv 2)».",
+          "fecha": "2026-12-29T06:12:50-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "a0b4e841e7f77c986cd9c2c844917373b983d0ef3c619465ce8749b501aef399",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Instalación con clic derecho real, retiro con Shift + llave en supervivencia y flujo a través del acople Hierro 2x ↔ Netherita 8x en el cliente Forge 1.20.1 con el jar de c39af8c.",
+        "resultado": "Aprobada: el acople T2 y el T3 quedaron en el NBT Couplings. Shift + llave devolvió item_coupling_t2. El flujo medido fue 48 lingotes en 3.0 s = 16 ítems/s, el límite del lado Hierro 2x. test_h8f1 6/6.",
+        "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+        "fecha": "2026-12-29T06:12:50-06:00"
+      },
+      "firma": "inH+ikCY3geqQ8B+RtPPWkkxJtAYavn2HOI2XrRlyhj45quhcd/ouXu9eg3py5QfOe360LoA9G36wUbpVHsLAA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H8-F2",
+      "resultado": "validada",
+      "motivo": "Aprobada por mine tras QA de código, pruebas y E2E visual en vivo.",
+      "fecha": "2026-12-29T06:12:50-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "9e44a54e84fc6670262c0dd7700790762b1ff6e3eccb66aa5da794f3242f0f8f",
+      "definicion_sha256": "9a07d36ad4220634139ffd2dd1d103f6a0c619e2c13532e22242007fcb58c2b0",
+      "capturas": [
+        {
+          "archivo": "capturas/H8-F2-1.png",
+          "descripcion": "Acople de líquidos T2 entre Cobre 4x (4 canales) y Hierro 1x (1 canal); Jade indica límite 1000 mB/s por canal y canales abiertos 1/4.",
+          "fecha": "2026-12-29T06:12:50-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "fefc403859203f5a88b8eb3603852a32b07f9b907426a3614544fe91edc5fa95",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Acople de líquidos T2 instalado con clic derecho entre Cobre 4x y Hierro 1x, con agua en un tanque fuente y lava en otro, en el cliente Forge 1.20.1.",
+        "resultado": "Aprobada: el destino recibió 1000 mB de lava y quedó lava en tránsito; el tanque de agua siguió en 4000 mB, sin mezcla. El caudal quedó limitado por el lado 1x. test_h8f2 5/5.",
+        "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+        "fecha": "2026-12-29T06:12:50-06:00"
+      },
+      "firma": "BGi30LvJPcv8x/gARmbyV1CP9pgmQ1XAYOFD9FTLFwUo1inevBTNgDaiZSJRJzcPCjgGMQOaq5Fz4/YMCE28BA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H8-F3",
+      "resultado": "validada",
+      "motivo": "Aprobada por mine tras QA visual en vivo. El placeholder metálico de líquidos es el acordado, no un defecto.",
+      "fecha": "2026-12-29T06:12:50-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "aeef209050c19806999b49d580ed8f489e1a25b7d5225b9b1b13eed02c40918c",
+      "definicion_sha256": "3f026a676530f3d218653bcb39890614409d6f33a3cb52e51353f154af0b0339",
+      "capturas": [
+        {
+          "archivo": "capturas/H8-F3-1.png",
+          "descripcion": "Reductores 3D escalonados de ítems: Cobre 1x ↔ Oro 4x con collar T2, y Hierro 2x ↔ Netherita 8x con collar T3.",
+          "fecha": "2026-12-29T06:12:50-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "1c46c873f868e6223d0f755b9581c8e229557a5d90776f3e0ae43c89170d0f53",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H8-F3-2.png",
+          "descripcion": "Acople de líquidos con el placeholder metálico simple acordado, mientras se rehace el diseño de las tuberías de líquidos.",
+          "fecha": "2026-12-29T06:12:50-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "fefc403859203f5a88b8eb3603852a32b07f9b907426a3614544fe91edc5fa95",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Aspecto en vivo del reductor escalonado de ítems entre grosores distintos y del placeholder metálico del acople de líquidos.",
+        "resultado": "Aprobada: el reductor de ítems se ve escalonado del grosor menor al mayor y el collar distingue el tier. El acople de líquidos muestra el placeholder metálico acordado. check_models 21,072 OK, 98 JSON y 1,214 elements. test_h8f3 3/3.",
+        "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+        "fecha": "2026-12-29T06:12:50-06:00"
+      },
+      "firma": "MD2hE1UN+XSg8NgA0613/c8ejrxf4czIFMx2yBAuyyLNewhuBdAegc0j0k6aIgjloYuj8q7KJbE5Cxm8ZuaZAw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H8-F4",
+      "resultado": "validada",
+      "motivo": "Aprobada por mine tras QA de código, pruebas y E2E visual en vivo.",
+      "fecha": "2026-12-29T06:12:50-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "180e6b5902019d23318f8b7d94aff639c6574ff0c3f6af7e7009c2f6871adbbe",
+      "definicion_sha256": "c6c816d11c9ef352eb123a8929c31c6709ada0eff6afb893127e9129f50d0ba1",
+      "capturas": [
+        {
+          "archivo": "capturas/H8-F4-1.png",
+          "descripcion": "Jade sobre el acople de ítems: «Acople T2: Cobre 1x <-> Oro 4x · límite 2 ítems/s».",
+          "fecha": "2026-12-29T06:12:50-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "3a2c6699c6ee7401de4f52629ca4d390167d29f1652fa6c1d766e30d62b8f2e7",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H8-F4-2.png",
+          "descripcion": "Jade sobre el acople de líquidos: dos lados, tier, límite 1000 mB/s por canal y canales abiertos 1/4.",
+          "fecha": "2026-12-29T06:12:50-06:00",
+          "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+          "sha256": "fefc403859203f5a88b8eb3603852a32b07f9b907426a3614544fe91edc5fa95",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Recetas en cadena de item_coupling_t1..t3 y liquid_coupling_t1..t4, textos en es_mx, es_es y en_us, Jade de acoples y documentación.",
+        "resultado": "Aprobada: las recetas de líquidos usan bola de slime y las de ítems vidrio; Jade muestra lados, tier, límite y canales abiertos. test_h8f4 3/3. En HEAD c39af8c: clean build con las 530 entradas idénticas al jar entregado, check_models 21,072 OK y 35 suites.",
+        "commit": "c39af8c05337e6370d167e133733a626f39a91050790ef0f1279174c0b928a5a",
+        "fecha": "2026-12-29T06:12:50-06:00"
+      },
+      "firma": "l6uVAwxerSoTHcS7H8tm/ato2IiX15mcLtyiz18xFf/DOjTX2lhfYsEKlRSIuNfoeuPYN331JwTJYvPj8WQLBg=="
     }
   ]
 }
