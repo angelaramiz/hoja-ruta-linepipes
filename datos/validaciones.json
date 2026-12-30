@@ -853,6 +853,182 @@
         "fecha": "2026-12-29T06:12:50-06:00"
       },
       "firma": "l6uVAwxerSoTHcS7H8tm/ato2IiX15mcLtyiz18xFf/DOjTX2lhfYsEKlRSIuNfoeuPYN331JwTJYvPj8WQLBg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H8-F5",
+      "resultado": "validada",
+      "motivo": "Aprobado: bloque loose_attachment visible de inmediato con Jade y adopción limpia; test_h8f5 4/4 y 40/40 suites OK.",
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "6e9411533dc538fd54b1b344c1f78cf66a298d63f905976ff3a998d144ae026b",
+      "definicion_sha256": "ce22948a89e4c914395018b37497816b995ab063f4146ea4784e2cce0034dfba",
+      "capturas": [
+        {
+          "archivo": "capturas/H8-F5-1.png",
+          "descripcion": "Puerto de oro colocado con Shift+clic directo sobre la cara del cofre, visible como puerto suelto con Jade.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "90f6a4990547c5fc9d615f04284f4646e4dbd746206a2f1ca178ca1419c8affd",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Colocación de puerto con Shift+clic sobre cofre y adopción posterior en cliente Forge 1.20.1 real (QAMine + Jade) y test_h8f5.",
+        "resultado": "Aprobado: bloque loose_attachment visible de inmediato con Jade y adopción limpia; test_h8f5 4/4 y 40/40 suites OK.",
+        "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+        "fecha": "2026-12-30T08:35:35-06:00"
+      },
+      "firma": "dLAftQ5BivwdfOmVmFVS7qJksRDVja1cWTV7wLCbmJdU+pwD30PTio6JKYAwMonOZofV31gPkeXmIGnxnuqSBg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H8-F6",
+      "resultado": "validada",
+      "motivo": "Aprobado en ronda 2: puerto y acople visibles de inmediato en supervivencia y creativo con Jade, adopción correcta, golpe directo devuelve el módulo, 1 drop exacto de tubería en supervivencia (0 en creativo) y 40/40 suites (307/307) OK.",
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "168d39e2f8129124cd9c700db963fd52e305305f86a01b4462d525c9864982d9",
+      "definicion_sha256": "7a7b50406c40ee174fe521de674e76e0df68aad8c80713140fa02479fda55082",
+      "capturas": [
+        {
+          "archivo": "capturas/H8-F6-1.png",
+          "descripcion": "Supervivencia (ronda 2, sin recargar chunk): puerto de hierro visible de inmediato en cliente Forge real con Jade tras romper la tubería.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "e996cbbee6bed5d4a1a57c984fd1564810db0887aa2bdf33e4b8297a688480f6",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H8-F6-2.png",
+          "descripcion": "Adopción en supervivencia: nueva tubería de hierro colocada sobre el puerto suelto conservando puertos instalados: 1.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "7fba830c5dc93652f07dc81154cacbcc59fd8b89c3be2a9677ac8712dfe9cab9",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H8-F6-3.png",
+          "descripcion": "Acople T2 en supervivencia (ronda 2, sin recargar chunk): bloque suelto visible de inmediato y apuntable con Jade.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "1fcd2ac8297a2a63627fd85168125691d14dad497e85bef775999d58860d0d1f",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Ronda 1 devuelta por server.execute síncrono (52ced0e); en ronda 2 (3d67145) se probó romper tuberías con puerto y con acople en supervivencia y creativo en cliente Forge real sin recargar chunk, Jade, adopción, golpe directo y conteo exacto de drops.",
+        "resultado": "Aprobado en ronda 2: puerto y acople visibles de inmediato en supervivencia y creativo con Jade, adopción correcta, golpe directo devuelve el módulo, 1 drop exacto de tubería en supervivencia (0 en creativo) y 40/40 suites (307/307) OK.",
+        "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+        "fecha": "2026-12-30T08:35:35-06:00"
+      },
+      "firma": "+qTyQZBkgJF3ttunExOcA8DzbyCcDM5RCM0xEJSk/8spEFhCA1WVQC8dSGsgdb0ssySldtH1JIKAtGZ/ZrtYBg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H8-F7",
+      "resultado": "validada",
+      "motivo": "Aprobado: uniones limpias sin placa blanca; check_models.py OK (72 JSON / 352 elements / 15,953 comprobaciones) y test_h8f7 3/3 OK.",
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "76a0d7145c9e270444456388f6f93472c19204e4a30c10c33cac099375ac67d9",
+      "definicion_sha256": "8a2b8fe44bc2938d3f8a75a983fc501feed7c3fffbe43749b7a67ee13a980457",
+      "capturas": [
+        {
+          "archivo": "capturas/H8-F7-1.png",
+          "descripcion": "Unión directa Cobre <-> Ender continua sin placa blanca ni costura interna.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "bf30060da0e9492c35dbf543a9f16165c20685bf83f3b7618faa0989ff70fe8a",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H8-F7-2.png",
+          "descripcion": "Unión continua Cobre <-> Netherita 1x limpia en cliente Forge real (ronda 2).",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "7a116ef1dbd315c645a4b52e9274a58a85831314632b5fc0a3da44e28608c031",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Inspección visual de uniones en cliente Forge real y validación de modelos con check_models.py.",
+        "resultado": "Aprobado: uniones limpias sin placa blanca; check_models.py OK (72 JSON / 352 elements / 15,953 comprobaciones) y test_h8f7 3/3 OK.",
+        "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+        "fecha": "2026-12-30T08:35:35-06:00"
+      },
+      "firma": "F+34epXCFgZtrqh+Si43q/mDJurTDNvYPbNRuVcKaKCxnbLwUxMTZNC+Wn769tGf/qqVBDrgn70HIwkd+d1dCg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H8-F8",
+      "resultado": "validada",
+      "motivo": "Aprobado: flujo medido 2.00 ítems/s (cuello Cobre 1x), round-robin 16/16 exacto entre salidas, filter add operativo y test_h8f8 7/7 OK.",
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "65725a6d92ea75048c7fbc7c63f6ed9e01af66781fd1da0427e7bf343176df9e",
+      "definicion_sha256": "2394a255ad38ac7be1082a527305ff1c47bc0400eadf0d808b1e0fd09a154ba8",
+      "capturas": [
+        {
+          "archivo": "capturas/H8-F8-1.png",
+          "descripcion": "Red mixta 1x (Cobre, Hierro y Oro) conectada directo; Jade muestra cuello de botella Cobre 1x (2 ítems/s) y round-robin de Hierro.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "f603d38865704df4b40306576b55a4ecf40d6215a6b9bb734112df571428f32a",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Conexión directa de metales 1x, medición de flujo efectivo en red mixta, reparto round-robin con Hierro y comando /linepipes filter add.",
+        "resultado": "Aprobado: flujo medido 2.00 ítems/s (cuello Cobre 1x), round-robin 16/16 exacto entre salidas, filter add operativo y test_h8f8 7/7 OK.",
+        "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+        "fecha": "2026-12-30T08:35:35-06:00"
+      },
+      "firma": "dj0cTeewQR/bdidWL0XYwOws5nPCbRbfACNMsPtQEfN+3ltIhjKKW6xX9VwAOfmZEiCoS/ctnU14g5aqHgZECw=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H8-F9",
+      "resultado": "validada",
+      "motivo": "Aprobado: placas cerradas limpias, oxidación/encerado OK, acople T4 sin z-fighting y test_h8f9 7/7 + test_h8f3 4/4 OK.",
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "b313b0213c1edc8bc75cc3ac9d8efe58e12551705a22a184f72fdfb916f4e8ca",
+      "definicion_sha256": "ccf04cc574e0a8c767459badf93ba26861323eafb2eb748bc1a2bff8c1d5befb",
+      "capturas": [
+        {
+          "archivo": "capturas/H8-F9-1.png",
+          "descripcion": "Acople líquido T4 (Cobre 1x <-> Netherita 16x) con inset 0.01 px (b4f72d3): anillos escalonados limpios sin z-fighting.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "315af41842605d21c6e11edf779adc31f426afd86662727ded55c56fee4c6ea5",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H8-F9-2.png",
+          "descripcion": "Tuberías de líquidos 2x con placas metálicas industriales cerradas y continuidad sin ventana.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "9c7df19d7886182e399e749421b7dcbe782f1d3a0597d9adcb58ba9ca8b016b3",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Revisión en cliente Forge real de placas industriales en líquidos, oxidación de Cobre en 4 etapas + encerado y acercamiento al acople T4 tras b4f72d3.",
+        "resultado": "Aprobado: placas cerradas limpias, oxidación/encerado OK, acople T4 sin z-fighting y test_h8f9 7/7 + test_h8f3 4/4 OK.",
+        "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+        "fecha": "2026-12-30T08:35:35-06:00"
+      },
+      "firma": "hK7x4Wc+CpQf2Cdw6+te1Mfc+plGxu+FPZnvXKjy4+CRCtYTZlz3yNTWbUsZsmBu3eHfQljqeni64JDiBaiUDA=="
     }
   ]
 }

@@ -10,7 +10,7 @@
       "H5": 2,
       "H6": 2,
       "H7": 6,
-      "H8": 5
+      "H8": 10
     },
     "criterios": {
       "H1-F1": 5,
@@ -38,7 +38,12 @@
       "H8-F1": 3,
       "H8-F2": 3,
       "H8-F3": 3,
-      "H8-F4": 3
+      "H8-F4": 3,
+      "H8-F5": 3,
+      "H8-F6": 4,
+      "H8-F7": 3,
+      "H8-F8": 3,
+      "H8-F9": 3
     }
   },
   "hitos": [
@@ -744,6 +749,121 @@
               "id": "H8-F4-C2",
               "orden": 2,
               "texto": "Jade muestra los dos lados, el tier y el límite efectivo del acople, y en líquidos los canales abiertos."
+            }
+          ]
+        },
+        {
+          "id": "H8-F5",
+          "orden": 5,
+          "nombre": "Puerto directo sobre la cara de cofre o tanque (bloque suelto listo)",
+          "logro": "Colocar un puerto con Shift+clic sobre un cofre o tanque crea un bloque suelto listo para adoptar la siguiente tubería.",
+          "responsable": "dev_mine",
+          "depende_de": [
+            "H8-F4"
+          ],
+          "criterios": [
+            {
+              "id": "H8-F5-C1",
+              "orden": 1,
+              "texto": "Shift+clic con puerto sobre cofre o tanque coloca loose_attachment apuntable con Jade"
+            },
+            {
+              "id": "H8-F5-C2",
+              "orden": 2,
+              "texto": "La tubería colocada después adopta el puerto conservando modo y filtros"
+            }
+          ]
+        },
+        {
+          "id": "H8-F6",
+          "orden": 6,
+          "nombre": "Persistencia de puertos y acoples al romper la tubería (adopción y sincronización al cliente)",
+          "logro": "Romper una tubería con puerto o acople lo conserva visible de inmediato en cliente Forge real sin recargar chunk, sin drops duplicados y adoptable al colocar otra tubería.",
+          "responsable": "dev_mine",
+          "depende_de": [
+            "H8-F5"
+          ],
+          "criterios": [
+            {
+              "id": "H8-F6-C1",
+              "orden": 1,
+              "texto": "Romper tubería en supervivencia o creativo deja el puerto o acople suelto visible de inmediato en cliente Forge con Jade"
+            },
+            {
+              "id": "H8-F6-C2",
+              "orden": 2,
+              "texto": "Sin drops duplicados (1 tubería en supervivencia, 0 en creativo) y golpear el bloque suelto lo rompe devolviendo el módulo"
+            },
+            {
+              "id": "H8-F6-C3",
+              "orden": 3,
+              "texto": "Colocar otra tubería sobre el bloque suelto lo adopta conservando su configuración"
+            }
+          ]
+        },
+        {
+          "id": "H8-F7",
+          "orden": 7,
+          "nombre": "Uniones de tuberías continuas sin placa blanca ni tapa interna",
+          "logro": "Las uniones entre tuberías (incluidas Cobre con Ender y metales mixtos) se ven continuas sin placa blanca ni costura.",
+          "responsable": "dev_mine",
+          "depende_de": [
+            "H8-F4"
+          ],
+          "criterios": [
+            {
+              "id": "H8-F7-C1",
+              "orden": 1,
+              "texto": "Sin placa blanca ni tapa interna en uniones entre tuberías de distinto metal o familia"
+            },
+            {
+              "id": "H8-F7-C2",
+              "orden": 2,
+              "texto": "check_models.py dentro de presupuesto (72 JSON / 352 elements)"
+            }
+          ]
+        },
+        {
+          "id": "H8-F8",
+          "orden": 8,
+          "nombre": "Conexión directa entre metales del mismo grosor, red mixta y round-robin de Hierro",
+          "logro": "Metales distintos del mismo grosor se conectan directo respetando el cuello de botella (2.00 ítems/s en Cobre 1x), reparto round-robin 16/16 con Hierro y comando /linepipes filter add.",
+          "responsable": "dev_mine",
+          "depende_de": [
+            "H8-F7"
+          ],
+          "criterios": [
+            {
+              "id": "H8-F8-C1",
+              "orden": 1,
+              "texto": "Conexión directa de metales 1x con cuello de botella medido en 2.00 ítems/s"
+            },
+            {
+              "id": "H8-F8-C2",
+              "orden": 2,
+              "texto": "Reparto equitativo round-robin 16/16 entre salidas con tramo de Hierro y filtro por comando"
+            }
+          ]
+        },
+        {
+          "id": "H8-F9",
+          "orden": 9,
+          "nombre": "Tuberías de líquidos con placas metálicas industriales, oxidación de Cobre y acople T4 sin z-fighting",
+          "logro": "Las tuberías de líquidos muestran placas metálicas cerradas continuas (1x a 16x), oxidación de Cobre en 4 etapas + encerado y reductor escalonado T4 con inset 0.01 px sin z-fighting.",
+          "responsable": "dev_mine",
+          "depende_de": [
+            "H8-F3"
+          ],
+          "criterios": [
+            {
+              "id": "H8-F9-C1",
+              "orden": 1,
+              "texto": "Placas industriales cerradas sin ventana y oxidación de Cobre en 4 etapas más encerado"
+            },
+            {
+              "id": "H8-F9-C2",
+              "orden": 2,
+              "texto": "Acople líquido T4 (Cobre 1x <-> Netherita 16x) limpio sin z-fighting gracias al inset de 0.01 px"
             }
           ]
         }

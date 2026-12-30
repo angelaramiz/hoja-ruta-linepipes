@@ -536,6 +536,66 @@
       "afecta": [
         "H8-F4"
       ]
+    },
+    {
+      "fecha": "2026-12-30T08:35:34-06:00",
+      "quien": "Angel (sesión de pruebas LinePipes)",
+      "motivo": "Extensión del Hito 8 para las mejoras y fixes de la sesión de pruebas (H8-F5..H8-F9).",
+      "accion": "agregar",
+      "id": "H8-F5",
+      "resumen": "Se añadió la fase H8-F5: Puerto directo sobre la cara de cofre o tanque (bloque suelto listo)",
+      "detalle": [],
+      "afecta": [
+        "H8-F5"
+      ]
+    },
+    {
+      "fecha": "2026-12-30T08:35:34-06:00",
+      "quien": "Angel (sesión de pruebas LinePipes)",
+      "motivo": "Extensión del Hito 8 para las mejoras y fixes de la sesión de pruebas (H8-F5..H8-F9).",
+      "accion": "agregar",
+      "id": "H8-F6",
+      "resumen": "Se añadió la fase H8-F6: Persistencia de puertos y acoples al romper la tubería (adopción y sincronización al cliente)",
+      "detalle": [],
+      "afecta": [
+        "H8-F6"
+      ]
+    },
+    {
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "quien": "Angel (sesión de pruebas LinePipes)",
+      "motivo": "Extensión del Hito 8 para las mejoras y fixes de la sesión de pruebas (H8-F5..H8-F9).",
+      "accion": "agregar",
+      "id": "H8-F7",
+      "resumen": "Se añadió la fase H8-F7: Uniones de tuberías continuas sin placa blanca ni tapa interna",
+      "detalle": [],
+      "afecta": [
+        "H8-F7"
+      ]
+    },
+    {
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "quien": "Angel (sesión de pruebas LinePipes)",
+      "motivo": "Extensión del Hito 8 para las mejoras y fixes de la sesión de pruebas (H8-F5..H8-F9).",
+      "accion": "agregar",
+      "id": "H8-F8",
+      "resumen": "Se añadió la fase H8-F8: Conexión directa entre metales del mismo grosor, red mixta y round-robin de Hierro",
+      "detalle": [],
+      "afecta": [
+        "H8-F8"
+      ]
+    },
+    {
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "quien": "Angel (sesión de pruebas LinePipes)",
+      "motivo": "Extensión del Hito 8 para las mejoras y fixes de la sesión de pruebas (H8-F5..H8-F9).",
+      "accion": "agregar",
+      "id": "H8-F9",
+      "resumen": "Se añadió la fase H8-F9: Tuberías de líquidos con placas metálicas industriales, oxidación de Cobre y acople T4 sin z-fighting",
+      "detalle": [],
+      "afecta": [
+        "H8-F9"
+      ]
     }
   ]
 }

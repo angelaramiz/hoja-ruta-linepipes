@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T06:12:49-06:00",
+  "actualizado": "2026-12-30T08:35:35-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -412,6 +412,92 @@
       "fecha": "2026-12-29T06:12:49-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H8-F5": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H8-F5-C1",
+        "H8-F5-C2"
+      ],
+      "nota": "Bloque loose_attachment listo para adopción inmediata por tubería.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "3bb21b2a60dc62b34e1968b89c42a4e4620a9f1be62c204ada8a8343e26712f1",
+        "dictamen": "Puerto directo sobre cara de cofre/tanque con Shift+clic implementado y verificado en test_h8f5.",
+        "pruebas": "test_h8f5 4/4 OK; 40/40 suites (307/307) en 3d67145."
+      },
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H8-F6": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H8-F6-C1",
+        "H8-F6-C2",
+        "H8-F6-C3"
+      ],
+      "nota": "Puerto y acople sueltos visibles de inmediato sin recargar chunk.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+        "dictamen": "Tras devolución en ronda 1 (52ced0e usaba server.execute síncrono), 3d67145 difiere la colocación a TickEvent.ServerTickEvent END con sendBlockUpdated + BE packet y sin drops duplicados.",
+        "pruebas": "test_h8f6 5/5 OK; 40/40 suites (307/307); E2E en vivo Forge real (QAMine + Jade) en supervivencia y creativo."
+      },
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H8-F7": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H8-F7-C1",
+        "H8-F7-C2"
+      ],
+      "nota": "Juntas limpias en Cobre<->Ender y metales mixtos.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "fbcafa22f4ba295f5cf8f01f844e68e14a9f30e31da2e5f946d2ad660676ba05",
+        "dictamen": "Uniones de tuberías continuas sin placa blanca ni tapa interna.",
+        "pruebas": "test_h8f7 3/3 OK; check_models.py 72 JSON / 352 elements / 15,953 comprobaciones OK."
+      },
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H8-F8": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H8-F8-C1",
+        "H8-F8-C2"
+      ],
+      "nota": "Jade reporta cuello de botella y reparto por turnos en red mixta.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "29a257ac6af9013ffebaa58cdc078cffb23decf494a556d4df40fb4e35547f94",
+        "dictamen": "Conexión directa entre metales del mismo grosor, cuello de botella 2.00 ítems/s, round-robin 16/16 en Hierro y /linepipes filter add.",
+        "pruebas": "test_h8f8 7/7 OK; 40/40 suites (307/307) OK."
+      },
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H8-F9": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H8-F9-C1",
+        "H8-F9-C2"
+      ],
+      "nota": "Acople T4 Cobre 1x <-> Netherita 16x limpio sin z-fighting.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "b4f72d359a303194490d05fd01c30b97dcdf07f33a8f2ff29eb78e380244cdba",
+        "dictamen": "Placas metálicas industriales cerradas en líquidos (a3f8316), oxidación de Cobre + encerado e inset antiz-fighting de 0.01 px en acople líquido (b4f72d3).",
+        "pruebas": "test_h8f9 7/7 OK; test_h8f3 4/4 OK; 40/40 suites (307/307) OK."
+      },
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
   },
   "bitacora": [
@@ -576,6 +662,36 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H8-F4",
       "texto": "H8-F4: criterio cumplido H8-F4-C1; criterio cumplido H8-F4-C2; nota; evidencia: commit; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H8-F5",
+      "texto": "H8-F5: criterio cumplido H8-F5-C1; criterio cumplido H8-F5-C2; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H8-F6",
+      "texto": "H8-F6: criterio cumplido H8-F6-C1; criterio cumplido H8-F6-C2; criterio cumplido H8-F6-C3; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H8-F7",
+      "texto": "H8-F7: criterio cumplido H8-F7-C1; criterio cumplido H8-F7-C2; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H8-F8",
+      "texto": "H8-F8: criterio cumplido H8-F8-C1; criterio cumplido H8-F8-C2; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H8-F9",
+      "texto": "H8-F9: criterio cumplido H8-F9-C1; criterio cumplido H8-F9-C2; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
     }
   ]
 }

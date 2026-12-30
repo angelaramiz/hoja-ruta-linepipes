@@ -376,6 +376,116 @@
         }
       ],
       "firma": "csdrE+uH3R8dc5zHl0OADJo8oJ1f1KAVQ6msIxh4ox+RnJXWmqe8RBZnEkyhi329ElywJ6H/8zNqhzSh92P/Dg=="
+    },
+    {
+      "version": "v1.2.7",
+      "titulo": "Puertos/acoples persistentes (H8-F5..F6), uniones limpias (H8-F7), red mixta con round-robin (H8-F8) y placas industriales en líquidos (H8-F9)",
+      "tipo": "Corrección",
+      "descripcion": "Cierra las mejoras y correcciones de la sesión de pruebas del Hito 8 (H8-F5 a H8-F9). H8-F5 (3bb21b2) permite colocar un puerto directo sobre la cara de un cofre o tanque con Shift+clic dejando un bloque suelto listo. H8-F6 (b56b376) conserva puertos y acoples al romper la tubería para adoptarlos sin perder filtros; en ronda 1 de QA se devolvió porque el bloque suelto quedaba invisible en el cliente Forge y 52ced0e (server.execute()) seguía corriendo síncrono en el hilo del servidor; en ronda 2, 3d67145 difiere la colocación con ConcurrentLinkedQueue drenada en TickEvent.ServerTickEvent fase END más sendBlockUpdated y ClientboundBlockEntityDataPacket, eliminando además el drop duplicado. H8-F7 (fbcafa2) deja uniones continuas sin placa blanca. H8-F8 (29a257a) conecta metales distintos del mismo grosor (cuello 2.00 ítems/s en Cobre 1x, reparto round-robin 16/16 con Hierro y /linepipes filter add). H8-F9 (a3f8316) viste las tuberías de líquidos con placas metálicas industriales cerradas, oxidación de Cobre + encerado y reductor escalonado, con inset antiz-fighting de 0.01 px en b4f72d3. Higiene QA en 4c4cf06.",
+      "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+      "commits": [
+        {
+          "id": "3bb21b2a60dc62b34e1968b89c42a4e4620a9f1be62c204ada8a8343e26712f1",
+          "descripcion": "H8-F5: puerto sobre la cara de cofre/tanque con bloque suelto listo."
+        },
+        {
+          "id": "b56b376dd7229ff61a8295afff229974138d2f341eca86e1860183d1e7a06313",
+          "descripcion": "H8-F6 (base): conservar puertos y acoples en bloque suelto y adopción."
+        },
+        {
+          "id": "fbcafa22f4ba295f5cf8f01f844e68e14a9f30e31da2e5f946d2ad660676ba05",
+          "descripcion": "H8-F7: uniones de tuberías continuas sin placa blanca ni tapa interna."
+        },
+        {
+          "id": "29a257ac6af9013ffebaa58cdc078cffb23decf494a556d4df40fb4e35547f94",
+          "descripcion": "H8-F8: conexión directa entre metales del mismo grosor, red mixta y round-robin de Hierro."
+        },
+        {
+          "id": "a3f83168edbfabd1e499ca06a3fd48d4f16f6d8a26933faffcc069eefb427730",
+          "descripcion": "H8-F9: líquidos con placas metálicas industriales cerradas, oxidación de Cobre y acople escalonado."
+        },
+        {
+          "id": "52ced0e64754aed30114f6da9d797a5e3f812e041a4e343adc608d7667adc549",
+          "descripcion": "H8-F6 QA ronda 1: elimina drop duplicado de tubería y agrega sincronización BE (devuelto por server.execute síncrono)."
+        },
+        {
+          "id": "b4f72d359a303194490d05fd01c30b97dcdf07f33a8f2ff29eb78e380244cdba",
+          "descripcion": "H8-F9 QA: inset antiz-fighting de 0.01 px en caras coplanares del acople líquido."
+        },
+        {
+          "id": "4c4cf065555e4e305d62eb8c2f2e2dc4c9f8cc397dba2f0978d5a7b89fec11c1",
+          "descripcion": "Higiene QA: ruta de mundo configurable en test_port_marks y suites sin carreras de despacho."
+        },
+        {
+          "id": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "descripcion": "H8-F6 QA ronda 2 (final): diferimiento real al siguiente tick en TickEvent.ServerTickEvent END + sincronización inmediata al cliente Forge."
+        }
+      ],
+      "fecha": "2026-12-30T08:35:35-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría completa de 9 commits (3bb21b2..3d67145), build limpio (./gradlew clean build idéntico 522/522 entradas al jar 05e2d63c...), check_models.py (72 JSON / 352 elements / 15,953 comprobaciones), batería secuencial de 40 suites (307/307) y E2E en vivo en cliente Forge 1.20.1 real (QAMine + Jade): H8-F6 en supervivencia y creativo para puerto y acople sin recargar chunk (visibilidad inmediata, Jade, adopción, golpe directo y conteo exacto de drops), H8-F9 acople T4 Cobre 1x <-> Netherita 16x sin z-fighting, y regresiones F5, F7, F8 y F9.",
+        "resultado": "Aprobado en ronda 2: 40/40 suites (307/307, 0 fallos, 0 flakes), check_models 72 JSON / 352 elements / 15,953 comprobaciones OK, red mixta 2.00 ítems/s y round-robin 16/16 verificados, H8-F6 visible de inmediato en cliente Forge real en supervivencia y creativo con 1 drop exacto de tubería (0 en creativo) y 1 drop de puerto al golpear el bloque suelto, y H8-F9 T4 sin z-fighting.",
+        "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+        "fecha": "2026-12-30T08:35:35-06:00"
+      },
+      "capturas": [
+        {
+          "archivo": "capturas/P1-2-7-1.png",
+          "descripcion": "H8-F6 (supervivencia, ronda 2): tras romper la tubería sin recargar chunk, el puerto de hierro queda visible de inmediato en cliente Forge real y Jade muestra «puerto suelto (sin tubería)».",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "e996cbbee6bed5d4a1a57c984fd1564810db0887aa2bdf33e4b8297a688480f6",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-7-2.png",
+          "descripcion": "H8-F6 (adopción): al colocar una tubería de hierro sobre el puerto suelto, esta lo adopta conservando su configuración (puertos instalados: 1).",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "7fba830c5dc93652f07dc81154cacbcc59fd8b89c3be2a9677ac8712dfe9cab9",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-7-3.png",
+          "descripcion": "H8-F6 (acople en supervivencia, ronda 2): tras romper la tubería, el acople T2 permanece visible de inmediato como bloque suelto apuntable con Jade.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "1fcd2ac8297a2a63627fd85168125691d14dad497e85bef775999d58860d0d1f",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-7-4.png",
+          "descripcion": "H8-F9 (fix b4f72d3): acercamiento del acople líquido T4 (Cobre 1x <-> Netherita 16x) con inset de 0.01 px, anillos escalonados limpios y cero z-fighting.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "315af41842605d21c6e11edf779adc31f426afd86662727ded55c56fee4c6ea5",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-7-5.png",
+          "descripcion": "H8-F5: puerto de oro colocado con Shift+clic directo sobre la cara del cofre, listo como puerto suelto para conectar una tubería.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "90f6a4990547c5fc9d615f04284f4646e4dbd746206a2f1ca178ca1419c8affd",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-7-6.png",
+          "descripcion": "H8-F8: metales mixtos 1x (Cobre, Hierro y Oro) conectados directamente; Jade muestra cuello de botella Cobre 1x (2 ítems/s) y reparto round-robin de Hierro.",
+          "fecha": "2026-12-30T08:35:35-06:00",
+          "commit": "3d67145899fb74f45f31eb476fc92e64cd2fb13e53d2a1aadd287c3c55a6b394",
+          "sha256": "f603d38865704df4b40306576b55a4ecf40d6215a6b9bb734112df571428f32a",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "firma": "ywqmwM10of++vOoPFO+Qr6PMRFqMD22RQ8npP7qngjD5cJRJJZ5A73Qb7VwNu9l304agLCk+BM58UYvw7V8TAg=="
     }
   ]
 }
