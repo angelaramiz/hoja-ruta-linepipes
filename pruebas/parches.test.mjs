@@ -27,7 +27,7 @@ test("parches menores y Hito 7 publicados con firmas y capturas válidas", () =>
     const { dir } = c;
     const clave = cargarClavePublica(path.join(dir, "datos", "validador_ed25519.pub"));
     const parches = leer(dir, "parches.json").parches;
-    for (const v of ["v1.2.1", "v1.2.2", "v1.2.3", "v1.2.4", "v1.2.5", "v1.2.6", "v1.2.7"]) {
+    for (const v of ["v1.2.1", "v1.2.2", "v1.2.3", "v1.2.4", "v1.2.5", "v1.2.6", "v1.2.7", "v1.2.8"]) {
       const p = parches.find(x => x.version === v);
       assert.ok(p, v);
       assert.ok(verificarParche(clave, p), v);

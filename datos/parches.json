@@ -486,6 +486,258 @@
         }
       ],
       "firma": "ywqmwM10of++vOoPFO+Qr6PMRFqMD22RQ8npP7qngjD5cJRJJZ5A73Qb7VwNu9l304agLCk+BM58UYvw7V8TAg=="
+    },
+    {
+      "version": "v1.2.8",
+      "titulo": "Textura de puerto con boca negra, correcciones A/B/C, Ender T1–T5, boca 3D y refactor de transporte",
+      "tipo": "Corrección",
+      "descripcion": "Parche menor v1.2.8, validado por mine el 2026-12-31 sobre el commit final de main 354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe. Jar sha256 7e5b88ad27d712d1f39a248eaaa95c4ed4720c48fd91f916176c21cf07140309. Tareas de canal: c-myazo8qw-925e, c-myb468b6-3371, c-mybhbkv4-7482, c-mybi9agk-bf4f y c-mybl5ml3-44be. Incluye la textura del puerto con el hueco negro hundido (196fe54); las correcciones A (varios puertos por inventario y uniones OUT/OUT, d16c40e), B (round-robin de Hierro de vuelta a la otra ranura del origen y carbón 50/50, 86d460c) y C (filtros fantasma de solo referencia, e6784c4, con cierres en 876c8d2 y 354e6f0); la parte 2 con tuberías Ender T1–T5 con GUI, frecuencia, visibilidad pública/privada y Jade (5a6daa3), romper el puerto deja la tubería (7c3e464) y clics separados de puerto y tubería (e48664e); la parte 3 con el diseño aprobado de boca 3D para puertos y acoples (7cecef4) y uniones de tubería a ras (0d582aa); y el refactor de transporte modelado sobre el comportamiento de BuildCraft, como reimplementación limpia MIT (pasos 5 a 13, 5681c76..7b7ebc1, más cierres): tránsito local, extracción por pulsos, round-robin, acoples y Ender, render en tránsito, líquidos multicanal con migración, BFS para líneas largas y eliminación de runCycle. Quedan diferidos a v1.2.9 el shift-clic entre las ranuras propias del jugador dentro de la GUI del puerto, y los límites de saltos en línea recta (256 saltos de tránsito y 512 del BFS).",
+      "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+      "commits": [
+        {
+          "id": "196fe54faf9ea32391b99e53f84489ee0dfd4558543fea9203b3bb69009354fc",
+          "descripcion": "Textura del puerto con boca negra hundida y marco de modo en los 4 tiers."
+        },
+        {
+          "id": "4bb3fe8634ece2812ceb03f8796f24f5b75ea379aab54e46c4b8a87c5c04e616",
+          "descripcion": "Jade muestra «sin tubería» en el extremo libre de un acople suelto."
+        },
+        {
+          "id": "ba352855b4e2f6fc780bd6893a0268b4e95f6eb488beb605ed4b52783f471763",
+          "descripcion": "Prueba: audita registros duplicados y confirma que son migración antigua."
+        },
+        {
+          "id": "05fa079e45eaba54a35ce73002a71a7aa4919598e947828862541b0dc1dd4e99",
+          "descripcion": "Prueba: actualiza expectativas v0.5.1 y v0.8.3 a texturas e idioma de v1.2.8."
+        },
+        {
+          "id": "d16c40e137ca833d004d926b118140b88341f4b9aaaf77dda869c95c824dd545",
+          "descripcion": "Fix A: conserva puertos por cara/rol y abre cruces en redes con bifurcación."
+        },
+        {
+          "id": "86d460cf222f8d41c6279e9427fa935bedf5147cae4dae6124793b5e360612de",
+          "descripcion": "Fix B: round-robin de Hierro entre salidas válidas y reinyección al mismo inventario."
+        },
+        {
+          "id": "e6784c4f43e5bc34ffe9d933ed0defa008dea038af9b6c6e4c8ae1be917b0d41",
+          "descripcion": "Fix C: filtros de solo referencia con migración única y sin drops al romper."
+        },
+        {
+          "id": "5a6daa301f5d4838508dbf2e5981fd3fd51051c8b40570c376f048abc8a30985",
+          "descripcion": "Parte 2: tuberías Ender por frecuencia con alcance, GUI y estado en Jade."
+        },
+        {
+          "id": "7c3e4645258f16c323ff45a44c6c26b0b8b4bff654ce1f7ccb5489f1bd334dca",
+          "descripcion": "Parte 2: romper el puerto solo quita el puerto y devuelve su ítem."
+        },
+        {
+          "id": "e48664effa97528085740f53e18c1ffbb62de2bf26e86baac6d5fd8049aa4b7d",
+          "descripcion": "Parte 2: separa el clic derecho de puerto y tubería, y prueba integral."
+        },
+        {
+          "id": "bd6998c0e06db2807016e5f505820072b175a5f48e0ef2b5259848c924447c50",
+          "descripcion": "Prueba: actualiza expectativas de filtros de referencia y cofre doble."
+        },
+        {
+          "id": "7cecef41603270bf214d4fb82e7c16a75ad85705342a10da24e5aaea617928d1",
+          "descripcion": "Parte 3: boca 3D aprobada de puertos y acoples."
+        },
+        {
+          "id": "0d582aae9338694b965fe7979e25b89a495ed6cd7c3929d7817829a66f7c5b5e",
+          "descripcion": "Parte 3: une los brazos de tuberías vecinas sin hueco."
+        },
+        {
+          "id": "5681c7634298e4540ac132362df7031265c94b1e26feb401b88badd66acdcae5",
+          "descripcion": "Refactor paso 5: conexiones locales por cara en PipeBlockEntity."
+        },
+        {
+          "id": "eeae692427724c0d7539c1ff912be046e972b30ddfaad1c6cd1239068e2540f8",
+          "descripcion": "Refactor paso 6: estructura de tránsito y NBT versionado con migración única."
+        },
+        {
+          "id": "b7ec9421243898f9d74ed6e950153055bb2cb052bc3699993b37d5a6f88a1262",
+          "descripcion": "Refactor paso 7: tránsito local entre tuberías con centro, borde y salida."
+        },
+        {
+          "id": "afadcb15b11f1552aeb2ad5d2e35e1bfe4d99862b501241a26786bcc8ce196b5",
+          "descripcion": "Refactor paso 8: extracción por pulsos por puerto y despacho local único."
+        },
+        {
+          "id": "921d85537f62f839c6c3d2bdf07399d5704be407210cf914ae54636293e78495",
+          "descripcion": "Refactor paso 9: round-robin por unidades de 1 ítem con cursores persistentes y prioridades."
+        },
+        {
+          "id": "3216bb65c5b8d24237fe74f6e00da0903eff86e5de3437f3d567bb18c13ddb22",
+          "descripcion": "Refactor paso 10: acoples, adaptadores y Ender local, incluso entre dimensiones."
+        },
+        {
+          "id": "3cc158af463518f22906a7f02ac7a829a3b2f7eafbabad9e8195626109356375",
+          "descripcion": "Refactor paso 10: margen inicial de pulsos naturales tras configurar o forzar."
+        },
+        {
+          "id": "327abaccfaa0ee65cecd8b8d747525a0f485451652a2e99dd8dd47c80f0f503b",
+          "descripcion": "Refactor paso 11: render de ítems en tránsito interpolado dentro del vidrio."
+        },
+        {
+          "id": "475489d919cab7561ebb05ac156649d36ec0e05f34bb1542ddf03e090c388366",
+          "descripcion": "Refactor paso 12: líquidos con secciones por canal y migración de LiquidPipeBlockEntity."
+        },
+        {
+          "id": "7b7ebc194a775c017112e2430639696f5bb914078114bb91273ab95f256ab580",
+          "descripcion": "Refactor paso 13: limpieza del despacho viejo, comandos y Jade del tránsito local."
+        },
+        {
+          "id": "a7304f3d27af90d2dc0a0b2b2bf784b92817c7c1cbf7897ea2d92649b37c4776",
+          "descripcion": "Fix: margen de pulsos líquidos y pruebas de interacción con flujo local."
+        },
+        {
+          "id": "3d3c9e2a3701cd642bef0cb09660cb11b28d99683b537a95598c0933b204d819",
+          "descripcion": "Fix: cuenta entregas de unidades separadas de Hierro en el pulso manual."
+        },
+        {
+          "id": "89ba7d944f8a2cf19489fd548dd442a5190c8ee6f922219b596701c9f521414b",
+          "descripcion": "Fix: el filtro blanco del horno gana al bonus de mismo ítem del barril."
+        },
+        {
+          "id": "9975f3faae70da31d6bece2aa5a603880836e8d9465774dd212dcec38af28bc7",
+          "descripcion": "Fix: conserva las cargas reales al romper una tubería en creativo."
+        },
+        {
+          "id": "f5427da10dd0298d88375798bbf9135d4976cae331816b19d366f9b0cdd266cd",
+          "descripcion": "Fix: ítems en tránsito visibles dentro del vidrio."
+        },
+        {
+          "id": "8aba39cf31fe04ab6a513faaa7013d8c9e690c9e26314487d8fb931b05f03aed",
+          "descripcion": "Docs: cierra la verificación v1.2.8 del refactor de transporte."
+        },
+        {
+          "id": "876c8d2c1088bb2840bc0589e40808042e1bacfc0f2c7fe625d86ee0d1986ec5",
+          "descripcion": "Fix: filtros fantasma de puerto con clicked() por ClickType (C, ronda 2)."
+        },
+        {
+          "id": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "descripcion": "Fix final: ronda 3 del refactor (filtros ClickType, líneas 120+ con BFS, LiquidTransit.force)."
+        }
+      ],
+      "fecha": "2026-12-31T15:17:57-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de los 31 commits posteriores a v1.2.7 (196fe54..354e6f0), build reproducible idéntico al jar sha256 7e5b88ad27d712d1f39a248eaaa95c4ed4720c48fd91f916176c21cf07140309 (614/614 entradas), check_models y batería de suites, y E2E en vivo en cliente Forge 1.20.1 con Jade: circuito del horno, carbón 50/50 por round-robin de Hierro, filtros fantasma del puerto, GUI y enlace Ender T1–T5 con frecuencia y público/privado, romper el puerto dejando la tubería, boca 3D de puertos y acoples, uniones a ras, ítems visibles en tránsito, línea de 120 tuberías y líquidos multicanal. Tareas de canal: c-myazo8qw-925e, c-myb468b6-3371, c-mybhbkv4-7482, c-mybi9agk-bf4f y c-mybl5ml3-44be.",
+        "resultado": "Verificado. La línea de 120 tuberías de oro entregó al destino (256/256) con MSPT ~6.3 ms y TPS 20. Los líquidos movieron agua y lava por canales separados, y runCycle ya no existe. Los filtros fantasma copian la referencia sin perder ítems. El circuito fresco del horno y el carbón 50/50 quedaron correctos. Ender T1 y T5 enlazados. Diferido a v1.2.9: el shift-clic entre ranuras propias del jugador en la GUI del puerto (no mueve, sin pérdida) y los límites de línea recta (256 saltos de tránsito y 512 del BFS; la línea de 300 retiene cargas y la recta de 600 no extrae).",
+        "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+        "fecha": "2026-12-31T15:17:57-06:00"
+      },
+      "capturas": [
+        {
+          "archivo": "capturas/P1-2-8-1.png",
+          "descripcion": "Textura del puerto con la boca negra hundida y el marco de modo, en los tiers de cobre, hierro y oro.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "5d300b53f843a87279aad024516a17fff7b2fa5944a2665d2ab8efd47e539b0f",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-2.png",
+          "descripcion": "Circuito del horno en una reconstrucción fresca: horno y barril unidos por tuberías de cobre, con lingotes en tránsito.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "970f7f6aaf36835010df13df6a22449f9ff88990bac1909c53850ae3e3ffe67d",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-3.png",
+          "descripcion": "Fix B: circuito de carbón con round-robin de Hierro que reparte 50/50 y puede reinyectar a la otra ranura del origen.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "629a12747fc533e0e99d0bb6180ea5287677278920e17960b873677e2f335158",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-4.png",
+          "descripcion": "Fix C: filtro fantasma del puerto. Al hacer clic con un diamante sobre un filtro ocupado se copia la referencia y el diamante vuelve al inventario.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "3634b3905bdc7cc28e475b0f73f33da2f913a3e743b79a8dffa15abdc7991b48",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-5.png",
+          "descripcion": "Parte 2: GUI de la tubería Ender T1 con frecuencia roja, visibilidad pública y estado enlazado.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "20f1da748981d5249b1bfbeb85a01080be3e521e41ec8c8aad25b82ace0a278b",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-6.png",
+          "descripcion": "Parte 2: enlace Ender T1 visto con Jade (frecuencia roja pública, enlazada, con la pareja en la frecuencia).",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "617f459a7ebf3278bbd0feebaa62962b2698f2fa667936be31d08cbe0ed3639c",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-7.png",
+          "descripcion": "Parte 2: al romper el puerto, la tubería permanece en su sitio.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "49fc2ddfe5a4bc09ff550d568185e05b50973e85f3edf8c32641497704f88a14",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-8.png",
+          "descripcion": "Parte 3: boca 3D aprobada instalada en puertos de los cuatro tiers, con extracción e inserción.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "7e2589b07b3aa7a91c43a86f1ab361030699751d2608f8164d5603269d69c3d6",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-9.png",
+          "descripcion": "Parte 3: uniones de tubería a ras entre metales distintos, sin hueco entre brazos vecinos.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "287dfcdaf00d93155b65db31c82c87cc35b31cc387064bc233a993af90286c76",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-10.png",
+          "descripcion": "Refactor: ítems visibles en tránsito dentro del vidrio de la tubería.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "b1ef7c132265a6bd270ed926007bdc9d844f4531ce8e7e1bf1dd1aa431aaa6ab",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-11.png",
+          "descripcion": "Refactor: línea larga de tuberías de oro con ítems en tránsito. En la auditoría de la línea de 120 el destino llegó a 256/256.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "8ba93efe2857d734a80ed5d95f3695d9a3619843271c0262f96b31ccb2ae890a",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-8-12.png",
+          "descripcion": "Refactor: líquidos multicanal, con tanques y tuberías de líquido que mantienen agua y lava separadas.",
+          "fecha": "2026-12-31T15:17:57-06:00",
+          "commit": "354e6f0e584f73dc6c6d58e2e234b8c6b384fd15774847c008444f670f279cfe",
+          "sha256": "44c4a09ef6d4c4052e64932285168366f0ca4f940c3625ea7da18794a5124bd9",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "firma": "732+a3fIQy1SWl0DPpSxrX16g2IzAyItAoc4mw2JzXsla+Q3sy+MLAl63ifeLgQTObArfOw1yynKCzbKydbXDQ=="
     }
   ]
 }
