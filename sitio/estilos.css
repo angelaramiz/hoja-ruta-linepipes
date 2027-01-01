@@ -136,3 +136,10 @@ summary:focus-visible { outline-offset: -3px; border-radius: 6px; }
 .commits-parche { margin: 4px 0; padding-left: 22px; font-size: .93rem; }
 .commits-parche li { margin: 3px 0; }
 .parche .sello + h4 { margin-top: 12px; }
+
+.ideas { margin: 18px 0; }
+.ideas > h2 { font-size: 1.1rem; margin: 0 0 4px; }
+.idea { border-style: dashed; }
+.idea-cuerpo { padding: 12px 14px; }
+.idea-cabeza { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: space-between; }
+.idea-cabeza .insignia { white-space: normal; }

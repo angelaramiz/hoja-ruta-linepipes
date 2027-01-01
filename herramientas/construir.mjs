@@ -253,6 +253,29 @@ if (fs.existsSync(rutaParches)) {
   parches = buenos;
 }
 
+// ---------- dependencias de parches e ideas ----------
+if (plan) {
+  for (const h of todosLosHitos(plan)) {
+    if (h.depende_parches !== undefined && (!Array.isArray(h.depende_parches) || h.depende_parches.some(v => typeof v !== "string" || !/^v\d+\.\d+\.\d+$/.test(v))))
+      err("ruta.json", "el hito " + h.id + ' tiene "depende_parches" inválido; usa versiones como v1.2.9.');
+  }
+}
+const datosIdeas = leer("ideas.json", false);
+const ideas = [];
+if (datosIdeas) {
+  if (!Array.isArray(datosIdeas.ideas)) err("ideas.json", '"ideas" debe ser una lista.');
+  else {
+    const ids = new Set();
+    for (const i of datosIdeas.ideas) {
+      if (!i || typeof i !== "object" || !/^IDEA-\d+$/.test(i.id ?? "")) { err("ideas.json", "id de idea inválido; usa IDEA-1, IDEA-2…"); continue; }
+      if (ids.has(i.id)) err("ideas.json", "id de idea repetido: " + i.id + ".");
+      ids.add(i.id);
+      for (const k of ["titulo", "estado", "descripcion"]) if (!esTexto(i[k])) err("ideas.json", "a " + i.id + ' le falta "' + k + '" (texto).');
+      ideas.push(i);
+    }
+  }
+}
+
 // ---------- términos prohibidos ----------
 function revisarProhibidos() {
   if (!proyecto) return;
@@ -436,6 +459,16 @@ function barra(p, etiqueta) {
   return `<div class="barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${p}" aria-label="${e(etiqueta)}"><span style="width:${p}%"></span></div>`;
 }
 
+function textoDependencias(h) {
+  const partes = lista(h.depende_de).map(d => '<a href="#' + e(d) + '">' + e(d) + '</a>');
+  for (const v of lista(h.depende_parches)) {
+    partes.push(parches.some(p => p.version === v)
+      ? '<a href="#' + e(idParche(v)) + '">parche ' + e(v) + '</a>'
+      : 'parche ' + e(v) + ' (todavía no registrado como terminado)');
+  }
+  return partes.length ? partes.join(", ") : "nada";
+}
+
 function renderHito(h, n) {
   const fs = fasesOrden(h);
   const act = fs.filter(f => !faseCancelada(plan, f));
@@ -445,10 +478,10 @@ function renderHito(h, n) {
   const m = marcas.get(h.id);
   return `<section class="hito${h.cancelado ? " cancelado" : ""}" id="${e(h.id)}" data-activo="${st.activo ? "si" : "no"}">
 <details class="hito-det"${st.activo ? " open" : ""}>
-<summary><span class="hito-titulo"><span class="hid">Hito ${e(n)}</span> <span class="hnombre">${e(h.nombre)}</span>${m ? ` <span class="marca">${e(m.tipo)}</span>` : ""}</span><span class="insignia e-${e(st.clave)}">${e(st.texto)}</span><span class="hito-avance"><span class="hpct">${p}%</span> <span class="hcuenta">hecho · ${hechasH} de ${act.length} ${act.length === 1 ? "fase hecha" : "fases hechas"}</span></span>${barra(p, `Hecho del hito ${n}: ${p}%`)}</summary>
+<summary><span class="hito-titulo"><span class="hid">Hito ${e(n)}</span> <span class="hnombre">${e(h.nombre)}</span>${m ? ` <span class="marca">${e(m.tipo)}</span>` : ""}</span><span class="insignia e-${e(st.clave)}">${e(h.planeado && st.clave === "pendiente" && hechasH === 0 ? "Planeado" : st.texto)}</span><span class="hito-avance"><span class="hpct">${p}%</span> <span class="hcuenta">hecho · ${hechasH} de ${act.length} ${act.length === 1 ? "fase hecha" : "fases hechas"}</span></span>${barra(p, `Hecho del hito ${n}: ${p}%`)}</summary>
 <div class="hito-cuerpo">
 ${h.objetivo ? `<p class="objetivo">${e(h.objetivo)}</p>` : ""}
-<p class="meta">Depende de: ${lista(h.depende_de).length ? lista(h.depende_de).map(d => `<a href="#${e(d)}">${e(d)}</a>`).join(", ") : "nada"} · Fecha estimada: ${e(h.fecha_estimada || "Por definir")}${h.cancelado ? ` · Cancelado: ${e(h.motivo_cancelacion)}` : ""}</p>
+<p class="meta">Depende de: ${textoDependencias(h)} · Fecha estimada: ${e(h.fecha_estimada || "Por definir")}${h.cancelado ? ` · Cancelado: ${e(h.motivo_cancelacion)}` : ""}</p>
 <div class="fases">${fs.map(renderFase).join("")}</div>
 </div>
 </details></section>`;
@@ -521,6 +554,12 @@ const htmlParches = parchesOrd.length
   ? '<section class="parches" id="parches" aria-labelledby="t-parches"><h2 id="t-parches">Parches menores</h2><p class="leyenda">Correcciones, errores y ajustes, del más reciente al más antiguo. Cada parche está firmado con Ed25519; el conteo de avance solo incluye las fases de los hitos.</p>' + parchesOrd.map(renderParche).join("\n") + '</section>'
   : "";
 
+const htmlIdeas = ideas.length
+  ? '<section class="ideas" id="ideas" aria-labelledby="t-ideas"><h2 id="t-ideas">Ideas por diseñar</h2><p class="leyenda">Notas de referencia sin alcance definido. No son hitos y no cuentan en el avance.</p>' +
+    ideas.map(i => '<section class="hito idea" id="' + e(i.id) + '"><div class="idea-cuerpo"><div class="idea-cabeza"><strong>' + e(i.titulo) + '</strong><span class="insignia e-pendiente">' + e(i.estado) + '</span></div><p class="objetivo">' + e(i.descripcion) + '</p></div></section>').join("") +
+    '</section>'
+  : "";
+
 const html = `<!doctype html>
 <html lang="es">
 <head>
@@ -557,6 +596,8 @@ ${htmlParches}
 <p class="leyenda">Hecho = fases marcadas por ${e(validador)} entre el total. Toca un hito para abrir o cerrar sus fases.</p>
 ${htmlHitos || '<p class="vacio">Todavía no hay hitos.</p>'}
 </section>
+
+${htmlIdeas}
 
 ${cancelados.length || hitosCancelados.length ? `<details class="bloque"><summary>Cancelados (${cancelados.length + hitosCancelados.length})</summary>
 <ul class="lista-corta">${hitosCancelados.map(h => `<li>Hito ${e(h.id)} · ${e(h.nombre)}: ${e(h.motivo_cancelacion)}</li>`).join("")}${cancelados.map(({ f }) => `<li><a href="#${e(f.id)}">${e(f.id)} · ${e(f.nombre)}</a>: ${e(f.motivo_cancelacion || "El hito fue cancelado")}</li>`).join("")}</ul></details>` : ""}

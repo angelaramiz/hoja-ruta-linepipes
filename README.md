@@ -29,6 +29,7 @@ La guía completa está en `COMO-USAR.md`.
 - `datos/capturas/`: capturas de evidencia de las fases verificadas.
 - `datos/cambios.json`: historial de cambios al plan.
 - `datos/validador_ed25519.pub`: clave pública del validador. La privada no está en el repositorio.
+- `datos/ideas.json`: ideas por diseñar, opcionales y sin fases; se muestran en su propia sección y no cuentan en el avance. Un hito planeado lleva `planeado: true` y puede indicar parches previos en `depende_parches` (por ejemplo `["v1.2.9"]`).
 
 ## Parches menores
 

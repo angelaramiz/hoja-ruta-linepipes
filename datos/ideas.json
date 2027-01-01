@@ -1,0 +1,11 @@
+{
+  "ideas": [
+    {
+      "id": "IDEA-1",
+      "titulo": "Automatización estilo Create — dato extra, se diseñará después",
+      "estado": "Idea / por diseñar",
+      "descripcion": "Nota de referencia para más adelante. Todavía no tiene alcance definido y no se va a implementar ahora. Es independiente de los hitos de compuertas lógicas y de la Banca automática.",
+      "fecha": "2026-12-31"
+    }
+  ]
+}
