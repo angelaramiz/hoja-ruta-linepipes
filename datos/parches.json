@@ -738,6 +738,149 @@
         }
       ],
       "firma": "732+a3fIQy1SWl0DPpSxrX16g2IzAyItAoc4mw2JzXsla+Q3sy+MLAl63ifeLgQTObArfOw1yynKCzbKydbXDQ=="
+    },
+    {
+      "version": "v1.2.9",
+      "titulo": "Shift-clic en GUI de puerto, líneas de 600+ tuberías, partición de paquetes, round-robin local de Hierro, herrumbre con raspado y desgaste abrasivo del Oro",
+      "tipo": "Corrección",
+      "descripcion": "Parche menor v1.2.9, validado por mine el 2026-12-31 sobre el commit final de main 4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6. Jar compilado desde la punta (linepipes-1.2.0.jar) sha256 36fb0176560d50481579dd841bd863585639282ded0c82505d2be1f6e4b201b8. Tareas de canal cerradas: c-mycft05b-8774, c-mycfo7fq-5eaa y c-myccwf8g-effd. Incluye: (1) restauración de shift-clic (quickMoveStack) entre inventario principal y hotbar en la GUI del puerto sin tocar nunca los filtros de referencia (7caf7cb); (2) límites configurables en serverconfig/linepipes-server.toml (maxTransitHops=1024, maxSinkScanHops=1024, maxSinkScanNodes=16384) que permiten entregas completas en líneas rectas de 300 y 600 tuberías a 20 TPS (110b8a9); (3) partición de paquetes grandes al cruzar hacia tuberías más delgadas mediante Adaptador o acople según bufferCapacity 4/8/16/32 con resto HELD sin pérdida ni duplicado (b3f0c9d); (4) round-robin local exclusivo en cruces de Hierro con turno propio por cruce, contando cada rama como una salida y manteniendo ruteo por mejor puntaje en Cobre, Oro, Netherite y Ender (100b237); (5) herrumbre del Hierro en 3 etapas (nueva → oxidada → corroída, 24000 ticks/etapa, ciclo x1/x1.5/x2, encerado con panal, raspado con hacha en Cobre y Hierro consumiendo 1 de durabilidad) y desgaste abrasivo del Oro por uso en ítems y líquidos (pulida → rayada → gastada, umbrales 100k ítems / 1M mB x grosor, lava >=1000 K cuenta x4, ciclo x1/x1.25/x1.5, reparación con pepita de oro, sin hacha/panal) con Netherite completamente inmune a degradación (3d182c3); y (6) documentación final (4854aa1). Quedaron fuera el desgaste general 0–100% y la incrustación de Netherite (cancelados).",
+      "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+      "commits": [
+        {
+          "id": "7caf7cbf4a58c64cdf82c17e8f9938bc43177eb0c2dad61cc48be4842643c0b8",
+          "descripcion": "Restaura shift-clic inventario ↔ hotbar en PortMenu.quickMoveStack() excluyendo siempre ReferenceFilterSlot."
+        },
+        {
+          "id": "110b8a9324da263d5ddbb9bbfad89d8026f8d4a2fed1dbab07b5199f118efdf3",
+          "descripcion": "Configuración de servidor (1024 saltos tránsito/rastreo, 16384 nodos) para líneas rectas de 300 y 600 tuberías."
+        },
+        {
+          "id": "b3f0c9d93c5abe75ccb3856c469f79f031538e156356a66a3b6f493e8937fbbb",
+          "descripcion": "Parte paquetes grandes al cruzar a una tubería más delgada (4/8/16/32) dejando el resto HELD sin pérdida ni duplicado."
+        },
+        {
+          "id": "100b237b158fb4db1d907c3685becea5381e427b79e48002a4f91ec5c92d778a",
+          "descripcion": "Round-robin local solo en cruces de Hierro con turno propio por cruce; Cobre, Oro, Netherite y Ender rutean por mejor puntaje."
+        },
+        {
+          "id": "3d182c3363bb5efc0a385cd3b66cbbb8f62490d2425de0e3f3c1f845afdc20ae",
+          "descripcion": "Herrumbre del Hierro (3 etapas, panal, raspado con hacha en Cobre/Hierro) y desgaste abrasivo del Oro (ítems/líquidos, lava x4, reparación con pepita); Netherite inmune."
+        },
+        {
+          "id": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "descripcion": "Documentación final de cifras de verificación v1.2.9."
+        }
+      ],
+      "fecha": "2027-01-01T00:02:28-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría independiente sobre tip 4854aa1 (compilación desde punta, check_models 18668 comprobaciones, suites automatizadas en servidor Forge 1.20.1 con Jade y pruebas E2E en vivo con cliente real QAMine): test_v129_shift (4/4), test_v129_lineas (3/3: rectas 300 y 600 tuberías 256/256 a 20 TPS, MSPT 3.77 ms / 4.13 ms), test_v129_paquete (3/3: 32→4+28 HELD, 32/32 en 8 pulsos), test_v129_round_robin (8/8: 4a 8/8/8/8, 4b 5/5/5/4/4, 4c 4/4/4 + 4/0/0, 4d 4/4/4 + 2/1/1, salida llena, prioridades, cuello de botella y migración) + test_h8f8 (8/8), test_v129_iron_rust (7/7 + raspado real en supervivencia con hacha de hierro), test_v129_gold_wear (8/8 + reparación real en supervivencia con pepita de oro, umbrales x grosor, lava x4 y Netherite inmune), y suites de regresión v1.2.8 (filtros sin consumo, clic separado, boca 3D, Jade en acople suelto).",
+        "resultado": "Aprobado por mine. Todos los criterios de v1.2.9 pasaron código, pruebas automatizadas y verificación visual en vivo con Jade y capturas reales. Nota: gradle.properties mantiene mod_version=1.2.0 (linepipes-1.2.0.jar) como en v1.2.8; el JAR final se compiló desde la punta 4854aa1.",
+        "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+        "fecha": "2027-01-01T00:02:28-06:00"
+      },
+      "capturas": [
+        {
+          "archivo": "capturas/P1-2-9-1.png",
+          "descripcion": "Etapas visuales de herrumbre en tuberías de hierro 1x (nueva, oxidada, corroída y encerada) con cofres y puertos.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "e04e0c94769012872cb4562fe8dbcdf700522264a8b1f405de19085bc1b3540f",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-9-2.png",
+          "descripcion": "Lectura de Jade en tubería de hierro corroída: 4 ítems/s, estado herrumbre corroída.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "873c135fb61acd2635d9d01b9d914f8dbc6b0d59eb5fc90c78481da6f4495610",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-9-3.png",
+          "descripcion": "Lectura de Jade en tubería de hierro oxidada encerada con panal: 5.33 ítems/s, encerada con panal.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "2e1febb38013597beb8d8a0377bbae3277ff1931a1b8d545c5bb99926da35e6e",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-9-4.png",
+          "descripcion": "Raspado real en supervivencia con hacha de hierro: partículas, mensaje 'Tubería raspada a oxidada', 1 durabilidad usada y Jade actualizado a 5.33 ítems/s.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "833b6876ae52a971e8d8bd0e372d6ca7feca2ce2b4430765b24d4c413826997d",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-9-5.png",
+          "descripcion": "Etapas de desgaste abrasivo en tuberías de oro de ítems (pulida, rayada, gastada) junto a Netherite sin degradación.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "d458622ea61bbd3202112c61b9db2161c8bc709dd1a742fca78255c25076bab7",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-9-6.png",
+          "descripcion": "Tuberías de líquidos de oro (pulida, rayada, gastada) con Jade mostrando desgaste rayada, progreso 50% y 3200 mB/s.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "6dd536c2503fc5a7fa49cb04639de6c460819176d19e74221467f02501c9b0ff",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-9-7.png",
+          "descripcion": "Lectura de Jade en tubería de oro de ítems rayada: 51.20 ítems/s, desgaste rayada y progreso 50%.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "693a51b792b5f74c09fd42e55bee4d438b15e6e9e8f18a0ca9c312392c2653ab",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-9-8.png",
+          "descripcion": "Lectura de Jade en tubería de oro gastada (42.67 ítems/s, progreso 100%) sosteniendo 4 pepitas de oro antes de reparar.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "f71d279775e2742361259d022bc8cdf6dfe1e649bb1fbf460efd76238d98f5f0",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-9-9.png",
+          "descripcion": "Reparación en vivo con pepita de oro: consume 1 pepita (4→3), mensaje 'Tubería de oro reparada a rayada' y Jade en 51.20 ítems/s.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "4d46758bec4caac9aa81e7b533fb58084b04d9162851585c8eb6ae48d7fc04be",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-9-10.png",
+          "descripcion": "GUI del puerto de conexión abierta en cliente real con 30 lingotes en inventario y 40 en hotbar para verificación de shift-clic sin tocar filtros.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "53c3b70e9e8b38f98cfb88d15e8b32a62a5fcac4f9af66f8001d4fa125a63115",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-2-9-11.png",
+          "descripcion": "Configuración en vivo de cruce local de hierro con rama de hierro (caso 4d) mostrando bocas 3D de puertos y cofres.",
+          "fecha": "2027-01-01T00:02:28-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "28a30eefc9ff8be5a3613e9f8d3423db8f54aed206e46738b50e6017ab291339",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "firma": "5la73oAAy2DPpMhUivgMDfGpSma15qwiknHc6uE0JjRlee3UXQmZebnLOABg0djRs07PPfVvHcsRlmEanCSYBQ=="
     }
   ]
 }

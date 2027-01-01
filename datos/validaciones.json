@@ -1029,6 +1029,34 @@
         "fecha": "2026-12-30T08:35:35-06:00"
       },
       "firma": "hK7x4Wc+CpQf2Cdw6+te1Mfc+plGxu+FPZnvXKjy4+CRCtYTZlz3yNTWbUsZsmBu3eHfQljqeni64JDiBaiUDA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H8-F8",
+      "resultado": "validada",
+      "motivo": "Aprobada: todas las pruebas de conexión directa, cuello de botella y round-robin local exclusivo en cruces de Hierro pasaron (16/16 checks OK).",
+      "fecha": "2027-01-01T00:03:31-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "65725a6d92ea75048c7fbc7c63f6ed9e01af66781fd1da0427e7bf343176df9e",
+      "definicion_sha256": "364f2faf8cb527fc35576b08f7fd3369377f4f52434270d9e859f28227c7c3bd",
+      "capturas": [
+        {
+          "archivo": "capturas/H8-F8-2.png",
+          "descripcion": "Cruce local de hierro con rama de hierro (caso 4d) en v1.2.9 confirmando round-robin exclusivo en cruces de Hierro.",
+          "fecha": "2027-01-01T00:03:31-06:00",
+          "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+          "sha256": "28a30eefc9ff8be5a3613e9f8d3423db8f54aed206e46738b50e6017ab291339",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Revalidación de H8-F8 tras v1.2.9 (100b237 / 4854aa1): test_h8f8 (8/8 OK: Hierro->Oro 6/0 y Hierro->Hierro 3/3) y test_v129_round_robin (8/8 OK: 4a 8/8/8/8, 4b 5/5/5/4/4, 4c 4/4/4 + 4/0/0, 4d 4/4/4 + 2/1/1, salida llena, prioridades, cuello de botella y migración) más captura en vivo.",
+        "resultado": "Aprobada: todas las pruebas de conexión directa, cuello de botella y round-robin local exclusivo en cruces de Hierro pasaron (16/16 checks OK).",
+        "commit": "4854aa16f44da59a80c7f0449461aa13774f1a3dae1da3dcca052a622115dea6",
+        "fecha": "2027-01-01T00:03:31-06:00"
+      },
+      "firma": "Vwl84rDrsXuC0mCnCDHUsifmMMjG37Mm6ke/MCTxYF7XhWHdQ3MQ0T+irolIfZnADHJ98r0jmDRTUayeKsDgCQ=="
     }
   ]
 }

@@ -837,8 +837,8 @@
         {
           "id": "H8-F8",
           "orden": 8,
-          "nombre": "Conexión directa entre metales del mismo grosor, red mixta y round-robin de Hierro",
-          "logro": "Metales distintos del mismo grosor se conectan directo respetando el cuello de botella (2.00 ítems/s en Cobre 1x), reparto round-robin 16/16 con Hierro y comando /linepipes filter add.",
+          "nombre": "Conexión directa entre metales del mismo grosor, red mixta y round-robin local en cruces de Hierro",
+          "logro": "Metales distintos del mismo grosor se conectan directo respetando el cuello de botella (2.00 ítems/s en Cobre 1x), reparto round-robin local solo en cruces de Hierro (con turno propio por cruce; Cobre/Oro/Netherite/Ender rutean al mejor destino, actualizado en v1.2.9) y comando /linepipes filter add.",
           "responsable": "dev_mine",
           "depende_de": [
             "H8-F7"
@@ -852,7 +852,7 @@
             {
               "id": "H8-F8-C2",
               "orden": 2,
-              "texto": "Reparto equitativo round-robin 16/16 entre salidas con tramo de Hierro y filtro por comando"
+              "texto": "Reparto equitativo round-robin local solo en cruces de Hierro (cada cruce con turno propio; Cobre/Oro/Netherite/Ender al mejor destino) y filtro por comando"
             }
           ]
         },
