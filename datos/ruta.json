@@ -11,8 +11,8 @@
       "H6": 2,
       "H7": 6,
       "H8": 10,
-      "H9": 7,
-      "H10": 4
+      "H9": 4,
+      "H10": 7
     },
     "criterios": {
       "H1-F1": 5,
@@ -46,15 +46,15 @@
       "H8-F7": 3,
       "H8-F8": 3,
       "H8-F9": 3,
-      "H9-F1": 4,
-      "H9-F2": 5,
-      "H9-F3": 4,
-      "H9-F4": 3,
-      "H9-F5": 3,
-      "H9-F6": 4,
-      "H10-F1": 5,
-      "H10-F2": 3,
-      "H10-F3": 3
+      "H9-F1": 5,
+      "H9-F2": 4,
+      "H9-F3": 3,
+      "H10-F1": 4,
+      "H10-F2": 5,
+      "H10-F3": 4,
+      "H10-F4": 3,
+      "H10-F5": 3,
+      "H10-F6": 4
     }
   },
   "hitos": [
@@ -883,42 +883,47 @@
     {
       "id": "H9",
       "orden": 9,
-      "nombre": "Compuertas lógicas (estilo BuildCraft + AE2)",
-      "objetivo": "Planeado, después de v1.2.9. Solo en el mod base de LinePipes. Compuertas lógicas inspiradas en BuildCraft, instaladas en tuberías y puertos, más ideas de Applied Energistics 2 (AE2) hechas con código propio, sin requerir esos mods. Este hito no incluye las celdas de almacenamiento, la fabricación automática digital ni los canales de red de AE2. La fabricación automática de LinePipes será física y visible, con la Banca automática del Hito 10. La conexión punto a punto (P2P) ya la cubren las tuberías Ender, que se quedan como están.",
+      "nombre": "Banca automática",
+      "objetivo": "Planeado, justo después de v1.2.9. Solo en el mod base de LinePipes. Fabricación automática física y visible: cada Banca automática tiene una receta fija 3x3, recibe ingredientes por tuberías y puertos y saca el resultado por su puerto. Tiene su propio objetivo de existencias y se enciende con redstone simple; varias bancas encadenadas por tuberías forman líneas de producción, con un paso de fabricación por banca. Sin almacenamiento digital y sin patrones codificados como los de AE2. Se implementa y se prueba sola primero.",
       "depende_de": [],
       "cancelado": false,
       "fases": [
         {
           "id": "H9-F1",
           "orden": 1,
-          "nombre": "Compuerta instalable y cuatro tiers por metal",
-          "logro": "El jugador instala y configura compuertas en tuberías y puertos, con cuatro tiers: Cobre, Hierro, Oro y Netherite.",
+          "nombre": "Banca automática con cuadrícula 3x3",
+          "logro": "Un bloque físico con una cuadrícula de receta fija 3x3, que se configura una sola vez, fabrica el objeto cuando las tuberías le traen los ingredientes y lo saca por su puerto.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [],
           "criterios": [
             {
               "id": "H9-F1-C1",
               "orden": 1,
-              "texto": "La compuerta se instala sobre una tubería o un puerto y se quita sin duplicar ítems; su configuración se conserva al guardar y volver a abrir el mundo."
+              "texto": "La receta fija se marca una sola vez en la cuadrícula 3x3 y el patrón no se consume."
             },
             {
               "id": "H9-F1-C2",
               "orden": 2,
-              "texto": "Cobre admite 1 condición; Hierro, 2 condiciones con AND u OR; Oro, 4 condiciones más temporizador y latch (memoria que conserva un estado); Netherite, 8 condiciones más NOT y cables de señal entre compuertas."
+              "texto": "La banca fabrica cuando recibe los ingredientes por tuberías y puertos y entrega el resultado por su puerto."
             },
             {
               "id": "H9-F1-C3",
               "orden": 3,
-              "texto": "Cada compuerta distingue su metal y tiene ícono, modelo, receta y traducciones."
+              "texto": "El proceso es físico y visible: sin almacenamiento digital y sin patrones codificados como los de AE2."
+            },
+            {
+              "id": "H9-F1-C4",
+              "orden": 4,
+              "texto": "Si faltan ingredientes o el puerto de salida está lleno, no se pierden ni se duplican ítems; la receta se conserva al guardar y volver a abrir el mundo."
             }
           ],
-          "origen": "Planeado por Angel el 2026-12-31; comienza después de v1.2.9"
+          "origen": "Planeado por Angel el 2026-12-31; comienza justo después de v1.2.9 y funciona sola"
         },
         {
           "id": "H9-F2",
           "orden": 2,
-          "nombre": "Motor de condiciones y acciones",
-          "logro": "Las compuertas evalúan lo que pasa en la red y controlan la tubería o el puerto al que están instaladas.",
+          "nombre": "Fabricación según existencias y encendido por redstone simple",
+          "logro": "La propia banca mantiene un objetivo de existencias N del ítem resultante y se enciende o apaga con redstone simple, sin necesitar otros bloques de automatización.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [
             "H9-F1"
@@ -927,31 +932,26 @@
             {
               "id": "H9-F2-C1",
               "orden": 1,
-              "texto": "Condiciones disponibles: inventario lleno o vacío, nivel del tanque, entrada de redstone e ítems pasando por la tubería."
+              "texto": "La propia banca define un objetivo de existencias N del ítem resultante y fabrica cuando faltan unidades para llegar a N."
             },
             {
               "id": "H9-F2-C2",
               "orden": 2,
-              "texto": "Acciones disponibles: activar o desactivar la tubería, cambiar el modo del puerto y emitir redstone."
+              "texto": "Al alcanzar N unidades la banca deja de fabricar y vuelve a fabricar si la cantidad baja; no pierde ni duplica ítems."
             },
             {
               "id": "H9-F2-C3",
               "orden": 3,
-              "texto": "El servidor respeta el límite de condiciones de cada tier; el temporizador y el latch de Oro y el NOT de Netherite funcionan y conservan su estado."
-            },
-            {
-              "id": "H9-F2-C4",
-              "orden": 4,
-              "texto": "Activar y desactivar tuberías o cambiar el modo de un puerto no pierde ni duplica ítems ni líquidos."
+              "texto": "El encendido y apagado manual funciona con redstone simple (señal de redstone vanilla), sin necesitar otros bloques de automatización."
             }
           ],
-          "origen": "Planeado por Angel el 2026-12-31; comienza después de v1.2.9"
+          "origen": "Planeado por Angel el 2026-12-31; funciona sola, sin depender de otros bloques de automatización"
         },
         {
           "id": "H9-F3",
           "orden": 3,
-          "nombre": "Entrada y salida de redstone y cables entre compuertas",
-          "logro": "Las compuertas reciben y emiten redstone, y las de Netherite se comunican entre sí con cables de señal.",
+          "nombre": "Líneas de producción con bancas encadenadas",
+          "logro": "Varias Bancas automáticas conectadas por tuberías forman una línea de producción, con un paso de fabricación por banca.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [
             "H9-F2"
@@ -960,94 +960,15 @@
             {
               "id": "H9-F3-C1",
               "orden": 1,
-              "texto": "Una compuerta se activa con una señal de redstone de entrada y puede emitir redstone para componentes vanilla."
+              "texto": "La salida de una banca llega por tubería a la siguiente como ingrediente del paso siguiente."
             },
             {
               "id": "H9-F3-C2",
               "orden": 2,
-              "texto": "Los cables de señal de Netherite llevan la señal de una compuerta a otra, y desconectarlos corta la señal."
-            },
-            {
-              "id": "H9-F3-C3",
-              "orden": 3,
-              "texto": "Las señales entre compuertas conectadas en ciclo no bloquean el servidor."
+              "texto": "Una línea de al menos tres bancas fabrica el producto final sin perder ni duplicar ítems, solo en el mod base de LinePipes."
             }
           ],
-          "origen": "Planeado por Angel el 2026-12-31; comienza después de v1.2.9"
-        },
-        {
-          "id": "H9-F4",
-          "orden": 4,
-          "nombre": "Condición de nivel por ítem o líquido (idea de AE2)",
-          "logro": "Las compuertas detectan cantidades concretas de un ítem o niveles de líquido, como el emisor de nivel de AE2.",
-          "responsable": "dev_mine (openbot-pm_vm)",
-          "depende_de": [
-            "H9-F2"
-          ],
-          "criterios": [
-            {
-              "id": "H9-F4-C1",
-              "orden": 1,
-              "texto": "Se puede configurar «hay más de N de este ítem en el cofre» y «el tanque está por encima de X %»."
-            },
-            {
-              "id": "H9-F4-C2",
-              "orden": 2,
-              "texto": "Usa los mismos filtros fantasma del puerto y no consume los ítems usados para configurar el filtro."
-            }
-          ],
-          "origen": "Planeado por Angel el 2026-12-31; comienza después de v1.2.9"
-        },
-        {
-          "id": "H9-F5",
-          "orden": 5,
-          "nombre": "Puerto solicitante para mantener existencias",
-          "logro": "Un puerto solicitante mantiene N unidades de un ítem en un cofre y toma de la red solo lo que falta.",
-          "responsable": "dev_mine (openbot-pm_vm)",
-          "depende_de": [
-            "H9-F4"
-          ],
-          "criterios": [
-            {
-              "id": "H9-F5-C1",
-              "orden": 1,
-              "texto": "El jugador elige el ítem y la cantidad N; el puerto trae de la red únicamente los ítems que faltan para llegar a N."
-            },
-            {
-              "id": "H9-F5-C2",
-              "orden": 2,
-              "texto": "Al llegar a N deja de pedir, vuelve a pedir si baja la cantidad y no pierde ni duplica ítems si el cofre está lleno o no hay suficiente en la red."
-            }
-          ],
-          "origen": "Planeado por Angel el 2026-12-31; comienza después de v1.2.9"
-        },
-        {
-          "id": "H9-F6",
-          "orden": 6,
-          "nombre": "Terminal de red de solo lectura con buscador",
-          "logro": "En el controlador hay una terminal de solo lectura que muestra el contenido de los cofres conectados mediante puertos.",
-          "responsable": "dev_mine (openbot-pm_vm)",
-          "depende_de": [
-            "H9-F1"
-          ],
-          "criterios": [
-            {
-              "id": "H9-F6-C1",
-              "orden": 1,
-              "texto": "La terminal del controlador lista los ítems y sus cantidades en los cofres conectados por puertos, con un buscador."
-            },
-            {
-              "id": "H9-F6-C2",
-              "orden": 2,
-              "texto": "La terminal no permite sacar, meter ni mover ítems, y no cuenta dos veces un cofre conectado por varios puertos."
-            },
-            {
-              "id": "H9-F6-C3",
-              "orden": 3,
-              "texto": "Todo funciona en el mod base de LinePipes, sin celdas de almacenamiento, fabricación automática digital ni canales de red de AE2."
-            }
-          ],
-          "origen": "Planeado por Angel el 2026-12-31; comienza después de v1.2.9"
+          "origen": "Planeado por Angel el 2026-12-31; funciona sola, sin depender de otros bloques de automatización"
         }
       ],
       "planeado": true,
@@ -1058,8 +979,8 @@
     {
       "id": "H10",
       "orden": 10,
-      "nombre": "Banca automática",
-      "objetivo": "Planeado, después del Hito 9. Solo en el mod base de LinePipes. Fabricación automática física y visible: cada Banca automática tiene una receta 3x3 fija, recibe ingredientes por tuberías y saca el resultado por su puerto. El puerto solicitante y una compuerta la encienden cuando faltan existencias, y varias bancas encadenadas forman líneas de producción. Sin almacenamiento digital y sin patrones codificados como los de AE2.",
+      "nombre": "Compuertas lógicas (estilo BuildCraft + AE2) — v1.3",
+      "objetivo": "Planeado para LinePipes v1.3, después de la Banca automática (H9). Solo en el mod base de LinePipes. Compuertas lógicas inspiradas en BuildCraft, instaladas en tuberías y puertos: cobre con 1 condición; hierro con 2 condiciones y AND/OR; oro con 4 condiciones, temporizador y latch; netherite con 8 condiciones, NOT y cables de señal. Incluye emisor de nivel, puerto solicitante y terminal de solo lectura, con ideas de Applied Energistics 2 (AE2) hechas con código propio, sin requerir esos mods. No incluye celdas de almacenamiento, fabricación automática digital ni canales de red de AE2. La conexión punto a punto (P2P) ya la cubren las tuberías Ender, que se quedan como están.",
       "depende_de": [
         "H9"
       ],
@@ -1068,66 +989,67 @@
         {
           "id": "H10-F1",
           "orden": 1,
-          "nombre": "Banca automática con cuadrícula 3x3",
-          "logro": "Un bloque físico con una cuadrícula de receta 3x3, que se configura una sola vez, fabrica el objeto cuando las tuberías le traen los ingredientes y lo saca por su puerto.",
+          "nombre": "Compuerta instalable y cuatro tiers por metal",
+          "logro": "El jugador instala y configura compuertas en tuberías y puertos, con cuatro tiers: Cobre, Hierro, Oro y Netherite.",
           "responsable": "dev_mine (openbot-pm_vm)",
-          "depende_de": [
-            "H9-F2"
-          ],
+          "depende_de": [],
           "criterios": [
             {
               "id": "H10-F1-C1",
               "orden": 1,
-              "texto": "La receta se marca una sola vez en la cuadrícula 3x3 y el patrón no se consume."
+              "texto": "La compuerta se instala sobre una tubería o un puerto y se quita sin duplicar ítems; su configuración se conserva al guardar y volver a abrir el mundo."
             },
             {
               "id": "H10-F1-C2",
               "orden": 2,
-              "texto": "La banca fabrica cuando recibe los ingredientes por tuberías y entrega el resultado por su puerto."
+              "texto": "Cobre admite 1 condición; Hierro, 2 condiciones con AND u OR; Oro, 4 condiciones más temporizador y latch (memoria que conserva un estado); Netherite, 8 condiciones más NOT y cables de señal entre compuertas."
             },
             {
               "id": "H10-F1-C3",
               "orden": 3,
-              "texto": "El proceso es físico y visible: sin almacenamiento digital y sin patrones codificados como los de AE2."
-            },
-            {
-              "id": "H10-F1-C4",
-              "orden": 4,
-              "texto": "Si faltan ingredientes o el puerto de salida está lleno, no se pierden ni se duplican ítems; la receta se conserva al guardar y volver a abrir el mundo."
+              "texto": "Cada compuerta distingue su metal y tiene ícono, modelo, receta y traducciones."
             }
           ],
-          "origen": "Planeado por Angel el 2026-12-31; comienza después de v1.2.9"
+          "origen": "Planeado por Angel el 2026-12-31 para LinePipes v1.3; posterior a la Banca automática (H9)"
         },
         {
           "id": "H10-F2",
           "orden": 2,
-          "nombre": "Fabricación según existencias con puerto solicitante",
-          "logro": "El puerto solicitante, configurado para mantener N unidades de un ítem, junto con una compuerta, enciende la Banca automática cuando faltan existencias.",
+          "nombre": "Motor de condiciones y acciones",
+          "logro": "Las compuertas evalúan lo que pasa en la red y controlan la tubería o el puerto al que están instaladas.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [
-            "H10-F1",
-            "H9-F3",
-            "H9-F5"
+            "H10-F1"
           ],
           "criterios": [
             {
               "id": "H10-F2-C1",
               "orden": 1,
-              "texto": "Cuando hay menos de N unidades del ítem, la compuerta enciende la banca y esta fabrica."
+              "texto": "Condiciones disponibles: inventario lleno o vacío, nivel del tanque, entrada de redstone e ítems pasando por la tubería."
             },
             {
               "id": "H10-F2-C2",
               "orden": 2,
-              "texto": "Cuando se alcanzan las N unidades, la banca se apaga y deja de fabricar."
+              "texto": "Acciones disponibles: activar o desactivar la tubería, cambiar el modo del puerto y emitir redstone."
+            },
+            {
+              "id": "H10-F2-C3",
+              "orden": 3,
+              "texto": "El servidor respeta el límite de condiciones de cada tier; el temporizador y el latch de Oro y el NOT de Netherite funcionan y conservan su estado."
+            },
+            {
+              "id": "H10-F2-C4",
+              "orden": 4,
+              "texto": "Activar y desactivar tuberías o cambiar el modo de un puerto no pierde ni duplica ítems ni líquidos."
             }
           ],
-          "origen": "Planeado por Angel el 2026-12-31; comienza después de v1.2.9"
+          "origen": "Planeado por Angel el 2026-12-31 para LinePipes v1.3; posterior a la Banca automática (H9)"
         },
         {
           "id": "H10-F3",
           "orden": 3,
-          "nombre": "Líneas de producción con bancas encadenadas",
-          "logro": "Varias Bancas automáticas conectadas por tuberías forman una línea de producción, con un paso de fabricación por banca.",
+          "nombre": "Entrada y salida de redstone y cables entre compuertas",
+          "logro": "Las compuertas reciben y emiten redstone, y las de Netherite se comunican entre sí con cables de señal.",
           "responsable": "dev_mine (openbot-pm_vm)",
           "depende_de": [
             "H10-F2"
@@ -1136,15 +1058,94 @@
             {
               "id": "H10-F3-C1",
               "orden": 1,
-              "texto": "La salida de una banca llega por tubería a la siguiente como ingrediente del paso siguiente."
+              "texto": "Una compuerta se activa con una señal de redstone de entrada y puede emitir redstone para componentes vanilla."
             },
             {
               "id": "H10-F3-C2",
               "orden": 2,
-              "texto": "Una línea de al menos tres bancas fabrica el producto final sin perder ni duplicar ítems, solo en el mod base de LinePipes."
+              "texto": "Los cables de señal de Netherite llevan la señal de una compuerta a otra, y desconectarlos corta la señal."
+            },
+            {
+              "id": "H10-F3-C3",
+              "orden": 3,
+              "texto": "Las señales entre compuertas conectadas en ciclo no bloquean el servidor."
             }
           ],
-          "origen": "Planeado por Angel el 2026-12-31; comienza después de v1.2.9"
+          "origen": "Planeado por Angel el 2026-12-31 para LinePipes v1.3; posterior a la Banca automática (H9)"
+        },
+        {
+          "id": "H10-F4",
+          "orden": 4,
+          "nombre": "Condición de nivel por ítem o líquido (idea de AE2)",
+          "logro": "Las compuertas detectan cantidades concretas de un ítem o niveles de líquido, como el emisor de nivel de AE2.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H10-F2"
+          ],
+          "criterios": [
+            {
+              "id": "H10-F4-C1",
+              "orden": 1,
+              "texto": "Se puede configurar «hay más de N de este ítem en el cofre» y «el tanque está por encima de X %»."
+            },
+            {
+              "id": "H10-F4-C2",
+              "orden": 2,
+              "texto": "Usa los mismos filtros fantasma del puerto y no consume los ítems usados para configurar el filtro."
+            }
+          ],
+          "origen": "Planeado por Angel el 2026-12-31 para LinePipes v1.3; posterior a la Banca automática (H9)"
+        },
+        {
+          "id": "H10-F5",
+          "orden": 5,
+          "nombre": "Puerto solicitante para mantener existencias",
+          "logro": "Un puerto solicitante mantiene N unidades de un ítem en un cofre y toma de la red solo lo que falta.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H10-F4"
+          ],
+          "criterios": [
+            {
+              "id": "H10-F5-C1",
+              "orden": 1,
+              "texto": "El jugador elige el ítem y la cantidad N; el puerto trae de la red únicamente los ítems que faltan para llegar a N."
+            },
+            {
+              "id": "H10-F5-C2",
+              "orden": 2,
+              "texto": "Al llegar a N deja de pedir, vuelve a pedir si baja la cantidad y no pierde ni duplica ítems si el cofre está lleno o no hay suficiente en la red."
+            }
+          ],
+          "origen": "Planeado por Angel el 2026-12-31 para LinePipes v1.3; posterior a la Banca automática (H9)"
+        },
+        {
+          "id": "H10-F6",
+          "orden": 6,
+          "nombre": "Terminal de red de solo lectura con buscador",
+          "logro": "En el controlador hay una terminal de solo lectura que muestra el contenido de los cofres conectados mediante puertos.",
+          "responsable": "dev_mine (openbot-pm_vm)",
+          "depende_de": [
+            "H10-F1"
+          ],
+          "criterios": [
+            {
+              "id": "H10-F6-C1",
+              "orden": 1,
+              "texto": "La terminal del controlador lista los ítems y sus cantidades en los cofres conectados por puertos, con un buscador."
+            },
+            {
+              "id": "H10-F6-C2",
+              "orden": 2,
+              "texto": "La terminal no permite sacar, meter ni mover ítems, y no cuenta dos veces un cofre conectado por varios puertos."
+            },
+            {
+              "id": "H10-F6-C3",
+              "orden": 3,
+              "texto": "Todo funciona en el mod base de LinePipes, sin celdas de almacenamiento, fabricación automática digital ni canales de red de AE2."
+            }
+          ],
+          "origen": "Planeado por Angel el 2026-12-31 para LinePipes v1.3; posterior a la Banca automática (H9)"
         }
       ],
       "planeado": true

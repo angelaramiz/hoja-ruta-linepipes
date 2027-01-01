@@ -740,6 +740,51 @@
       "afecta": [
         "IDEA-1"
       ]
+    },
+    {
+      "fecha": "2026-12-31T21:50:00-06:00",
+      "quien": "Angel",
+      "motivo": "Ajuste de orden aprobado por Angel el 2026-12-31: la Banca automática va primero, sola y sin depender de las compuertas.",
+      "accion": "modificar",
+      "id": "H9",
+      "resumen": "La Banca automática pasa a ser el hito H9, justo después de v1.2.9: fase H9-F1 (cuadrícula 3x3), H9-F2 (objetivo de existencias propio y redstone simple) y H9-F3 (líneas encadenadas), sin dependencias de compuertas ni del puerto solicitante.",
+      "detalle": [],
+      "afecta": [
+        "H9",
+        "H9-F1",
+        "H9-F2",
+        "H9-F3"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:50:00-06:00",
+      "quien": "Angel",
+      "motivo": "Ajuste de orden aprobado por Angel el 2026-12-31: las compuertas lógicas pasan a LinePipes v1.3, después de la Banca automática.",
+      "accion": "modificar",
+      "id": "H10",
+      "resumen": "Las Compuertas lógicas (estilo BuildCraft + AE2) pasan a ser el hito H10 para LinePipes v1.3, posteriores a la Banca automática (H9); conservan sus 6 fases H10-F1 a H10-F6.",
+      "detalle": [],
+      "afecta": [
+        "H10",
+        "H10-F1",
+        "H10-F2",
+        "H10-F3",
+        "H10-F4",
+        "H10-F5",
+        "H10-F6"
+      ]
+    },
+    {
+      "fecha": "2026-12-31T21:50:00-06:00",
+      "quien": "Angel",
+      "motivo": "La relación entre compuertas y bancas queda solo como especulación, sin alcance ni fases.",
+      "accion": "agregar",
+      "id": "IDEA-2",
+      "resumen": "Se añadió la idea IDEA-2: relación compuertas lógicas ↔ Banca automática, se evaluará después de probar las bancas.",
+      "detalle": [],
+      "afecta": [
+        "IDEA-2"
+      ]
     }
   ]
 }

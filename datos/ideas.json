@@ -6,6 +6,13 @@
       "estado": "Idea / por diseñar",
       "descripcion": "Nota de referencia para más adelante. Todavía no tiene alcance definido y no se va a implementar ahora. Es independiente de los hitos de compuertas lógicas y de la Banca automática.",
       "fecha": "2026-12-31"
+    },
+    {
+      "id": "IDEA-2",
+      "titulo": "Relación compuertas lógicas ↔ Banca automática — se evaluará después de probar las bancas",
+      "estado": "Idea / por diseñar",
+      "descripcion": "Especulación sin alcance definido: la relación entre las compuertas lógicas y la Banca automática se evaluará después de probar las bancas. No es un hito, no tiene fases y no se implementa ahora.",
+      "fecha": "2026-12-31"
     }
   ]
 }
