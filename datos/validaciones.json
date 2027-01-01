@@ -1057,6 +1057,171 @@
         "fecha": "2027-01-01T00:03:31-06:00"
       },
       "firma": "Vwl84rDrsXuC0mCnCDHUsifmMMjG37Mm6ke/MCTxYF7XhWHdQ3MQ0T+irolIfZnADHJ98r0jmDRTUayeKsDgCQ=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H9-F1",
+      "resultado": "validada",
+      "motivo": "APROBADA: 32 palos exactos sin pérdidas ni duplicación, patrón fantasma intacto, sin conexión sin puerto, receta conservada tras recarga, una sola banca sin tiers y mod_version=1.3.0.",
+      "fecha": "2027-01-01T08:06:42-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "a2c5a46e72779f17da8e734e9a0a0ca6419ea40b2f476720b53d7ec20d60ee80",
+      "definicion_sha256": "81990fa4e81c5c17cff8ff1c4e71f5bbd42891db928a2def2ce91ec161fcd01d",
+      "capturas": [
+        {
+          "archivo": "capturas/H9-F1-1.png",
+          "descripcion": "Banca automática activa en el mundo con puertos de entrada/salida y tablones viajando visiblemente por la tubería de hierro.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "adc106737d01e3695401c3b02e1f4319bf5702147842aaeb29b14374c84015f2",
+          "sha256": "df95a46936c56b1dc87787fe90bf75634c61b43f7a2343c9434575e0af331c9a",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H9-F1-2.png",
+          "descripcion": "Tubería adyacente a la banca sin puerto instalado: sin conexión visual ni transferencia.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "adc106737d01e3695401c3b02e1f4319bf5702147842aaeb29b14374c84015f2",
+          "sha256": "37d12e9140214ad284acfea783c8b02388d8c8f5c8c8faff6d6eaebbcddea21e",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H9-F1-3.png",
+          "descripcion": "Cofre de salida con los palos fabricados sin pérdidas ni duplicaciones.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "adc106737d01e3695401c3b02e1f4319bf5702147842aaeb29b14374c84015f2",
+          "sha256": "1dbfd17b965cf48a3dd8a725d4167583c1168ed4f5288a88cf4adbcf77266fd3",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H9-F1-4.png",
+          "descripcion": "GUI de la banca tras guardar y recargar el chunk conservando la receta fantasma 3x3 y el estado.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "adc106737d01e3695401c3b02e1f4319bf5702147842aaeb29b14374c84015f2",
+          "sha256": "3249e3d18818e9c9a027994e6f5fa7f5afe6626ea526378608ef2b1e5d49593c",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de código, compilación limpia de linepipes-1.3.0.jar, check_models.py (18,807), test_h9f1.py (5/5) y E2E en vivo en Minecraft Forge 1.20.1: ruta cofre->puerto->tubería->puerto->banca->puerto->tubería->puerto->cofre (16 tablones->32 palos exactos), GUI con patrón fantasma 3x3 sin consumo, tubería adyacente sin puerto sin conexión, estado faltan ingredientes y persistencia tras guardar y recargar chunk.",
+        "resultado": "APROBADA: 32 palos exactos sin pérdidas ni duplicación, patrón fantasma intacto, sin conexión sin puerto, receta conservada tras recarga, una sola banca sin tiers y mod_version=1.3.0.",
+        "commit": "adc106737d01e3695401c3b02e1f4319bf5702147842aaeb29b14374c84015f2",
+        "fecha": "2027-01-01T08:06:42-06:00"
+      },
+      "firma": "zp9vXmL9TTJn/hHDfzRTTCVLvRC8c35j5JNOjVwClg5IaSNI66SgVJi1ZHYRf/sB4F05xvreqlth5OhB93hwAA=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H9-F2",
+      "resultado": "validada",
+      "motivo": "APROBADA: objetivo N=16 exacto (16/16), cero sobreproducción, reanudación automática al bajar a 8 y control por palanca vanilla verificado en vivo.",
+      "fecha": "2027-01-01T08:06:42-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "e902ea5c445b3a1040261d6a79b83b6d14847d8d3d127709a66e4b1ecbd159e9",
+      "definicion_sha256": "c123fe913d8775d72480b5ee0e8de16015117ee09cc86ef78a6f466c203b0387",
+      "capturas": [
+        {
+          "archivo": "capturas/H9-F2-1.png",
+          "descripcion": "Palanca vanilla encendida junto a la banca fabricando en vivo con tablones entrando y palos saliendo por las tuberías.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "d6bb5b8748abccb58367d9919c143edce29d036c210ece2c50679eb6e499169d",
+          "sha256": "f1889f9d4614b4e6e66acd850d0b6aae012b067035e3b4d819b54813d4d3e27d",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H9-F2-2.png",
+          "descripcion": "GUI de la banca mostrando estado Objetivo alcanzado (16 / 16) en modo por objetivo y redstone con señal.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "d6bb5b8748abccb58367d9919c143edce29d036c210ece2c50679eb6e499169d",
+          "sha256": "5fe6dcdf9ae0e51d4601f3eda651e817fd333a123a86406d52434a75613d42cf",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H9-F2-3.png",
+          "descripcion": "Cofre destino repuesto exactamente a 16 palos tras retirar producto y reanudar la fabricación.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "d6bb5b8748abccb58367d9919c143edce29d036c210ece2c50679eb6e499169d",
+          "sha256": "538c5a48a0087a0f1ed1889d1d4623530b91b5d6ec3565bc24f44ae3eb9d9fb7",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H9-F2-4.png",
+          "descripcion": "GUI con palanca apagada mostrando estado Apagada por redstone (0 / 16) con ingredientes disponibles en entrada.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "d6bb5b8748abccb58367d9919c143edce29d036c210ece2c50679eb6e499169d",
+          "sha256": "86475a5ca4831d44e00beae35e48bc3b0344a5f7ccc57e7eac1b762a15cb084d",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de StockCounter y control redstone, test_h9f2.py (5/5) y E2E en vivo en Forge 1.20.1: palanca vanilla apagada detiene con ingredientes disponibles, palanca encendida fabrica hasta N=16 exactos y entra en Objetivo alcanzado sin sobreproducir, y al retirar 8 palos del cofre destino reanuda hasta volver exactamente a 16.",
+        "resultado": "APROBADA: objetivo N=16 exacto (16/16), cero sobreproducción, reanudación automática al bajar a 8 y control por palanca vanilla verificado en vivo.",
+        "commit": "d6bb5b8748abccb58367d9919c143edce29d036c210ece2c50679eb6e499169d",
+        "fecha": "2027-01-01T08:06:42-06:00"
+      },
+      "firma": "KkhqSTO+KGkWnErk8n3QR3thtE2tkRoSxR3WsB1gWQechy6WhbV3WE9wWLClIuWWfWsjkQw/YqdRiXuuSC5zDg=="
+    },
+    {
+      "version_firma": 2,
+      "fase": "H9-F3",
+      "resultado": "validada",
+      "motivo": "APROBADA: 128 antorchas exactas (2 stacks completos) de extremo a extremo solo con LinePipes base, balance de materiales exacto, contrapresión y reanudación limpias, y cero regresiones de v1.2.9.",
+      "fecha": "2027-01-01T08:06:42-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "avance_sha256": "d0521aac9c00be7e0f744a0047ede8b159f229f803155cc299ca889495e21f32",
+      "definicion_sha256": "2f3e429c68455992308befee90ff3b404b9192aa800ebb2d05b954d00fab044a",
+      "capturas": [
+        {
+          "archivo": "capturas/H9-F3-1.png",
+          "descripcion": "Vista panorámica de la línea encadenada de tres bancas (tronco -> tablones -> palos -> antorchas) con cofres, puertos y tuberías de oro.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "4458f16fd4837e100f64cb4b721f3a50f0eccd77da15c576b2cfc185de9cbdea",
+          "sha256": "5e885997c808f42b23f4e6ef9e6940691942fbc8728b586595fa8411d2aee3c5",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H9-F3-2.png",
+          "descripcion": "Línea en funcionamiento con la primera banca activa y productos intermedios viajando visiblemente hacia la siguiente etapa.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "4458f16fd4837e100f64cb4b721f3a50f0eccd77da15c576b2cfc185de9cbdea",
+          "sha256": "889abaee1459c3c57cac0a603add5001fbfeafc73ecb60d3b0f565fdefe33a13",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H9-F3-3.png",
+          "descripcion": "Cofre final con 128 antorchas exactas (64 + 64) producidas de extremo a extremo sin pérdidas ni duplicación.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "4458f16fd4837e100f64cb4b721f3a50f0eccd77da15c576b2cfc185de9cbdea",
+          "sha256": "3d4ab300dd4f87cd073a26d05cf637afd52c9659e40c3e1c5008c80e008f0d0e",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/H9-F3-4.png",
+          "descripcion": "Prueba de contrapresión con la banca intermedia apagada por palanca vanilla antes de reanudar la producción.",
+          "fecha": "2027-01-01T08:06:42-06:00",
+          "commit": "4458f16fd4837e100f64cb4b721f3a50f0eccd77da15c576b2cfc185de9cbdea",
+          "sha256": "a2d385a6e63482225872c3b9f40be7e69d7bf755ab74ad372e7f5f39a7370728",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "prueba_e2e": {
+        "que_se_probo": "Auditoría de integración y pruebas de línea encadenada (test_h9f3.py 7/7, regresión completa 61/61 suites con 0 fallos) y E2E en vivo en Forge 1.20.1: línea tronco -> tablones -> palos -> antorchas (carbón por puerto propio) con 4 troncos + 32 carbón -> 128 antorchas exactas en cofre final, y prueba de contrapresión apagando la banca intermedia con palanca y reanudando a 64 antorchas exactas.",
+        "resultado": "APROBADA: 128 antorchas exactas (2 stacks completos) de extremo a extremo solo con LinePipes base, balance de materiales exacto, contrapresión y reanudación limpias, y cero regresiones de v1.2.9.",
+        "commit": "4458f16fd4837e100f64cb4b721f3a50f0eccd77da15c576b2cfc185de9cbdea",
+        "fecha": "2027-01-01T08:06:42-06:00"
+      },
+      "firma": "tWEfBh+YrqfNxIQ9xAWhyPDu3/sIBFNz+JQq5BoscU6U1YeivFDkDf+y/FR4BdYkT16Dy5g4Usw1/RDuXa3tDg=="
     }
   ]
 }

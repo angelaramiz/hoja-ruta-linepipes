@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T08:35:35-06:00",
+  "actualizado": "2027-01-01T08:06:42-06:00",
   "fases": {
     "H1-F1": {
       "estado": "por_verificar",
@@ -498,6 +498,60 @@
       "fecha": "2026-12-30T08:35:35-06:00",
       "bloqueo": null,
       "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H9-F1": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H9-F1-C1",
+        "H9-F1-C2",
+        "H9-F1-C3",
+        "H9-F1-C4"
+      ],
+      "nota": "Banca automática única 3x3 (sin tiers), patrón fantasma sin consumo, entrada/salida separadas por puertos LinePipes, fabricación atómica, datapack+/reload y persistencia NBT. mod_version=1.3.0.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "adc106737d01e3695401c3b02e1f4319bf5702147842aaeb29b14374c84015f2",
+        "dictamen": "Aprobada en auditoría QA de mine (código, pruebas y E2E en vivo en Forge 1.20.1)",
+        "pruebas": "linepipes-1.3.0.jar compilado limpio; check_models.py 18,807 OK; test_h9f1.py 5/5 OK; 61/61 suites (0 fallos); E2E en vivo verificado"
+      },
+      "fecha": "2027-01-01T08:06:42-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H9-F2": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H9-F2-C1",
+        "H9-F2-C2",
+        "H9-F2-C3"
+      ],
+      "nota": "Existencias objetivo N (salida propia + tránsito + primeros inventarios destino sin cargar chunks descargados), modo continuo opcional y control por redstone vanilla en 3 modos (con señal por defecto).",
+      "evidencia": {
+        "rama": "main",
+        "commit": "d6bb5b8748abccb58367d9919c143edce29d036c210ece2c50679eb6e499169d",
+        "dictamen": "Aprobada en auditoría QA de mine (código, pruebas y E2E en vivo en Forge 1.20.1)",
+        "pruebas": "test_h9f2.py 5/5 OK (0 fallos); 61/61 suites (0 fallos); E2E en vivo con objetivo N=16, reanudación y palanca vanilla"
+      },
+      "fecha": "2027-01-01T08:06:42-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
+    },
+    "H9-F3": {
+      "estado": "por_verificar",
+      "criterios_cumplidos": [
+        "H9-F3-C1",
+        "H9-F3-C2"
+      ],
+      "nota": "Líneas de producción con bancas encadenadas mediante puertos y tuberías base de LinePipes, balance exacto de materiales, contrapresión segura y reanudación automática.",
+      "evidencia": {
+        "rama": "main",
+        "commit": "4458f16fd4837e100f64cb4b721f3a50f0eccd77da15c576b2cfc185de9cbdea",
+        "dictamen": "Aprobada en auditoría QA de mine (código, pruebas y E2E en vivo en Forge 1.20.1)",
+        "pruebas": "test_h9f3.py 7/7 OK (0 fallos); 61/61 suites (0 fallos); E2E en vivo tronco->tablones->palos->antorchas (128 exactas) + contrapresión"
+      },
+      "fecha": "2027-01-01T08:06:42-06:00",
+      "bloqueo": null,
+      "actualizado_por": "dev_mine (openbot-pm_vm)"
     }
   },
   "bitacora": [
@@ -692,6 +746,24 @@
       "autor": "dev_mine (openbot-pm_vm)",
       "fase": "H8-F9",
       "texto": "H8-F9: criterio cumplido H8-F9-C1; criterio cumplido H8-F9-C2; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:06:42-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H9-F1",
+      "texto": "H9-F1: criterio cumplido H9-F1-C1; criterio cumplido H9-F1-C2; criterio cumplido H9-F1-C3; criterio cumplido H9-F1-C4; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:06:42-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H9-F2",
+      "texto": "H9-F2: criterio cumplido H9-F2-C1; criterio cumplido H9-F2-C2; criterio cumplido H9-F2-C3; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
+    },
+    {
+      "fecha": "2027-01-01T08:06:42-06:00",
+      "autor": "dev_mine (openbot-pm_vm)",
+      "fase": "H9-F3",
+      "texto": "H9-F3: criterio cumplido H9-F3-C1; criterio cumplido H9-F3-C2; nota; evidencia: rama; evidencia: commit; evidencia: dictamen; evidencia: pruebas; estado pendiente → por_verificar."
     }
   ]
 }

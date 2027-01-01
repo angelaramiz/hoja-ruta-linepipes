@@ -41,7 +41,7 @@ test("parches menores y Hito 7 publicados con firmas y capturas válidas", () =>
     const r = correr(dir, "construir.mjs");
     assert.equal(r.code, 0, r.out);
     const html = fs.readFileSync(path.join(dir, "public", "index.html"), "utf8");
-    assert.match(html, /31 de 40 fases hechas/);
+    assert.match(html, /34 de 40 fases hechas/);
     assert.match(html, /id="parches"/);
     for (const p of parches) assert.ok(html.includes('id="' + idParche(p.version) + '"'), p.version);
     assert.ok(html.indexOf('id="P1-2-4"') < html.indexOf('id="P1-2-1"'), "los parches más recientes van primero");
