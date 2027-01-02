@@ -881,6 +881,93 @@
         }
       ],
       "firma": "5la73oAAy2DPpMhUivgMDfGpSma15qwiknHc6uE0JjRlee3UXQmZebnLOABg0djRs07PPfVvHcsRlmEanCSYBQ=="
+    },
+    {
+      "version": "v1.3.1",
+      "titulo": "Flechas laterales, banca 4×2 editable, ítem dentro del tubo y sistema de promesas",
+      "tipo": "Corrección de flujo, UI y modelos",
+      "descripcion": "Corrige las rotaciones UV de flechas laterales en puertos (6 orientaciones), tuberías norte-sur y acoples; reduce la banca automática a 4 casillas de entrada y 2 de salida (con migración sin pérdida desde 1.3.0) y hace el stock objetivo editable con teclado (EditBox validado 1–32767, Enter/Esc, sin cerrar GUI con E); escala el ítem en tránsito a la abertura interior real de 1x–8x para que viaje completamente dentro del tubo; elimina el búfer fijo de 4 e implementa un sistema de promesas extracción→inserción con filtro e inventario real por slot/cara y contabilidad única por puerto de inserción.",
+      "commit": "d0eea2651a420d633718158782880ce02c43c12e1dfea2b441d1ff88443fae18",
+      "commits": [
+        {
+          "id": "d0eea2651a420d633718158782880ce02c43c12e1dfea2b441d1ff88443fae18",
+          "descripcion": "LinePipes v1.3.1: flechas laterales en puertos/tuberías/acoples, banca 4/2 con migración y campo objetivo editable, escala de ítem en tránsito y sistema de promesas sin búfer fijo."
+        }
+      ],
+      "fecha": "2027-01-02T02:45:19-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "Build limpio propio (linepipes-1.3.1.jar, 781,030 bytes), check_models.py (18,816 comprobaciones), 65 suites automatizadas de regresión y nuevas suites v1.3.1 (flechas 1,049 checks, escala 26 checks, banca 4/2 y promesas), migración real de mundo 1.3.0→1.3.1, arranque de cliente Forge con -Xmx4G y E2E en vivo en Minecraft con capturas y Jade (flechas 6 orientaciones + N-S + acoples, teclado en banca, ítems en tránsito 1x–8x, circuito de horno de Angel, guardar/recargar con ítems en camino y TPS con 210 tramos + 22 puertos).",
+        "resultado": "Aprobado: 65/65 suites sin fallos (0 regresiones), 192 texturas en 16×16, migración 1.3.0→1.3.1 sin pérdida (70 tablones → 64 en banca + 6 al suelo; búfer viejo de 36 conservado), teclado en vivo validado (250 + E no cierra + Enter, 99999 → 32767, Esc cancela), 0 acumulación sostenida en horno lleno (127+64=191 exactos), guardar/recargar con 4 diamantes en vuelo conservando 24/24 exactos, cliente con -Xmx4G sin OOM y 20.000 TPS (22.77 ms MSPT) en red de 210 tramos y 22 puertos.",
+        "commit": "d0eea2651a420d633718158782880ce02c43c12e1dfea2b441d1ff88443fae18",
+        "fecha": "2027-01-02T02:45:19-06:00"
+      },
+      "capturas": [
+        {
+          "archivo": "capturas/P1-3-1-1.png",
+          "descripcion": "Línea norte-sur con puerto de extracción (naranja), tuberías 1x/2x, acople 1x→2x y puerto de inserción (azul): las flechas laterales coinciden en sentido con las caras superior e inferior.",
+          "fecha": "2027-01-02T02:45:19-06:00",
+          "commit": "d0eea2651a420d633718158782880ce02c43c12e1dfea2b441d1ff88443fae18",
+          "sha256": "cb6702b13947c51884c818fa24505d12fb3b3c5f7ea9b3e06dac6baaa26aca24",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-1-2.png",
+          "descripcion": "Puertos de extracción e inserción en las 6 orientaciones (N, S, E, W, arriba y abajo) con todas las caras alineadas al sentido del flujo.",
+          "fecha": "2027-01-02T02:45:19-06:00",
+          "commit": "d0eea2651a420d633718158782880ce02c43c12e1dfea2b441d1ff88443fae18",
+          "sha256": "97e337e41c9df39c249fa55f8106a6d934698737ea69a009fe05d04996a96d17",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-1-3.png",
+          "descripcion": "GUI en vivo de la banca automática con 4 casillas de entrada, 2 de salida, patrón fantasma 3×3 y campo azul de stock objetivo editable con teclado.",
+          "fecha": "2027-01-02T02:45:19-06:00",
+          "commit": "d0eea2651a420d633718158782880ce02c43c12e1dfea2b441d1ff88443fae18",
+          "sha256": "962a0426e8ebb8382baf1bbbeb69bc729c286d33fd4e8e92cd889e3f8a885912",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-1-4.png",
+          "descripcion": "Acercamiento a tubería de cobre 1x con ítems viajando completamente dentro del vidrio y marco, sin sobresalir en ningún eje.",
+          "fecha": "2027-01-02T02:45:19-06:00",
+          "commit": "d0eea2651a420d633718158782880ce02c43c12e1dfea2b441d1ff88443fae18",
+          "sha256": "75a50eb141d05399876ad85b5fef0050d30a799169c788a608385aabe5ba9cf3",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-1-5.png",
+          "descripcion": "Circuito de horno funcionando en vivo: barril de troncos por arriba (cobre 1x), carbón vegetal por el lado y salida regresando al barril, con conservación exacta.",
+          "fecha": "2027-01-02T02:45:19-06:00",
+          "commit": "d0eea2651a420d633718158782880ce02c43c12e1dfea2b441d1ff88443fae18",
+          "sha256": "ec20cee161d479ab075a689cecff42d8bc6218f514df94d29a5085428a5b9d30",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-1-6.png",
+          "descripcion": "Tooltip Jade en el puerto de extracción mostrando «Esperando entrega (1 en camino)» mientras respeta la promesa activa hacia el horno.",
+          "fecha": "2027-01-02T02:45:19-06:00",
+          "commit": "d0eea2651a420d633718158782880ce02c43c12e1dfea2b441d1ff88443fae18",
+          "sha256": "45130d5068b22e78c7d3994afd1b9e2d193b403dcdae56827ad32e71a22be65c",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-1-7.png",
+          "descripcion": "Tooltip Jade en el tramo final sobre el horno lleno: sin línea de «Buffer interno» y sin «Retenido» cuando está en 0 (cero acumulación).",
+          "fecha": "2027-01-02T02:45:19-06:00",
+          "commit": "d0eea2651a420d633718158782880ce02c43c12e1dfea2b441d1ff88443fae18",
+          "sha256": "a7bdf51dde002e92820399842bd812cb950a8980ee303f8ead0d7f0f2e1a1a9f",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "firma": "3sgGAOy3EEji/a5tJ0OhuB3ofuXmUnti6CShfdta7Wjiz7gbYLkhylDzDwSjwtD1KeopWcJ1N0pmBKQRTuhDBw=="
     }
   ]
 }
