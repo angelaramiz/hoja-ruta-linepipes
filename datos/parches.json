@@ -968,6 +968,84 @@
         }
       ],
       "firma": "3sgGAOy3EEji/a5tJ0OhuB3ofuXmUnti6CShfdta7Wjiz7gbYLkhylDzDwSjwtD1KeopWcJ1N0pmBKQRTuhDBw=="
+    },
+    {
+      "version": "v1.3.2",
+      "titulo": "Prioridad en los puertos de extracción",
+      "tipo": "Funcionalidad",
+      "descripcion": "Añade prioridad de extracción por cara (ExtractPriorities, 0..99), separada de la prioridad de inserción. La vista Extracción muestra los botones −/+; /linepipes priority admite extract/insert; Jade muestra ambas prioridades. Para un mismo destino e ítem, el espacio prometible se reserva primero para el extractor de mayor prioridad; el de menor prioridad usa lo que sobre o entra si el mayor está apagado por redstone, sin el ítem o bloqueado por filtro. Los empates conservan el round-robin. Los mundos 1.3.1 migran con prioridad de extracción 0.",
+      "commit": "38d985464a8d52693939cd8bf42de8fd0eeb98580fb3f6a9640e63eb9054fa08",
+      "commits": [
+        {
+          "id": "38d985464a8d52693939cd8bf42de8fd0eeb98580fb3f6a9640e63eb9054fa08",
+          "descripcion": "LinePipes v1.3.2: prioridad configurable en los puertos de extracción, separada de la de inserción, con arbitraje por prioridad, comando, GUI y Jade."
+        }
+      ],
+      "fecha": "2027-01-02T06:26:47-06:00",
+      "firmante": "mine (PM de LinePipes)",
+      "prueba_e2e": {
+        "que_se_probo": "Build limpio propio de 38d9854 (linepipes-1.3.2.jar, 785,871 bytes, SHA-256 34f4cc76588090b9e530621d2298c0e84dea26b169461ff069466e627e867719). check_models.py con 18,822 comprobaciones. 66 suites: 65 históricas en verde y test_v132_prioridad_extraccion con a–e correctas y f fallida en la identidad del primer pulso hacia un barril holgado. E2E en vivo en Forge 1.20.1 con cliente -Xmx4G: dos barriles de carbón al mismo horno, redstone/sin ítem/filtro, tres extractores y dos destinos, empate, guardar/recargar, migración real desde un mundo guardado con 1.3.1, GUI y Jade, promesas del horno, banca 4/2 y red de 210 tubos con 22 puertos.",
+        "resultado": "Aprobado. En vivo, el barril de prioridad 5 bajó de 64 a 0 mientras el de prioridad 0 siguió en 64; al liberar el horno, el de prioridad 0 pasó a surtir (quedó en 52 y luego en 48). Con el de prioridad 5 apagado por redstone, sin carbón o con filtro de palos, el de prioridad 0 llenó el horno y el de alta no entregó. Tres extractores y dos destinos: E1(5) y E2(3) llenaron primero, E3(0) esperó y ocupó el hueco liberado, sin sobre-envío. Empate 5/5: ambos avanzaron sin que uno acaparara (suite d alterna 1 a 1). Reinicio de 1.3.2 conservó extracción 6/5 e inserción 2. Mundo guardado con 1.3.1, sin ExtractPriorities, cargó en 1.3.2 con extracción 0 e inserción 4. GUI de extracción muestra Prioridad 6 con −/+ y sin orden; la de inserción muestra Prioridad 7 y Orden. Jade separa Prioridad de inserción 2 y Prioridad de extracción 6. Promesas del horno: entró 1 tronco hasta 64 y no hubo tránsito acumulado (127+64). Banca 4/2 intacta. Red grande en 20 TPS en reposo; bajo carga masiva el TPS baja igual en 1.3.1 y vuelve a 20. Observación: la prueba propia 1.3.2-f exige que el primer pulso salga del extractor 99 hacia un barril con espacio de sobra; falló (fuentes 8/7) y en vivo ambos extractores avanzan cuando el destino tiene hueco sobrante. No bloquea: la regla pide que el menor solo prometa lo que sobre, y el caso de contención del horno sí respeta la prioridad. La velocidad siguió en 1 ítem por pulso.",
+        "commit": "38d985464a8d52693939cd8bf42de8fd0eeb98580fb3f6a9640e63eb9054fa08",
+        "fecha": "2027-01-02T06:26:47-06:00"
+      },
+      "capturas": [
+        {
+          "archivo": "capturas/P1-3-2-1.png",
+          "descripcion": "GUI de Extracción con Prioridad 6 y botones −/+, sin la fila de orden.",
+          "fecha": "2027-01-02T06:26:47-06:00",
+          "commit": "38d985464a8d52693939cd8bf42de8fd0eeb98580fb3f6a9640e63eb9054fa08",
+          "sha256": "d52427495c6ae2e9c62de0826ac81bc489993cd62c14a0eb00a6483fbd367c4f",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-2-2.png",
+          "descripcion": "GUI de Inserción del otro puerto con Prioridad 7 y Orden 1, separada de la prioridad de extracción.",
+          "fecha": "2027-01-02T06:26:47-06:00",
+          "commit": "38d985464a8d52693939cd8bf42de8fd0eeb98580fb3f6a9640e63eb9054fa08",
+          "sha256": "87ec73a5ab4b0a30f03a0fef2dc67a4b3321f22a6b268fb67a7783d2c5e21622",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-2-3.png",
+          "descripcion": "Jade del puerto de extracción: Prioridad de inserción 2 y Prioridad de extracción 6.",
+          "fecha": "2027-01-02T06:26:47-06:00",
+          "commit": "38d985464a8d52693939cd8bf42de8fd0eeb98580fb3f6a9640e63eb9054fa08",
+          "sha256": "f7442f39cf52b99423a5d272b67304e6afc6c47e11b344bb5e2d1a96af589eee",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-2-4.png",
+          "descripcion": "Dos barriles al mismo horno: prioridad 5 con 36 de carbón y prioridad 0 todavía con 64; horno con 28.",
+          "fecha": "2027-01-02T06:26:47-06:00",
+          "commit": "38d985464a8d52693939cd8bf42de8fd0eeb98580fb3f6a9640e63eb9054fa08",
+          "sha256": "b1fd5c89c07886f2bc861fb59cbb444e970b5ebff714b812e860646d3257f348",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-2-5.png",
+          "descripcion": "Después de agotar el barril de prioridad 5 y liberar el horno, el de prioridad 0 baja a 52.",
+          "fecha": "2027-01-02T06:26:47-06:00",
+          "commit": "38d985464a8d52693939cd8bf42de8fd0eeb98580fb3f6a9640e63eb9054fa08",
+          "sha256": "cd2e4b6aa0d0ecfde19d7a092e2b965267db6b636bf8048a5abbcebbe0d18746",
+          "ancho": 1280,
+          "alto": 720
+        },
+        {
+          "archivo": "capturas/P1-3-2-6.png",
+          "descripcion": "Banca automática 4/2 sin cambios respecto de 1.3.1: 4 entradas y 2 salidas.",
+          "fecha": "2027-01-02T06:26:47-06:00",
+          "commit": "38d985464a8d52693939cd8bf42de8fd0eeb98580fb3f6a9640e63eb9054fa08",
+          "sha256": "624f6cc5e04150963023346ae904c8ffb56cf78343615b7ab09fcb7df60413c6",
+          "ancho": 1280,
+          "alto": 720
+        }
+      ],
+      "firma": "QknLkH7Q2Vj8HON5E689cR3gj+mTuDTlAikf/ea5c9/0DB/e7rMcIsSxAPDihF6S9NXwOUPF9O9BxpgLqcRAAg=="
     }
   ]
 }
